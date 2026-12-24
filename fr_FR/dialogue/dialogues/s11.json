@@ -19,11 +19,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "1": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -65,11 +73,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "3": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -111,11 +127,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "5": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -157,11 +181,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "7": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -203,6 +235,14 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
@@ -230,7 +270,7 @@
         }
     },
     "10": {
-        "speaker": "Télévision",
+        "speaker": "Télé",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -272,11 +312,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "12": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -318,11 +366,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "14": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -364,11 +420,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "16": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -410,6 +474,14 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
@@ -433,11 +505,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "19": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -479,11 +559,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "21": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -525,11 +613,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "23": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -552,7 +648,7 @@
         }
     },
     "24": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -594,11 +690,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "26": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -621,7 +725,7 @@
         }
     },
     "27": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -663,6 +767,14 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
@@ -686,11 +798,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "30": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -732,11 +852,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "32": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -759,7 +887,7 @@
         }
     },
     "33": {
-        "speaker": "Raana Kaname",
+        "speaker": "Raana",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -782,7 +910,7 @@
         }
     },
     "34": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -805,7 +933,7 @@
         }
     },
     "35": {
-        "speaker": "Anon Chihaya",
+        "speaker": "Anon",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -828,7 +956,7 @@
         }
     },
     "36": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -851,7 +979,7 @@
         }
     },
     "37": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -874,7 +1002,7 @@
         }
     },
     "38": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -897,7 +1025,7 @@
         }
     },
     "39": {
-        "speaker": "Tomori Takamatsu",
+        "speaker": "Tomori",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -920,7 +1048,7 @@
         }
     },
     "40": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -943,7 +1071,7 @@
         }
     },
     "41": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -966,7 +1094,7 @@
         }
     },
     "42": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1008,11 +1136,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "44": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1054,6 +1190,14 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
@@ -1077,11 +1221,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "47": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1123,11 +1275,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "49": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",

@@ -140,7 +140,7 @@
         }
     },
     "6": {
-        "speaker": "Taki Shiina & Soyo Nagasaki",
+        "speaker": "Taki & Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -159,11 +159,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 26
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "7": {
-        "speaker": "Taki Shiina & Soyo Nagasaki",
+        "speaker": "Taki & Soyo",
         "spans": [
             {
                 "html": "style='color:#7777ff'",
@@ -189,6 +197,14 @@
                     "font": {},
                     "fontSize": {},
                     "letterSpacing": {}
+                }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 26
+                },
+                {
+                    "fontSize": {}
                 }
             ]
         }
@@ -263,7 +279,7 @@
         }
     },
     "11": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -286,7 +302,7 @@
         }
     },
     "12": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -309,7 +325,7 @@
         }
     },
     "13": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -332,7 +348,7 @@
         }
     },
     "14": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -355,7 +371,7 @@
         }
     },
     "15": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -378,7 +394,7 @@
         }
     },
     "16": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -401,7 +417,7 @@
         }
     },
     "17": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -424,7 +440,7 @@
         }
     },
     "18": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -447,7 +463,7 @@
         }
     },
     "19": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -470,7 +486,7 @@
         }
     },
     "20": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -677,7 +693,7 @@
         }
     },
     "29": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -746,7 +762,7 @@
         }
     },
     "32": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -792,7 +808,7 @@
         }
     },
     "34": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -925,6 +941,14 @@
                     "font": {},
                     "fontSize": {},
                     "letterSpacing": {}
+                }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 32
+                },
+                {
+                    "fontSize": {}
                 }
             ]
         }
@@ -1091,7 +1115,7 @@
         }
     },
     "47": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1183,7 +1207,7 @@
         }
     },
     "51": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1275,7 +1299,7 @@
         }
     },
     "55": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1367,7 +1391,7 @@
         }
     },
     "59": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1552,7 +1576,7 @@
         }
     },
     "66": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1575,7 +1599,7 @@
         }
     },
     "67": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1598,7 +1622,7 @@
         }
     },
     "68": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1668,7 +1692,7 @@
         }
     },
     "70": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1691,7 +1715,7 @@
         }
     },
     "71": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1830,7 +1854,7 @@
         }
     },
     "76": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1853,7 +1877,7 @@
         }
     },
     "77": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1922,7 +1946,7 @@
         }
     },
     "80": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -1945,7 +1969,7 @@
         }
     },
     "81": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2014,7 +2038,7 @@
         }
     },
     "84": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2037,7 +2061,7 @@
         }
     },
     "85": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2060,7 +2084,7 @@
         }
     },
     "86": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2083,7 +2107,7 @@
         }
     },
     "87": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2106,7 +2130,7 @@
         }
     },
     "88": {
-        "speaker": "Taki Shiina & Soyo Nagasaki",
+        "speaker": "Taki & Soyo",
         "spans": [
             {
                 "html": "style='color:#ffdd88'",
@@ -2121,10 +2145,19 @@
                 "text": "Danser, danser encore, à notre guise"
             }
         ],
-        "atts": []
+        "atts": {
+            "nameBox": [
+                {
+                    "fontSize": 26
+                },
+                {
+                    "fontSize": {}
+                }
+            ]
+        }
     },
     "89": {
-        "speaker": "Taki Shiina & Soyo Nagasaki",
+        "speaker": "Taki & Soyo",
         "spans": [
             {
                 "html": "style='color:#7777ff'",
@@ -2139,7 +2172,16 @@
                 "text": "Et célébrer ce jour"
             }
         ],
-        "atts": []
+        "atts": {
+            "nameBox": [
+                {
+                    "fontSize": 26
+                },
+                {
+                    "fontSize": {}
+                }
+            ]
+        }
     },
     "90": {
         "speaker": "",
@@ -2165,7 +2207,7 @@
         }
     },
     "91": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2234,7 +2276,7 @@
         }
     },
     "94": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2303,7 +2345,7 @@
         }
     },
     "97": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2326,7 +2368,7 @@
         }
     },
     "98": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2372,7 +2414,7 @@
         }
     },
     "100": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2533,7 +2575,7 @@
         }
     },
     "107": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2579,7 +2621,7 @@
         }
     },
     "109": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2602,7 +2644,7 @@
         }
     },
     "110": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2625,7 +2667,7 @@
         }
     },
     "111": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2648,7 +2690,7 @@
         }
     },
     "112": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2717,7 +2759,7 @@
         }
     },
     "115": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2740,7 +2782,7 @@
         }
     },
     "116": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2786,7 +2828,7 @@
         }
     },
     "118": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2809,7 +2851,7 @@
         }
     },
     "119": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2878,7 +2920,7 @@
         }
     },
     "122": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -2924,7 +2966,7 @@
         }
     },
     "124": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -3016,7 +3058,7 @@
         }
     },
     "128": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -3039,7 +3081,7 @@
         }
     },
     "129": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",

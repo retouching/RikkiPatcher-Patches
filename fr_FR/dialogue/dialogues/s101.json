@@ -1,6 +1,6 @@
 {
     "0": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -23,7 +23,7 @@
         }
     },
     "1": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -46,7 +46,7 @@
         }
     },
     "2": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -69,7 +69,7 @@
         }
     },
     "3": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -186,7 +186,7 @@
         }
     },
     "8": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -209,7 +209,7 @@
         }
     },
     "9": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -257,7 +257,7 @@
         }
     },
     "11": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -280,7 +280,7 @@
         }
     },
     "12": {
-        "speaker": "Tomori Takamatsu",
+        "speaker": "Tomori",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -303,7 +303,7 @@
         }
     },
     "13": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -326,7 +326,7 @@
         }
     },
     "14": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -498,7 +498,7 @@
         }
     },
     "20": {
-        "speaker": "Tomori Takamatsu",
+        "speaker": "Tomori",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -521,7 +521,7 @@
         }
     },
     "21": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -544,7 +544,7 @@
         }
     },
     "22": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -567,7 +567,7 @@
         }
     },
     "23": {
-        "speaker": "Soyo Nagasaki",
+        "speaker": "Soyo",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -590,7 +590,7 @@
         }
     },
     "24": {
-        "speaker": "Anon Chihaya",
+        "speaker": "Anon",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -613,7 +613,7 @@
         }
     },
     "25": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -636,7 +636,7 @@
         }
     },
     "26": {
-        "speaker": "Umiri Yahata",
+        "speaker": "Umiri",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -659,7 +659,7 @@
         }
     },
     "27": {
-        "speaker": "Umiri Yahata",
+        "speaker": "Umiri",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -682,7 +682,7 @@
         }
     },
     "28": {
-        "speaker": "Sakiko Togawa",
+        "speaker": "Sakiko",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -774,7 +774,7 @@
         }
     },
     "32": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -797,7 +797,7 @@
         }
     },
     "33": {
-        "speaker": "Soyo Nagasaki & Umiri Yahata",
+        "speaker": "Soyo & Umiri",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -820,11 +820,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 24
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "34": {
-        "speaker": "Anon Chihaya",
+        "speaker": "Anon",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -847,7 +855,7 @@
         }
     },
     "35": {
-        "speaker": "Raana Kaname & Tomori Takamatsu",
+        "speaker": "Raana & Tomori",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -870,11 +878,19 @@
                     "fontSize": {},
                     "letterSpacing": {}
                 }
+            ],
+            "nameBox": [
+                {
+                    "fontSize": 19
+                },
+                {
+                    "fontSize": {}
+                }
             ]
         }
     },
     "36": {
-        "speaker": "Tomori Takamatsu",
+        "speaker": "Tomori",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
@@ -897,7 +913,7 @@
         }
     },
     "37": {
-        "speaker": "Taki Shiina",
+        "speaker": "Taki",
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
