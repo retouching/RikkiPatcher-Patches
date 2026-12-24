@@ -11,11 +11,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -32,11 +34,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -74,11 +80,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -88,18 +96,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se sentait toujours aussi faible. Elle remua : sa peau collait de partout. Elle avait dû transpirer à grosses gouttes."
+                "text": "Elle se sentait toujours aussi faible. Elle remua : sa peau collait de partout. Elle avait \ndû transpirer à grosses gouttes."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -116,11 +126,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -137,11 +149,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -158,11 +172,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -179,11 +195,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -200,11 +218,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -221,11 +241,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -242,11 +264,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -263,11 +287,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -284,11 +310,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -298,18 +326,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le ciel était très sombre. Il devait pleuvoir à verse, dehors, et pourtant, sans qu'elle sache pourquoi, la pluie paraissait muette."
+                "text": "Le ciel était très sombre. Il devait pleuvoir à verse, dehors, et pourtant, sans qu'elle \nsache pourquoi, la pluie paraissait muette."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -326,11 +356,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -340,18 +372,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais une sensation de froid, au bord des narines, ne la laissa pas broyer du noir bien longtemps. Devant elle, sur le plancher, quelques points ronds étaient apparus, d'un rouge à blesser les yeux."
+                "text": "Mais une sensation de froid, au bord des narines, ne la laissa pas broyer du noir bien \nlongtemps. Devant elle, sur le plancher, quelques points ronds étaient apparus, d'un \nrouge à blesser les yeux."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -368,11 +402,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -389,11 +425,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -410,11 +448,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -424,18 +464,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dilué, le sang se déployait dans l'eau comme de la soie, puis disparaissait, aspiré par le trou noir de la bonde."
+                "text": "Dilué, le sang se déployait dans l'eau comme de la soie, puis disparaissait, aspiré par \nle trou noir de la bonde."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -452,11 +494,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -473,11 +517,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -494,11 +540,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -515,11 +563,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -529,18 +579,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sans savoir pourquoi, elle se sentait aiguillonnée par une urgence féroce, comme si quelque chose la poursuivait, ou comme si elle allait basculer dans le vide. Impossible de tenir en place, impossible de retrouver son calme."
+                "text": "Sans savoir pourquoi, elle se sentait aiguillonnée par une urgence féroce, comme si \nquelque chose la poursuivait, ou comme si elle allait basculer dans le vide. Impossible \nde tenir en place, impossible de retrouver son calme."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -557,11 +609,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -578,11 +632,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -599,11 +655,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -620,11 +678,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 48
+                    "fontSize": 48,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -641,11 +701,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -662,11 +724,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -676,18 +740,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le miroir de la salle de bains ne servait plus depuis longtemps : il avait disparu sous un voile de poussière et de calcaire. Au travers, Taki crut distinguer, floue, une ligne d'écriture."
+                "text": "Le miroir de la salle de bains ne servait plus depuis longtemps : il avait disparu \nsous un voile de poussière et de calcaire. Au travers, Taki crut distinguer, floue, une \nligne d'écriture."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -697,18 +763,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle puisa de l'eau au creux de sa main, la jeta sur la glace et frotta deux coups à la va-vite. Le verre poussa un crissement strident."
+                "text": "Elle puisa de l'eau au creux de sa main, la jeta sur la glace et frotta deux coups à la \nva-vite. Le verre poussa un crissement strident."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -725,11 +793,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -746,11 +816,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

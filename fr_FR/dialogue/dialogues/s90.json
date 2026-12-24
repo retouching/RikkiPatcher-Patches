@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un parfait dans chaque main, Taki trouva une place libre près de la buvette et s'y assit."
+                "text": "Un parfait dans chaque main, Taki trouva une place libre près de la \nbuvette et s'y assit."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana n'avait pas fini de dire « bon appétit » qu'elle s'enfournait déjà une énorme cuillerée. Les années aidant, elle avait appris les bonnes manières. Enfin, quelques-unes."
+                "text": "Raana n'avait pas fini de dire « bon appétit » qu'elle s'enfournait déjà une \nénorme cuillerée. Les années aidant, elle avait appris les bonnes manières. \nEnfin, quelques-unes."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -74,11 +80,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -95,11 +103,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -116,11 +126,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -137,11 +149,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -158,11 +172,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -179,11 +195,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -193,18 +211,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Surgir sans rime ni raison, repartir sans rime ni raison, c'était du Raana tout craché. Et pourtant, quelque chose clochait."
+                "text": "Surgir sans rime ni raison, repartir sans rime ni raison, c'était du Raana tout craché. \nEt pourtant, quelque chose clochait."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -214,18 +234,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki repensa à cette répétition, quelque temps plus tôt, où Raana, épuisée, s'était endormie debout avant de partir sans dire au revoir."
+                "text": "Taki repensa à cette répétition, quelque temps plus tôt, où Raana, épuisée, s'était \nendormie debout avant de partir sans dire au revoir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -242,11 +264,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -256,18 +280,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce matin, ne disait-elle pas être déjà venue la voir ? Et quand Taki lui avait demandé pourquoi, pas de réponse."
+                "text": "Ce matin, ne disait-elle pas être déjà venue la voir ? Et quand Taki lui avait demandé \npourquoi, pas de réponse."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -284,11 +310,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -305,11 +333,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -319,18 +349,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À peine l'avait-elle appelée que Taki s'aperçut d'une chose : elle ne savait pas comment poser sa question."
+                "text": "À peine l'avait-elle appelée que Taki s'aperçut d'une chose : elle ne savait pas \ncomment poser sa question."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -340,18 +372,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Euh... Au fait, l'autographe que tu m'avais demandé, t'en as vraiment plus besoin ? Si tu l'as promis à une camarade, vaut mieux tenir parole."
+                "text": "Euh... Au fait, l'autographe que tu m'avais demandé, t'en as vraiment plus besoin ? Si \ntu l'as promis à une camarade, vaut mieux tenir parole."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -368,11 +402,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -389,11 +425,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -410,11 +448,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -431,11 +471,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -452,11 +494,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -473,11 +517,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -487,18 +533,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'est vrai que les étudiants de dernière année, si près du diplôme, sont généralement déjà en stage ou au travail."
+                "text": "C'est vrai que les étudiants de dernière année, si près du diplôme, sont généralement \ndéjà en stage ou au travail."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -515,11 +563,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -536,11 +586,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -557,11 +609,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -578,11 +632,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -592,18 +648,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au fait, à la fac, ça se passe comment, en ce moment ? Avec le diplôme qui approche, tu dois être débordée."
+                "text": "Au fait, à la fac, ça se passe comment, en ce moment ? Avec le diplôme qui approche, \ntu dois être débordée."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -620,11 +678,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -634,18 +694,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Euh... À la fac, ça se passe comment, en ce moment ? Avec le diplôme qui approche, tu dois être débordée."
+                "text": "Euh... À la fac, ça se passe comment, en ce moment ? Avec le diplôme qui approche, tu \ndois être débordée."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -662,11 +724,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -683,11 +747,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -704,11 +770,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -725,11 +793,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -746,11 +816,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -760,18 +832,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Attends, celui de cette année, tu l'as écrit avec Tomori, non ? Et il est encore trop court ?"
+                "text": "Attends, celui de cette année, tu l'as écrit avec Tomori, non ? Et il est \nencore trop court ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -788,11 +862,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -809,11 +885,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -830,11 +908,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -851,11 +931,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -865,18 +947,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'an dernier, t'as tellement séché qu'il te manquait des crédits et que t'as redoublé : ça, d'accord, c'est ta faute... Mais avec ton niveau, si tu fais ton devoir sérieusement, y a pas de raison qu'on te le valide pas, non ?"
+                "text": "L'an dernier, t'as tellement séché qu'il te manquait des crédits et que t'as redoublé : \nça, d'accord, c'est ta faute... Mais avec ton niveau, si tu fais ton devoir sérieusement, \ny a pas de raison qu'on te le valide pas, non ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -893,11 +977,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -907,18 +993,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'est pas vrai... Quand y a un problème, tu le dis plus tôt ! Le diplôme, c'est dans deux mois ! Et si tu redoubles encore, hein ?! Pour le rythme, je peux t'aider un peu, là, ces jours-ci... Mais la mélodie, c'est à toi de l'écrire !"
+                "text": "C'est pas vrai... Quand y a un problème, tu le dis plus tôt ! Le diplôme, c'est dans \ndeux mois ! Et si tu redoubles encore, hein ?! Pour le rythme, je peux t'aider un peu, \nlà, ces jours-ci... Mais la mélodie, c'est à toi de l'écrire !"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -935,11 +1023,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -956,11 +1046,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -977,11 +1069,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -998,11 +1092,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1019,11 +1115,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1040,11 +1138,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1061,11 +1161,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1075,18 +1177,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais elle comprit soudain que ces généralités de bon sens n'avaient aucune prise sur le phénomène assis en face d'elle."
+                "text": "Mais elle comprit soudain que ces généralités de bon sens n'avaient aucune prise sur \nle phénomène assis en face d'elle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1096,18 +1200,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "D'ailleurs, quiconque connaissait Raana avait bien du mal à l'imaginer dans un métier sans musique. Pourvu qu'on ait le niveau, le diplôme n'est qu'un bout de papier. Sur cette planète, les rock stars passées par l'enseignement supérieur se comptent sur les doigts de la main."
+                "text": "D'ailleurs, quiconque connaissait Raana avait bien du mal à l'imaginer dans un métier sans \nmusique. Pourvu qu'on ait le niveau, le diplôme n'est qu'un bout de papier. Sur cette planète, \nles rock stars passées par l'enseignement supérieur se comptent sur les doigts de la main."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1117,18 +1223,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Du reste, le jour où Raana avait annoncé qu'elle tenterait l'école supérieure de musique, tout le groupe en avait été un peu surpris."
+                "text": "Du reste, le jour où Raana avait annoncé qu'elle tenterait l'école supérieure de \nmusique, tout le groupe en avait été un peu surpris."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1138,18 +1246,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Qu'une guitariste comme elle, toute de talent et d'instinct, aille se perfectionner dans une de ces institutions qui font autorité, et où l'on vous dresse un peu, personne ne s'y attendait."
+                "text": "Qu'une guitariste comme elle, toute de talent et d'instinct, aille se perfectionner \ndans une de ces institutions qui font autorité, et où l'on vous dresse un peu, \npersonne ne s'y attendait."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1159,18 +1269,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais pour Raana, vivre entourée de musique du matin au soir, ce devait être le bonheur. Elles s'étaient donc contentées de se réjouir pour elle."
+                "text": "Mais pour Raana, vivre entourée de musique du matin au soir, ce devait être le \nbonheur. Elles s'étaient donc contentées de se réjouir pour elle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1180,18 +1292,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Seulement, depuis deux ans, entre ses propres affaires et celles du groupe, Taki ne savait plus où donner de la tête, et elle n'avait plus guère pris de nouvelles de Raana."
+                "text": "Seulement, depuis deux ans, entre ses propres affaires et celles du groupe, Taki ne \nsavait plus où donner de la tête, et elle n'avait plus guère pris de nouvelles de Raana."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1201,18 +1315,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ça te plaît, la fac ? Tu t'y fais ? Vous avez quoi, comme cours ? Ces inquiétudes de parent d'élève n'étaient pas du ressort de Taki. Et puis Raana était adulte, elle saurait bien prendre soin d'elle-même."
+                "text": "Ça te plaît, la fac ? Tu t'y fais ? Vous avez quoi, comme cours ? Ces inquiétudes de \nparent d'élève n'étaient pas du ressort de Taki. Et puis Raana était adulte, elle saurait \nbien prendre soin d'elle-même."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1222,18 +1338,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Redoubler, voilà qui lui ressemblait assez. Elle allait où bon lui semblait, n'en faisait qu'à sa tête, négligeait ses cours, rendait des mémoires trop courts : sous aucun angle elle n'avait l'air d'une étudiante digne de ce nom."
+                "text": "Redoubler, voilà qui lui ressemblait assez. Elle allait où bon lui semblait, n'en faisait \nqu'à sa tête, négligeait ses cours, rendait des mémoires trop courts : sous aucun angle \nelle n'avait l'air d'une étudiante digne de ce nom."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1243,18 +1361,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La première fois, personne n'y avait fait attention. Cette année, avec un petit coup de main de tout le monde, l'obstacle ne serait pas bien difficile à franchir."
+                "text": "La première fois, personne n'y avait fait attention. Cette année, avec un petit coup de \nmain de tout le monde, l'obstacle ne serait pas bien difficile à franchir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1271,11 +1391,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1292,11 +1414,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1306,18 +1430,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pourquoi Raana se souciait si peu de son diplôme. Pourquoi elle venait sans cesse la trouver, sans jamais parvenir à dire quoi que ce soit."
+                "text": "Pourquoi Raana se souciait si peu de son diplôme. Pourquoi elle venait sans cesse la \ntrouver, sans jamais parvenir à dire quoi que ce soit."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1334,11 +1460,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1348,18 +1476,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... C'est pas que ce soit interdit. Mais enfin, ça fait quatre, non, cinq ans que t'étudies là-bas. Si t'as pas ton diplôme, tous tes efforts auront servi à rien, non ?"
+                "text": "... C'est pas que ce soit interdit. Mais enfin, ça fait quatre, non, cinq ans que t'étudies \nlà-bas. Si t'as pas ton diplôme, tous tes efforts auront servi à rien, non ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1369,18 +1499,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "T'as hâte, toi aussi, d'en finir avec les mémoires et les devoirs, non ? De faire un peu plus ce qui te plaît ?"
+                "text": "T'as hâte, toi aussi, d'en finir avec les mémoires et les devoirs, non ? De faire un peu \nplus ce qui te plaît ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1390,18 +1522,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki le remarqua seulement alors : en face d'elle, la cuillère s'était immobilisée depuis un bon moment."
+                "text": "Taki le remarqua seulement alors : en face d'elle, la cuillère s'était immobilisée depuis \nun bon moment."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1418,11 +1552,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1439,11 +1575,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1460,11 +1598,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1481,11 +1621,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1502,11 +1644,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1523,11 +1667,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1544,11 +1690,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1565,11 +1713,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1586,11 +1736,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1607,11 +1759,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1621,18 +1775,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ça y est, à moi la vie de musicienne pro... Peut-être même que je croiserai mon idole en coulisses... Oh là là, oh là là, à partir d'aujourd'hui, faut que je travaille deux fois plus !!"
+                "text": "Ça y est, à moi la vie de musicienne pro... Peut-être même que je croiserai mon \nidole en coulisses... Oh là là, oh là là, à partir d'aujourd'hui, faut que je travaille \ndeux fois plus !!"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1642,18 +1798,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Par contre, dans deux semaines, je pars en stage intensif à la boîte. À part pour la remise des diplômes, j'aurai sûrement plus le temps de repasser à la fac, bouh..."
+                "text": "Par contre, dans deux semaines, je pars en stage intensif à la boîte. À part pour la \nremise des diplômes, j'aurai sûrement plus le temps de repasser à la fac, bouh..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1670,11 +1828,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1691,11 +1851,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1705,18 +1867,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et toi, Raana, on t'a proposé quoi ? Douée comme t'es, les groupes doivent se battre pour t'avoir !"
+                "text": "Et toi, Raana, on t'a proposé quoi ? Douée comme t'es, les groupes doivent se \nbattre pour t'avoir !"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1733,11 +1897,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1747,18 +1913,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ah, tu parles du groupe où tu joues en ce moment, celui des petites salles de concert ? Je suis allée vous voir, une fois, pour toi. La batteuse, je l'aime bien ! Tu me décrocherais pas un autographe, un de ces quatre~~ ?"
+                "text": "Ah, tu parles du groupe où tu joues en ce moment, celui des petites salles de \nconcert ? Je suis allée vous voir, une fois, pour toi. La batteuse, je l'aime bien ! Tu me \ndécrocherais pas un autographe, un de ces quatre~~ ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1775,11 +1943,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1796,11 +1966,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1810,18 +1982,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais vous êtes pas passées pro, si je me souviens bien ? Et en ce moment, on vous voit plus beaucoup. Vous avez signé un contrat ? C'est payé ?"
+                "text": "Mais vous êtes pas passées pro, si je me souviens bien ? Et en ce moment, on vous \nvoit plus beaucoup. Vous avez signé un contrat ? C'est payé ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1838,11 +2012,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1852,18 +2028,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Oh là là, Raana, mais tu sais vraiment rien de rien ! On va être diplômées, on peut plus vivre comme des gamines qui pensent à rien ! Et t'as déjà redoublé une fois, toi !"
+                "text": "Oh là là, Raana, mais tu sais vraiment rien de rien ! On va être diplômées, on peut \nplus vivre comme des gamines qui pensent à rien ! Et t'as déjà redoublé une fois, toi !"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1873,18 +2051,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Toi aussi, il faut que tu penses à ton avenir ! Avec un talent pareil, tu vas quand même pas t'enterrer à vie dans un groupe amateur qui passera jamais pro !"
+                "text": "Toi aussi, il faut que tu penses à ton avenir ! Avec un talent pareil, tu vas quand \nmême pas t'enterrer à vie dans un groupe amateur qui passera jamais pro !"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1894,18 +2074,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ou alors, une fois dans la boîte, je me renseigne pour te recommander... Travailler avec toi, Raana, ce serait chouette..."
+                "text": "Ou alors, une fois dans la boîte, je me renseigne pour te recommander... Travailler \navec toi, Raana, ce serait chouette..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1922,11 +2104,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1943,11 +2127,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1964,11 +2150,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1985,11 +2173,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2006,11 +2196,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2020,18 +2212,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Libre et insouciant, le chat errant avait trouvé une maison, et c'était à présent la liberté qui lui faisait peur."
+                "text": "Libre et insouciant, le chat errant avait trouvé une maison, et c'était à présent la \nliberté qui lui faisait peur."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2048,11 +2242,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2069,11 +2265,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2090,11 +2288,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2104,18 +2304,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana poussa vers Taki son parfait au matcha à moitié mangé. La crème et le matcha avaient fondu en une bouillie collante au fond de la coupe, des coulures s'accrochaient encore aux parois : l'ensemble n'avait pas fière allure."
+                "text": "Raana poussa vers Taki son parfait au matcha à moitié mangé. La crème et le matcha \navaient fondu en une bouillie collante au fond de la coupe, des coulures s'accrochaient \nencore aux parois : l'ensemble n'avait pas fière allure."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2132,11 +2334,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2153,11 +2357,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2174,11 +2380,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2195,11 +2403,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2209,18 +2419,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki prit le parfait, puis tendit la main vers la cuillère que tenait Raana. Leurs doigts se touchèrent. Ça collait."
+                "text": "Taki prit le parfait, puis tendit la main vers la cuillère que tenait Raana. Leurs doigts \nse touchèrent. Ça collait."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2237,11 +2449,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2258,11 +2472,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2279,11 +2495,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2300,11 +2518,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2321,11 +2541,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2342,11 +2564,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2363,11 +2587,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2384,11 +2610,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2405,11 +2633,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2426,11 +2656,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2440,18 +2672,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur quoi l'étudiante, qui croulait sous son mémoire mais trouvait toujours le temps de vadrouiller, empoigna la salariée par la manche sans lui demander son avis et lui fit une petite démonstration de vigueur juvénile."
+                "text": "Sur quoi l'étudiante, qui croulait sous son mémoire mais trouvait toujours le temps de \nvadrouiller, empoigna la salariée par la manche sans lui demander son avis et lui fit \nune petite démonstration de vigueur juvénile."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2468,11 +2702,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2489,11 +2725,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2510,11 +2748,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2531,11 +2771,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

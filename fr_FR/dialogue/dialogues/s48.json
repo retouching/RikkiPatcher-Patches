@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Grosse caisse, caisse claire, grosse caisse, caisse claire. Encore et encore, à vitesse constante. Le cours était fini, mais la petite, toujours assise à la batterie, s'en donnait à cœur joie, sans paraître songer le moins du monde à rentrer."
+                "text": "Grosse caisse, caisse claire, grosse caisse, caisse claire. Encore et encore, à vitesse \nconstante. Le cours était fini, mais la petite, toujours assise à la batterie, s'en donnait \nà cœur joie, sans paraître songer le moins du monde à rentrer."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La professeure s'était adossée au mur, un peu à l'écart, la mine distraite. Seule sa semelle, qui battait la mesure, trahissait qu'elle écoutait encore."
+                "text": "La professeure s'était adossée au mur, un peu à l'écart, la mine distraite. Seule sa \nsemelle, qui battait la mesure, trahissait qu'elle écoutait encore."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -46,18 +50,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une version ultra-simplifiée de « Billie Jean ». Ce n'était pas ce qu'elle avait donné à travailler mais, comme récréation de débutante, il n'y avait rien à redire. Taki n'était pas obligée de mordre à tout propos."
+                "text": "Une version ultra-simplifiée de « Billie Jean ». Ce n'était pas ce qu'elle avait donné à \ntravailler mais, comme récréation de débutante, il n'y avait rien à redire. Taki n'était \npas obligée de mordre à tout propos."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -67,18 +73,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ça fait une demi-heure que le cours est fini. Et toujours personne pour venir chercher Hina ?)"
+                "text": "(Ça fait une demi-heure que le cours est fini. Et toujours personne pour venir \nchercher Hina ?)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -88,18 +96,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La professeure jeta un coup d'œil à son élève et sortit son téléphone. Ce genre de situation était visiblement monnaie courante : même elle, simple professeure de musique après l'école, avait les parents dans ses contacts."
+                "text": "La professeure jeta un coup d'œil à son élève et sortit son téléphone. Ce genre de \nsituation était visiblement monnaie courante : même elle, simple professeure de \nmusique après l'école, avait les parents dans ses contacts."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -116,11 +126,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -137,11 +149,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -151,18 +165,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Il se fait tard... Autant l'emmener s'asseoir au fast-food d'en bas, et envoyer un message à ses parents.)"
+                "text": "(Il se fait tard... Autant l'emmener s'asseoir au fast-food d'en bas, et envoyer un \nmessage à ses parents.)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -172,18 +188,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette fois, le rythme se défit pour de bon. Une enfant ne sait pas encore bien cacher ce dont elle a envie : que papa et maman viennent la chercher, par exemple. Ou que sa sévère professeure lui fasse un compliment."
+                "text": "Cette fois, le rythme se défit pour de bon. Une enfant ne sait pas encore bien cacher \nce dont elle a envie : que papa et maman viennent la chercher, par exemple. Ou que \nsa sévère professeure lui fasse un compliment."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -193,18 +211,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La professeure, le nez sur son écran, pianotait toujours. Un regard incandescent n'allait pas tarder à lui roussir la manche."
+                "text": "La professeure, le nez sur son écran, pianotait toujours. Un regard incandescent \nn'allait pas tarder à lui roussir la manche."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -214,18 +234,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(... Tant que j'y suis, je préviens aussi Soyo : j'aurai sans doute une demi-heure de retard.)"
+                "text": "(... Tant que j'y suis, je préviens aussi Soyo : j'aurai sans doute une \ndemi-heure de retard.)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -242,11 +264,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -256,18 +280,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu as bien travaillé, continue comme ça. On s'arrête là pour aujourd'hui. Viens, je descends avec toi."
+                "text": "Tu as bien travaillé, continue comme ça. On s'arrête là pour aujourd'hui. Viens, je \ndescends avec toi."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

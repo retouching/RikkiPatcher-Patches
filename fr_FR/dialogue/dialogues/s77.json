@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Derrière la porte de la salle de bains l'attendait une sensation plus familière encore, cet écart de température anormal. La pièce entière avait tout d'une serre restée longtemps close ; dans cette étuve, son malaise n'en ressortait que davantage."
+                "text": "Derrière la porte de la salle de bains l'attendait une sensation plus familière encore, \ncet écart de température anormal. La pièce entière avait tout d'une serre restée \nlongtemps close ; dans cette étuve, son malaise n'en ressortait que davantage."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -32,11 +34,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -67,18 +73,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le loquet du vasistas lui parut hors d'atteinte : les deux premiers gestes, à eux seuls, l'avaient presque vidée de ses forces."
+                "text": "Le loquet du vasistas lui parut hors d'atteinte : les deux premiers gestes, à eux seuls, \nl'avaient presque vidée de ses forces."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -88,18 +96,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ses jambes, qui tremblaient comme des feuilles, la portaient à peine. Elle n'eut d'autre choix que de s'affaler à moitié sur le lave-linge, près de la porte."
+                "text": "Ses jambes, qui tremblaient comme des feuilles, la portaient à peine. Elle n'eut d'autre \nchoix que de s'affaler à moitié sur le lave-linge, près de la porte."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -116,11 +126,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -130,18 +142,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "De désespoir, elle en aurait presque ri. La dernière fois, elle était restée évanouie jusque tard dans la nuit. Et cette fois ? Combien de temps faudrait-il à Tomori pour démonter la porte et trouver Taki sans connaissance ?"
+                "text": "De désespoir, elle en aurait presque ri. La dernière fois, elle était restée évanouie \njusque tard dans la nuit. Et cette fois ? Combien de temps faudrait-il à Tomori pour \ndémonter la porte et trouver Taki sans connaissance ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -158,11 +172,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -172,18 +188,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le dernier fil encore tendu dans sa conscience se rompit. Taki Shiina jeta un ultime regard au temps affiché dans le miroir, puis glissa à terre ; son dos heurta le sol avec un bruit sourd."
+                "text": "Le dernier fil encore tendu dans sa conscience se rompit. Taki Shiina jeta un ultime \nregard au temps affiché dans le miroir, puis glissa à terre ; son dos heurta le sol avec \nun bruit sourd."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -200,11 +218,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -221,11 +241,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -235,18 +257,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais Taki n'avait plus ce calme du premier rêve, quand elle regardait sa vie entière aller lentement se jeter dans la mer."
+                "text": "Mais Taki n'avait plus ce calme du premier rêve, quand elle regardait sa vie entière \naller lentement se jeter dans la mer."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -256,18 +280,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Son affolement courait en tous sens sans trouver d'issue ; à force de tourner en rond, son angoisse brassait l'océan tout entier."
+                "text": "Son affolement courait en tous sens sans trouver d'issue ; à force de tourner en rond, \nson angoisse brassait l'océan tout entier."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -277,18 +303,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un tourbillon en naquit, de panique et de colère. À mesure que l'attente s'étirait, il se comprimait, se condensait, toujours plus étroit, toujours plus profond."
+                "text": "Un tourbillon en naquit, de panique et de colère. À mesure que l'attente s'étirait, il se \ncomprimait, se condensait, toujours plus étroit, toujours plus profond."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -298,18 +326,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On aurait dit une plaie percée au poinçon dans la surface de la mer. Et le tourbillon, à force de rétrécir, finit par former un cercle parfait."
+                "text": "On aurait dit une plaie percée au poinçon dans la surface de la mer. Et le tourbillon, \nà force de rétrécir, finit par former un cercle parfait."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -326,11 +356,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -347,11 +379,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -361,18 +395,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Son regard glissa du bord du tourbillon vers le centre. Là où il aurait dû y avoir de l'eau, ou le fond de la mer, il n'y avait plus qu'un rond de vide, éblouissant. Par l'autre bout, la lumière s'y engouffrait et déferlait vers la surface. Puis une gemme couleur d'ambre vint le boucher."
+                "text": "Son regard glissa du bord du tourbillon vers le centre. Là où il aurait dû y avoir de l'eau, ou le \nfond de la mer, il n'y avait plus qu'un rond de vide, éblouissant. Par l'autre bout, la lumière s'y \nengouffrait et déferlait vers la surface. Puis une gemme couleur d'ambre vint le boucher."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -389,12 +425,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.47,
-                    "fontSize": 20
+                    "fontSize": 20,
+                    "letterSpacing": 1,
+                    "alpha": 0.47
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -405,18 +443,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La gemme d'ambre disparut avec le tourbillon. Taki, qui regardait tout depuis le ciel, tomba à l'eau, et ce contact humide lui mit les nerfs à vif."
+                "text": "La gemme d'ambre disparut avec le tourbillon. Taki, qui regardait tout depuis le ciel, \ntomba à l'eau, et ce contact humide lui mit les nerfs à vif."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -426,18 +466,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Images, émotions : tout, dans ce rêve, était plus net que dans le précédent. La raison se passait de commentaire."
+                "text": "Images, émotions : tout, dans ce rêve, était plus net que dans le précédent. La raison \nse passait de commentaire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -454,11 +496,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -468,18 +512,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle avait hurlé, de guerre lasse. Mais sa gorge avait beau vibrer, aucun son n'en sortait. C'est derrière elle que mugit la sirène d'un énorme paquebot, comme si la trachée qui reliait ses poumons à ses cordes vocales était elle-même une sirène gorgée de vapeur."
+                "text": "Elle avait hurlé, de guerre lasse. Mais sa gorge avait beau vibrer, aucun son n'en sortait. C'est \nderrière elle que mugit la sirène d'un énorme paquebot, comme si la trachée qui reliait ses \npoumons à ses cordes vocales était elle-même une sirène gorgée de vapeur."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -489,18 +535,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Son hurlement s'éteignit en même temps que ce vacarme à rendre sourd. Du milieu des flots, elle se retourna : l'ombre colossale du paquebot occupait tout son champ de vision et, à la proue, une tache semblait plus noire encore que le reste."
+                "text": "Son hurlement s'éteignit en même temps que ce vacarme à rendre sourd. Du milieu \ndes flots, elle se retourna : l'ombre colossale du paquebot occupait tout son champ de \nvision et, à la proue, une tache semblait plus noire encore que le reste."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -517,11 +565,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -538,11 +588,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -552,18 +604,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au grondement du navire qui s'ébranlait se mêla le gargouillement de l'eau dans ses oreilles, et les vagues qu'il soulevait la plaquèrent sous la surface. Sa conscience coulait, remontait, coulait encore, quand elle heurta quelque chose de dur."
+                "text": "Au grondement du navire qui s'ébranlait se mêla le gargouillement de l'eau dans ses \noreilles, et les vagues qu'il soulevait la plaquèrent sous la surface. Sa conscience \ncoulait, remontait, coulait encore, quand elle heurta quelque chose de dur."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -580,11 +634,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -601,11 +657,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -615,18 +673,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se redressa à grand-peine et força ses yeux à se fixer sur ces chiffres qu'elle aurait voulu ne plus jamais voir : les minutes avaient baissé de 3."
+                "text": "Elle se redressa à grand-peine et força ses yeux à se fixer sur ces chiffres qu'elle \naurait voulu ne plus jamais voir : les minutes avaient baissé de 3."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -643,11 +703,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -657,18 +719,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle tourna la tête vers la porte. Dans un silence irréel, celle-ci tremblait de toute sa carcasse ; la poignée ronde, verrouillée, tournait tant bien que mal. Quelqu'un essayait d'ouvrir."
+                "text": "Elle tourna la tête vers la porte. Dans un silence irréel, celle-ci tremblait de toute sa \ncarcasse ; la poignée ronde, verrouillée, tournait tant bien que mal. Quelqu'un \nessayait d'ouvrir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -678,18 +742,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce fut comme une décharge électrique : elle comprit ce qu'étaient, dans son rêve, ce cercle parfait à la surface de la mer et cette touche d'ambre au fond de l'étroite ouverture."
+                "text": "Ce fut comme une décharge électrique : elle comprit ce qu'étaient, dans son rêve, \nce cercle parfait à la surface de la mer et cette touche d'ambre au fond de \nl'étroite ouverture."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -706,11 +772,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -727,11 +795,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -741,18 +811,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle mesura presque aussitôt la gravité de la situation. Tomori s'était aperçue qu'il venait de se passer quelque chose, sans savoir quoi. Et Taki avait encore dans les oreilles les vagues de sa noyade : ça bourdonnait, elle n'entendait rien."
+                "text": "Elle mesura presque aussitôt la gravité de la situation. Tomori s'était aperçue qu'il \nvenait de se passer quelque chose, sans savoir quoi. Et Taki avait encore dans les \noreilles les vagues de sa noyade : ça bourdonnait, elle n'entendait rien."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -769,11 +841,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -783,18 +857,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ces maudits évanouissements ne cessaient de la pousser en avant. Le premier l'avait acculée, avec dix jours devant elle et pas un de plus, et l'avait forcée à bouger, à tenter quelque chose."
+                "text": "Ces maudits évanouissements ne cessaient de la pousser en avant. Le premier l'avait \nacculée, avec dix jours devant elle et pas un de plus, et l'avait forcée à bouger, à \ntenter quelque chose."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -804,18 +880,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et voilà que celui-ci la poussait au bord du vide et la forçait à donner l'explication qu'elle avait résolu de ne pas donner."
+                "text": "Et voilà que celui-ci la poussait au bord du vide et la forçait à donner l'explication \nqu'elle avait résolu de ne pas donner."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -825,18 +903,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Comment je fais pour le cacher à Tomori ? Je ne vais même pas entendre ce qu'elle me demande...)"
+                "text": "(Comment je fais pour le cacher à Tomori ? Je ne vais même pas entendre ce qu'elle \nme demande...)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -853,11 +933,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -867,18 +949,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le visage de Tomori, au bord des larmes, lui apparut. Taki Shiina sentit son cœur se serrer d'un coup."
+                "text": "Le visage de Tomori, au bord des larmes, lui apparut. Taki Shiina sentit son cœur se \nserrer d'un coup."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -895,11 +979,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -909,18 +995,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La porte trembla encore. La voix de Tomori lui parvint, très vague : une intonation, guère plus, et pas un mot de reconnaissable."
+                "text": "La porte trembla encore. La voix de Tomori lui parvint, très vague : une intonation, \nguère plus, et pas un mot de reconnaissable."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -930,18 +1018,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je ne peux pas attendre que mes oreilles se remettent complètement. Plus je traîne, plus Tomori va s'affoler.)"
+                "text": "(Je ne peux pas attendre que mes oreilles se remettent complètement. Plus je traîne, \nplus Tomori va s'affoler.)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -958,11 +1048,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -979,11 +1071,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1000,11 +1094,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1021,11 +1117,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1042,11 +1140,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1063,11 +1163,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1084,12 +1186,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.1,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.1
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1107,12 +1211,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.2,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.2
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1130,12 +1236,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.3,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.3
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1153,12 +1261,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.4,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.4
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1169,18 +1279,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, impossible d'avoir une conversation normale avec Tomori.)"
+                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, impossible d'avoir une \nconversation normale avec Tomori.)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1197,11 +1309,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1211,18 +1325,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle poussa un profond soupir et déverrouilla la porte. Le visage qui apparut devant Tomori était défait, épuisé par la tension."
+                "text": "Elle poussa un profond soupir et déverrouilla la porte. Le visage qui apparut devant \nTomori était défait, épuisé par la tension."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1239,11 +1355,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1253,18 +1371,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Même si ma mort est déjà écrite... mes derniers jours ne doivent pas tuer Tomori à petit feu.)"
+                "text": "(Même si ma mort est déjà écrite... mes derniers jours ne doivent pas tuer \nTomori à petit feu.)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1281,11 +1401,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1302,11 +1424,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1323,12 +1447,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.1,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.1
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1346,12 +1472,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.2,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.2
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1369,12 +1497,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.3,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.3
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1392,12 +1522,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.4,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.4
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1408,18 +1540,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, impossible d'avoir une conversation normale avec Tomori.)"
+                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, impossible d'avoir une \nconversation normale avec Tomori.)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1436,11 +1570,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1457,11 +1593,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1471,18 +1609,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'angoisse lui desséchait le palais, où traînait encore le goût du mijoté ; elle brûlait d'envie de se rincer la bouche au robinet. Mais le bruit de l'eau aurait alerté Tomori davantage, et elle dut se contenter de se lécher les lèvres une fois de plus."
+                "text": "L'angoisse lui desséchait le palais, où traînait encore le goût du mijoté ; elle brûlait \nd'envie de se rincer la bouche au robinet. Mais le bruit de l'eau aurait alerté Tomori \ndavantage, et elle dut se contenter de se lécher les lèvres une fois de plus."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1499,11 +1639,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1520,11 +1662,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1534,18 +1678,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit une profonde inspiration, déverrouilla la porte et fit de son mieux pour que ses premiers mots esquivent l'inquiétude dans les yeux de Tomori."
+                "text": "Elle prit une profonde inspiration, déverrouilla la porte et fit de son mieux pour que \nses premiers mots esquivent l'inquiétude dans les yeux de Tomori."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

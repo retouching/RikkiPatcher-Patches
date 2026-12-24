@@ -11,11 +11,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -32,11 +34,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -74,11 +80,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -95,11 +103,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -109,18 +119,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le soleil se levait comme d'habitude et, comme d'habitude, les moineaux s'étaient mis dès cinq heures à casser les oreilles du voisinage."
+                "text": "Le soleil se levait comme d'habitude et, comme d'habitude, les moineaux s'étaient mis \ndès cinq heures à casser les oreilles du voisinage."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -130,18 +142,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle avait donc passé un jour et une nuit dans la salle de batterie, dans le noir complet."
+                "text": "Elle avait donc passé un jour et une nuit dans la salle de batterie, dans \nle noir complet."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -151,18 +165,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Par civisme, et pour rester en bons termes avec les voisins, Taki avait sérieusement renforcé l'insonorisation de la pièce dès son emménagement. Elle y avait ajouté des doubles rideaux occultants, pour mieux se concentrer."
+                "text": "Par civisme, et pour rester en bons termes avec les voisins, Taki avait sérieusement \nrenforcé l'insonorisation de la pièce dès son emménagement. Elle y avait ajouté des \ndoubles rideaux occultants, pour mieux se concentrer."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -172,18 +188,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Grâce à quoi elle avait pu, en pleine nuit, casser quatre baguettes comme une possédée sans qu'un voisin furieux ou la police vienne frapper à sa porte."
+                "text": "Grâce à quoi elle avait pu, en pleine nuit, casser quatre baguettes comme une \npossédée sans qu'un voisin furieux ou la police vienne frapper à sa porte."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -200,11 +218,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -214,18 +234,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans cette pièce close, censée la couper de tout ce qui changeait au-dehors, Taki avait pourtant senti venir le matin. Et elle avait murmuré sans y penser cette phrase des nuits blanches, où l'excitation se mêle à la culpabilité."
+                "text": "Dans cette pièce close, censée la couper de tout ce qui changeait au-dehors, Taki avait \npourtant senti venir le matin. Et elle avait murmuré sans y penser cette phrase des \nnuits blanches, où l'excitation se mêle à la culpabilité."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -235,18 +257,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Combien de fois avait-elle senti la nuit lui filer sous les pieds, puis le jour se lever lentement à ses côtés ? Pression acoustique, air, pesanteur : le changement descendait sur vous comme une révélation. La Terre semblait offrir aux pauvres diables encore debout une démonstration de rotation en direct."
+                "text": "Combien de fois avait-elle senti la nuit lui filer sous les pieds, puis le jour se lever lentement à ses \ncôtés ? Pression acoustique, air, pesanteur : le changement descendait sur vous comme une révélation. \nLa Terre semblait offrir aux pauvres diables encore debout une démonstration de rotation en direct."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 32,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -263,11 +287,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -277,18 +303,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si elle s'était réfugiée ici, c'était pourtant pour ne plus rien voir qui lui rappelle l'heure. Sa fureur épuisée, elle s'était recroquevillée sous la batterie comme au fond d'une forteresse, à chercher dans ce vide une sécurité qui ne rimait à rien."
+                "text": "Si elle s'était réfugiée ici, c'était pourtant pour ne plus rien voir qui lui rappelle \nl'heure. Sa fureur épuisée, elle s'était recroquevillée sous la batterie comme au fond \nd'une forteresse, à chercher dans ce vide une sécurité qui ne rimait à rien."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -298,18 +326,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un long moment passa encore. Puis un petit carré de lumière apparut près de ses pieds. Taki releva un peu la tête."
+                "text": "Un long moment passa encore. Puis un petit carré de lumière apparut près de ses \npieds. Taki releva un peu la tête."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -319,18 +349,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était le bracelet qu'elle avait emporté la veille au soir, dans un dernier espoir, pour mesurer son pouls. Il s'était connecté tout seul, allez savoir quand, au Bluetooth de son téléphone, et prenait le relais pour lui signaler qu'une amie avait publié quelque chose."
+                "text": "C'était le bracelet qu'elle avait emporté la veille au soir, dans un dernier espoir, pour mesurer \nson pouls. Il s'était connecté tout seul, allez savoir quand, au Bluetooth de son téléphone, et \nprenait le relais pour lui signaler qu'une amie avait publié quelque chose."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -347,11 +379,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -361,18 +395,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle allait renfouir la tête dans ses bras quand elle aperçut, du coin de l'œil, le bout de message tronqué qui tenait sur le minuscule écran."
+                "text": "Elle allait renfouir la tête dans ses bras quand elle aperçut, du coin de l'œil, le bout \nde message tronqué qui tenait sur le minuscule écran."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -389,11 +425,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -410,11 +448,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -431,11 +471,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -452,11 +494,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -473,11 +517,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -494,11 +540,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -508,18 +556,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "D'ordinaire, sur les réseaux, Raana donnait autant de nouvelles qu'une personne portée disparue. Et voilà qu'elle se levait aux aurores pour publier quelque chose. Ce n'était pourtant pas Anon Chihaya, qui ne pouvait ni se lever tôt ni faire une insomnie sans s'en vanter sur Insta."
+                "text": "D'ordinaire, sur les réseaux, Raana donnait autant de nouvelles qu'une personne portée disparue. \nEt voilà qu'elle se levait aux aurores pour publier quelque chose. Ce n'était pourtant pas Anon \nChihaya, qui ne pouvait ni se lever tôt ni faire une insomnie sans s'en vanter sur Insta."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 33,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -529,18 +579,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était vraiment trop intrigant. Taki attrapa le bracelet, mais impossible d'ouvrir la publication : il ne faisait que transmettre les notifications. Pour en savoir plus, il fallait retourner chercher le téléphone dans la chambre."
+                "text": "C'était vraiment trop intrigant. Taki attrapa le bracelet, mais impossible d'ouvrir la \npublication : il ne faisait que transmettre les notifications. Pour en savoir plus, il \nfallait retourner chercher le téléphone dans la chambre."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -557,11 +609,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -578,11 +632,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -592,18 +648,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les chats sont ainsi faits : ils vous surprennent toujours aux moments les plus incongrus."
+                "text": "Les chats sont ainsi faits : ils vous surprennent toujours aux moments les \nplus incongrus."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -613,18 +671,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il fallait tout de même remercier Raana : grâce à elle, Taki découvrait qu'elle était encore capable de curiosité."
+                "text": "Il fallait tout de même remercier Raana : grâce à elle, Taki découvrait qu'elle était \nencore capable de curiosité."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -634,18 +694,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le bracelet à la main, Taki se leva. Même dans le noir complet, elle savait où trouver la porte."
+                "text": "Le bracelet à la main, Taki se leva. Même dans le noir complet, elle savait où \ntrouver la porte."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -655,18 +717,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce qui ne l'empêcha pas de buter contre une baguette cassée, dont les échardes lui piquèrent cruellement le pied."
+                "text": "Ce qui ne l'empêcha pas de buter contre une baguette cassée, dont les échardes lui \npiquèrent cruellement le pied."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -683,11 +747,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

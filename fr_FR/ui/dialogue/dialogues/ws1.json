@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki réfléchissait au programme de la journée quand, soudain, un avertissement sourd fit vibrer son bureau."
+                "text": "Taki réfléchissait au programme de la journée quand, soudain, un avertissement sourd \nfit vibrer son bureau."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,11 +27,11 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Si tu es libre, on se voit ce soir ? Tu n'as qu'à me rejoindre directement après ton travail. Depuis la dernière fois, tout le monde s'inquiète pour toi. "
+                "text": "« Si tu es libre, on se voit ce soir ? Tu n'as qu'à me rejoindre directement après ton \ntravail. Depuis la dernière fois, tout le monde s'inquiète pour toi. "
             },
             {
                 "html": "style='color:#ff0000'",
-                "text": "D'ici quelques jours, je vais peut-être devoir partir pour Hokkaido."
+                "text": "D'ici quelques jours, \nje vais peut-être devoir partir pour Hokkaido."
             },
             {
                 "html": "style='color:#FfFffF'",
@@ -40,11 +42,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -61,11 +65,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -75,18 +81,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un rendez-vous... à ce stade. Taki Shiina se frotta le visage. Elle avait les joues raides : parce qu'elle sortait du lit ou pour une tout autre raison, allez savoir."
+                "text": "Un rendez-vous... à ce stade. Taki Shiina se frotta le visage. Elle avait les joues \nraides : parce qu'elle sortait du lit ou pour une tout autre raison, allez savoir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -96,18 +104,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se savait piètre comédienne : sonder les autres l'air de rien, à propos d'une crise qui tenait du délire, et sans éveiller les soupçons, ce n'était pas dans ses cordes. On la prenait pour qui, Anon Chihaya ? Soyo Nagasaki ?"
+                "text": "Elle se savait piètre comédienne : sonder les autres l'air de rien, à propos d'une crise \nqui tenait du délire, et sans éveiller les soupçons, ce n'était pas dans ses cordes. On la \nprenait pour qui, Anon Chihaya ? Soyo Nagasaki ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -117,18 +127,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La sollicitude brûlante, les questions pleines de douceur : voilà ce qui laissait Taki Shiina sans défense. Pour ne pas être percée à jour, le mieux était encore de se terrer sur son territoire."
+                "text": "La sollicitude brûlante, les questions pleines de douceur : voilà ce qui laissait Taki \nShiina sans défense. Pour ne pas être percée à jour, le mieux était encore de se terrer \nsur son territoire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -138,18 +150,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cela dit, ce qu'on trouverait une fois l'emballage percé, Taki Shiina elle-même n'aurait pas pu le garantir à cent pour cent. Elle avait beau être la réponse en personne, elle n'avait qu'une hypothèse."
+                "text": "Cela dit, ce qu'on trouverait une fois l'emballage percé, Taki Shiina elle-même n'aurait \npas pu le garantir à cent pour cent. Elle avait beau être la réponse en personne, elle \nn'avait qu'une hypothèse."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -166,11 +180,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -180,18 +196,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina reposa son téléphone face contre le bureau, exactement là où elle l'avait laissé au départ."
+                "text": "Taki Shiina reposa son téléphone face contre le bureau, exactement là où elle l'avait \nlaissé au départ."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -201,18 +219,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(« Inutile de répondre », qu'elle dit... Mais qui irait à un rendez-vous sans dire un mot ?)"
+                "text": "(« Inutile de répondre », qu'elle dit... Mais qui irait à un rendez-vous sans \ndire un mot ?)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -229,11 +249,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

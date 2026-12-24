@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori fouilla dans une pile de feuilles bien rangée et en tira bientôt une, qu'elle tendit à Taki, qui l'avait suivie."
+                "text": "Tomori fouilla dans une pile de feuilles bien rangée et en tira bientôt une, qu'elle \ntendit à Taki, qui l'avait suivie."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -32,11 +34,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -67,18 +73,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Presque rien, là-dessus, ne méritait le nom d'histoire. C'étaient surtout des mots : des mots seuls, des mots reliés entre eux, des mots noyés sous l'encre, des mots encerclés d'un trait, encore et encore..."
+                "text": "Presque rien, là-dessus, ne méritait le nom d'histoire. C'étaient surtout des mots : des \nmots seuls, des mots reliés entre eux, des mots noyés sous l'encre, des mots encerclés \nd'un trait, encore et encore..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -95,11 +103,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -109,18 +119,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Comme pour bien montrer son importance, un mot plus gros que les autres occupait tout le coin de la page, en haut à gauche : « Vivre »."
+                "text": "Comme pour bien montrer son importance, un mot plus gros que les autres occupait \ntout le coin de la page, en haut à gauche : « Vivre »."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -130,18 +142,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À côté, un point d'interrogation de la même taille. Puis la pointe du stylo était passée et repassée sur les deux : Tomori avait tout raturé. Et sur les ruines du mot, elle l'avait réécrit, en plus petit : « Vivre ? »"
+                "text": "À côté, un point d'interrogation de la même taille. Puis la pointe du stylo était passée \net repassée sur les deux : Tomori avait tout raturé. Et sur les ruines du mot, elle \nl'avait réécrit, en plus petit : « Vivre ? »"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -151,18 +165,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le mot renaissait et, avec lui, une foule de questions surgirent dans la tête de Taki Shiina."
+                "text": "Le mot renaissait et, avec lui, une foule de questions surgirent dans la tête \nde Taki Shiina."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -179,11 +195,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -193,18 +211,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Des questions sans réponse. Taki chercha des phrases plus longues. Il y en avait, plantées sans prévenir au milieu des mots, très loin les unes des autres, sur le papier comme dans l'histoire."
+                "text": "Des questions sans réponse. Taki chercha des phrases plus longues. Il y en avait, \nplantées sans prévenir au milieu des mots, très loin les unes des autres, sur le papier \ncomme dans l'histoire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -214,18 +234,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale avait enfin trouvé une racine à son goût. L'arbre était bien assez vieux, et l'on voyait encore à son pied les trous minuscules que d'autres cigales avaient percés pour boire. À son réveil, elle n'aurait plus qu'à se régaler."
+                "text": "La cigale avait enfin trouvé une racine à son goût. L'arbre était bien assez vieux, et \nl'on voyait encore à son pied les trous minuscules que d'autres cigales avaient percés \npour boire. À son réveil, elle n'aurait plus qu'à se régaler."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -235,18 +257,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale se réveilla dans son trou d'arbre et cria à la ronde : « Il y a quelqu'un ?! » « Ohé ? » Mais personne ne répondit. À l'entrée du trou, le vent était bien plus froid que lorsqu'elle s'était endormie."
+                "text": "La cigale se réveilla dans son trou d'arbre et cria à la ronde : « Il y a quelqu'un ?! » \n« Ohé ? » Mais personne ne répondit. À l'entrée du trou, le vent était bien plus froid \nque lorsqu'elle s'était endormie."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -256,18 +280,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle pourrait peut-être hiberner ? Elle n'avait jamais essayé de s'endormir en été, et craignait un peu de se réveiller en cours de route."
+                "text": "Elle pourrait peut-être hiberner ? Elle n'avait jamais essayé de s'endormir en été, et \ncraignait un peu de se réveiller en cours de route."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -284,11 +310,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -305,11 +333,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -326,11 +356,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -340,18 +372,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pourquoi est-ce que la cigale voudrait voir l'hiver ? Et qu'est-ce qui la déciderait, pour de bon, à « aller voir l'hiver » ?"
+                "text": "Pourquoi est-ce que la cigale voudrait voir l'hiver ? Et qu'est-ce qui la déciderait, \npour de bon, à « aller voir l'hiver » ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -368,11 +402,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -382,18 +418,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Parce qu'elle ne l'a jamais vu ? Parce qu'un personnage lui en a parlé et l'a rendue curieuse ? Ou tout simplement parce que l'hiver est là, quelque part ?"
+                "text": "Parce qu'elle ne l'a jamais vu ? Parce qu'un personnage lui en a parlé et l'a rendue \ncurieuse ? Ou tout simplement parce que l'hiver est là, quelque part ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -403,18 +441,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Aucune de ces raisons n'est mauvaise, mais elles ne suffisent pas à lui faire prendre une décision aussi importante, si loin de sa vie de tous les jours."
+                "text": "Aucune de ces raisons n'est mauvaise, mais elles ne suffisent pas à lui faire prendre \nune décision aussi importante, si loin de sa vie de tous les jours."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -424,18 +464,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et si, un beau matin, elle découvrait en se réveillant que quelque chose avait changé en elle ?"
+                "text": "Et si, un beau matin, elle découvrait en se réveillant que quelque chose avait \nchangé en elle ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -452,11 +494,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -473,11 +517,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -487,18 +533,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À l'approche de l'automne, elle a l'impression que ses forces la quittent, un peu plus chaque jour."
+                "text": "À l'approche de l'automne, elle a l'impression que ses forces la quittent, un peu \nplus chaque jour."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -515,11 +563,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -529,18 +579,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce cœur réglé comme une horloge, Taki le sentit enfin s'arrêter net, l'espace d'un instant. Son visage devait l'avoir trahie."
+                "text": "Ce cœur réglé comme une horloge, Taki le sentit enfin s'arrêter net, l'espace d'un \ninstant. Son visage devait l'avoir trahie."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -550,18 +602,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle jeta un coup d'œil furtif à Tomori, en espérant qu'elle n'avait rien vu. Tomori ne regardait que le bout de ses pieds et semblait réfléchir à la suite."
+                "text": "Elle jeta un coup d'œil furtif à Tomori, en espérant qu'elle n'avait rien vu. Tomori ne \nregardait que le bout de ses pieds et semblait réfléchir à la suite."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -571,18 +625,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si c'est un événement aussi brutal qui lui fait comprendre qu'« il est temps de faire quelque chose », alors le sens de sa vie devient plus clair aussi, non ?"
+                "text": "Si c'est un événement aussi brutal qui lui fait comprendre qu'« il est temps de faire \nquelque chose », alors le sens de sa vie devient plus clair aussi, non ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -599,11 +655,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -620,11 +678,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -634,18 +694,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Commençons par ce qui a rendu la cigale curieuse de l'hiver. Il était une fois une cigale..."
+                "text": "Commençons par ce qui a rendu la cigale curieuse de l'hiver. Il était une \nfois une cigale..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -655,18 +717,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il était une fois une cigale. Les cigales, on les imagine toujours en chœur, à se répondre dans tout le bois ; celle-ci était toute seule."
+                "text": "Il était une fois une cigale. Les cigales, on les imagine toujours en chœur, à se \nrépondre dans tout le bois ; celle-ci était toute seule."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -676,18 +740,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand elle sortit de terre et entonna la première chanson de sa vie, aucune compagne ne reprit son refrain ni ne lui donna la réplique. Autour d'elle, tout se taisait."
+                "text": "Quand elle sortit de terre et entonna la première chanson de sa vie, aucune compagne \nne reprit son refrain ni ne lui donna la réplique. Autour d'elle, tout se taisait."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -697,18 +763,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle ne s'en inquiéta pas longtemps : elle voyait enfin le monde au-dessus de la terre, et son petit abdomen débordait d'une joie brûlante. Toute cette ardeur qui ne savait où aller, il fallait bien qu'elle la chante."
+                "text": "Elle ne s'en inquiéta pas longtemps : elle voyait enfin le monde au-dessus de la terre, \net son petit abdomen débordait d'une joie brûlante. Toute cette ardeur qui ne savait \noù aller, il fallait bien qu'elle la chante."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -718,18 +786,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Alors elle chanta, chanta encore, et une voix finit par se joindre à la sienne : une drôle de voix, un drôle d'accent, on n'y comprenait rien. Mais enfin, quelqu'un chantait avec elle."
+                "text": "Alors elle chanta, chanta encore, et une voix finit par se joindre à la sienne : une \ndrôle de voix, un drôle d'accent, on n'y comprenait rien. Mais enfin, quelqu'un \nchantait avec elle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -746,11 +816,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -767,11 +839,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -781,18 +855,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'été était si long qu'on pouvait reprendre cent fois la même chanson sans en voir le bout. Ils chantèrent d'abord ensemble, à qui chanterait le plus fort. Quand ils furent fatigués, ils chantèrent chacun leur tour. Et quand ils furent plus fatigués encore, ils s'assirent pour souffler et bavarder."
+                "text": "L'été était si long qu'on pouvait reprendre cent fois la même chanson sans en voir le bout. Ils \nchantèrent d'abord ensemble, à qui chanterait le plus fort. Quand ils furent fatigués, ils chantèrent \nchacun leur tour. Et quand ils furent plus fatigués encore, ils s'assirent pour souffler et bavarder."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 33,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -802,18 +878,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le grillon avait la langue bien pendue. Il avait vu le monde avant la cigale, disait-il, et il en savait forcément plus long. Les splendeurs de la ville, la vie des champs : une fois lancé, il ne s'arrêtait plus. Et sur ses ailes, l'archet frottait les cordes à toute allure pour l'accompagner."
+                "text": "Le grillon avait la langue bien pendue. Il avait vu le monde avant la cigale, disait-il, et il en \nsavait forcément plus long. Les splendeurs de la ville, la vie des champs : une fois lancé, il ne \ns'arrêtait plus. Et sur ses ailes, l'archet frottait les cordes à toute allure pour l'accompagner."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -823,18 +901,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ce qu'il préférait raconter, c'étaient les choses qui n'étaient pas encore arrivées et qui allaient arriver : la pluie qui tomberait dans quelques heures, ou bien l'automne et l'hiver, qui viendraient dans longtemps, longtemps. Les saisons étaient son sujet favori."
+                "text": "Mais ce qu'il préférait raconter, c'étaient les choses qui n'étaient pas encore arrivées et qui \nallaient arriver : la pluie qui tomberait dans quelques heures, ou bien l'automne et l'hiver, qui \nviendraient dans longtemps, longtemps. Les saisons étaient son sujet favori."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -844,18 +924,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'automne, il fait frais ! Le soleil est si loin de l'herbe qu'il ne trouve sûrement rien à manger. Il a tellement faim qu'il n'a plus la force de chauffer personne !"
+                "text": "L'automne, il fait frais ! Le soleil est si loin de l'herbe qu'il ne trouve sûrement rien à \nmanger. Il a tellement faim qu'il n'a plus la force de chauffer personne !"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -865,18 +947,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les feuilles aussi deviennent toutes fines, toutes cassantes. De toute façon, moi, je n'aime pas ça : c'est trop sec, comme le carton que mangent les humains, il n'y a pas de jus."
+                "text": "Les feuilles aussi deviennent toutes fines, toutes cassantes. De toute façon, moi, \nje n'aime pas ça : c'est trop sec, comme le carton que mangent les humains, il \nn'y a pas de jus."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -886,18 +970,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale ne savait pas mâcher comme font les sauterelles : elle ne vivait, ou presque, que de la sève des arbres. Le goût du carton, elle n'en avait donc aucune idée. Mais les choses toutes sèches, elle n'aimait pas ça non plus."
+                "text": "La cigale ne savait pas mâcher comme font les sauterelles : elle ne vivait, ou presque, \nque de la sève des arbres. Le goût du carton, elle n'en avait donc aucune idée. Mais \nles choses toutes sèches, elle n'aimait pas ça non plus."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -922,11 +1008,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -936,18 +1024,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et la conversation glissa plus loin encore dans le temps, jusqu'à l'hiver, qui était bien plus mystérieux que l'automne."
+                "text": "Et la conversation glissa plus loin encore dans le temps, jusqu'à l'hiver, qui était bien \nplus mystérieux que l'automne."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -957,18 +1047,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans le peuple des cigales, les plus vieilles notaient sur les arbres, avant de perdre leurs forces, comment commençait l'automne. Et chaque année, parmi les éclaireuses qui pointaient la tête hors de terre avant toutes les autres, il y en avait pour attraper le printemps par la queue."
+                "text": "Dans le peuple des cigales, les plus vieilles notaient sur les arbres, avant de perdre leurs forces, \ncomment commençait l'automne. Et chaque année, parmi les éclaireuses qui pointaient la tête \nhors de terre avant toutes les autres, il y en avait pour attraper le printemps par la queue."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -978,18 +1070,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais celles-là, notre cigale ne les avait jamais rencontrées. Le printemps, l'automne, elle n'y connaissait déjà pas grand-chose. Alors l'hiver, n'en parlons pas !"
+                "text": "Mais celles-là, notre cigale ne les avait jamais rencontrées. Le printemps, l'automne, \nelle n'y connaissait déjà pas grand-chose. Alors l'hiver, n'en parlons pas !"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1006,11 +1100,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1020,18 +1116,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'hiver, c'est la saison qui vient après l'automne. Toutes les feuilles tombent, il n'y a plus rien à manger, et il y a de la neige."
+                "text": "L'hiver, c'est la saison qui vient après l'automne. Toutes les feuilles tombent, il n'y a \nplus rien à manger, et il y a de la neige."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1048,11 +1146,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1069,11 +1169,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1090,11 +1192,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1111,11 +1215,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1125,18 +1231,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pour se représenter ce blanc, la cigale cherchait déjà à quoi d'autre comparer la neige. Mais le grillon vit venir la question. Il lui coupa la parole et prit un air très savant."
+                "text": "Pour se représenter ce blanc, la cigale cherchait déjà à quoi d'autre comparer \nla neige. Mais le grillon vit venir la question. Il lui coupa la parole et prit un \nair très savant."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1146,18 +1254,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Plus blanche que tooout ce que tu peux imaginer ! À côté d'elle, les choses blanches deviennent noires comme de l'encre, et elles en meurent de honte."
+                "text": "Plus blanche que tooout ce que tu peux imaginer ! À côté d'elle, les choses blanches \ndeviennent noires comme de l'encre, et elles en meurent de honte."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1167,18 +1277,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale en avait presque le tournis. Un blanc plus blanc que tout ce qu'on peut imaginer, à quoi est-ce que ça ressemble ? Et l'encre, c'est noir comment ?"
+                "text": "La cigale en avait presque le tournis. Un blanc plus blanc que tout ce qu'on peut \nimaginer, à quoi est-ce que ça ressemble ? Et l'encre, c'est noir comment ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1195,11 +1307,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1216,11 +1330,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1237,11 +1353,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1251,18 +1369,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori leva la tête. Son stylo, qui notait l'essentiel à toute vitesse à mesure qu'elle racontait, s'arrêta lui aussi."
+                "text": "Tomori leva la tête. Son stylo, qui notait l'essentiel à toute vitesse à mesure qu'elle \nracontait, s'arrêta lui aussi."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1279,11 +1399,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1300,11 +1422,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1321,11 +1445,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1335,18 +1461,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Oui. On surnomme le grillon « l'insecte des trois saisons ». L'hiver, il ne l'a jamais vraiment vu, lui non plus, et la neige encore moins. Alors en fait, il ne sait pas comment la décrire."
+                "text": "Oui. On surnomme le grillon « l'insecte des trois saisons ». L'hiver, il ne l'a jamais \nvraiment vu, lui non plus, et la neige encore moins. Alors en fait, il ne sait pas \ncomment la décrire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1356,18 +1484,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki ne savait pas trop quoi répondre. Que le grillon faisait le malin en décrivant ce qu'il n'avait jamais vu ? Ou qu'une simple phrase, c'était un peu court pour que la cigale s'intéresse à la neige ?"
+                "text": "Taki ne savait pas trop quoi répondre. Que le grillon faisait le malin en décrivant ce \nqu'il n'avait jamais vu ? Ou qu'une simple phrase, c'était un peu court pour que la \ncigale s'intéresse à la neige ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1384,11 +1514,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1398,18 +1530,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais la cigale ne savait pas que le grillon n'avait jamais vu la neige, lui non plus. Alors, tout au long de cet été que la chaleur rendait interminable, elle l'interrogeait sur la neige, encore et encore."
+                "text": "Mais la cigale ne savait pas que le grillon n'avait jamais vu la neige, lui non plus. \nAlors, tout au long de cet été que la chaleur rendait interminable, elle l'interrogeait \nsur la neige, encore et encore."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1419,18 +1553,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle savait déjà que la neige était blanche et glacée. Elle apprit que la neige était épaisse et lourde, qu'elle emmitouflait tout ce qu'elle recouvrait, et que là-dessous, le froid du dehors n'entrait pas."
+                "text": "Elle savait déjà que la neige était blanche et glacée. Elle apprit que la neige était \népaisse et lourde, qu'elle emmitouflait tout ce qu'elle recouvrait, et que là-dessous, le \nfroid du dehors n'entrait pas."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1440,18 +1576,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle apprit que la neige était bonne. « Année neigeuse, année fructueuse », disait le grillon, qui ne tarissait pas d'éloges sur les années fructueuses. Et puisque la neige venait les annoncer, elle devait être aussi bonne qu'elles."
+                "text": "Elle apprit que la neige était bonne. « Année neigeuse, année fructueuse », disait le \ngrillon, qui ne tarissait pas d'éloges sur les années fructueuses. Et puisque la neige \nvenait les annoncer, elle devait être aussi bonne qu'elles."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1468,11 +1606,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1482,18 +1622,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Quand tu verras la neige, tu comprendras ! » La phrase lui revenait de temps à autre. Les récits du grillon avaient semé dans son cœur une graine d'impatience."
+                "text": "« Quand tu verras la neige, tu comprendras ! » La phrase lui revenait de temps à \nautre. Les récits du grillon avaient semé dans son cœur une graine d'impatience."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1510,11 +1652,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1531,11 +1675,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1545,18 +1691,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Oui, la cigale comprend qu'elle va mourir. Elle dort de plus en plus, elle mange de moins en moins, et parfois elle se réveille en sursaut au milieu de la nuit, avec une envie de chanter plus forte qu'elle."
+                "text": "Oui, la cigale comprend qu'elle va mourir. Elle dort de plus en plus, elle mange de \nmoins en moins, et parfois elle se réveille en sursaut au milieu de la nuit, avec une \nenvie de chanter plus forte qu'elle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1566,18 +1714,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se dit bien que c'est peut-être la pression de l'air qui baisse, juste avant l'automne, jusqu'au jour où..."
+                "text": "Elle se dit bien que c'est peut-être la pression de l'air qui baisse, juste avant \nl'automne, jusqu'au jour où..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1594,11 +1744,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1615,11 +1767,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1629,18 +1783,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cet événement-là, il faut encore que j'y réfléchisse. En tout cas, un avenir inconnu, qu'elle n'avait pas imaginé, s'approche d'elle plus vite que l'hiver."
+                "text": "Cet événement-là, il faut encore que j'y réfléchisse. En tout cas, un avenir inconnu, \nqu'elle n'avait pas imaginé, s'approche d'elle plus vite que l'hiver."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1650,18 +1806,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais le plus important, c'est ce qui change en elle une fois qu'elle le sait. À ton avis, Taki, qu'est-ce que la cigale a envie de faire, là ?"
+                "text": "Mais le plus important, c'est ce qui change en elle une fois qu'elle le sait. À ton avis, \nTaki, qu'est-ce que la cigale a envie de faire, là ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1671,18 +1829,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je... Elle, au début, il lui faut forcément un temps pour encaisser. Elle n'y croit pas, elle vérifie, et ensuite elle est triste."
+                "text": "Je... Elle, au début, il lui faut forcément un temps pour encaisser. Elle n'y croit pas, \nelle vérifie, et ensuite elle est triste."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1692,18 +1852,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et quand elle comprend qu'elle a peu de chances d'aller voir l'hiver, elle choisit sûrement de se consacrer à ce qui compte."
+                "text": "Et quand elle comprend qu'elle a peu de chances d'aller voir l'hiver, elle choisit \nsûrement de se consacrer à ce qui compte."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1720,11 +1882,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1741,11 +1905,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1762,11 +1928,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1776,18 +1944,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle pourrait peut-être hiberner. Elle n'avait jamais essayé de s'endormir en été, et craignait un peu de se réveiller en cours de route. Mais depuis quelque temps, elle dormait de plus en plus. Souvent, partie pour une petite sieste, elle ne rouvrait les yeux qu'au milieu de la nuit."
+                "text": "Elle pourrait peut-être hiberner. Elle n'avait jamais essayé de s'endormir en été, et craignait un \npeu de se réveiller en cours de route. Mais depuis quelque temps, elle dormait de plus en plus. \nSouvent, partie pour une petite sieste, elle ne rouvrait les yeux qu'au milieu de la nuit."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1804,11 +1974,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1818,18 +1990,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle passa en revue tout ce qu'elle avait préparé. De quoi manger au réveil, un abri sûr et bien chaud... Il ne restait plus qu'une chose à faire."
+                "text": "Elle passa en revue tout ce qu'elle avait préparé. De quoi manger au réveil, un abri \nsûr et bien chaud... Il ne restait plus qu'une chose à faire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1839,18 +2013,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle poussa la porte du grillon. Le maître de maison ne s'attendait visiblement pas à sa visite."
+                "text": "Elle poussa la porte du grillon. Le maître de maison ne s'attendait visiblement \npas à sa visite."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1867,11 +2043,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1888,11 +2066,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1902,18 +2082,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale lui résuma la situation et ce qu'elle avait décidé : tout allait de travers, alors autant dormir un bon coup."
+                "text": "La cigale lui résuma la situation et ce qu'elle avait décidé : tout allait de travers, \nalors autant dormir un bon coup."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1923,18 +2105,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le grillon l'écouta, et se tut longtemps, longtemps. Enfin, du fond de sa chambre, il tira une toute petite feuille."
+                "text": "Le grillon l'écouta, et se tut longtemps, longtemps. Enfin, du fond de sa chambre, il \ntira une toute petite feuille."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1944,18 +2128,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'est l'adresse que j'ai choisie pour hiberner. Si tu vois la neige, viens donc m'en apporter."
+                "text": "C'est l'adresse que j'ai choisie pour hiberner. Si tu vois la neige, viens donc \nm'en apporter."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1972,11 +2158,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1986,18 +2174,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce fut un rêve noir et profond, comme si elle était retournée sous la terre. Elle y avait passé autrefois des jours et des jours, sans pouvoir les compter, dans le noir et l'humidité, tout cela pour la chanson qu'elle chanterait une fois dehors."
+                "text": "Ce fut un rêve noir et profond, comme si elle était retournée sous la terre. Elle y \navait passé autrefois des jours et des jours, sans pouvoir les compter, dans le noir et \nl'humidité, tout cela pour la chanson qu'elle chanterait une fois dehors."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2007,18 +2197,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et voilà que cette chanson d'été touchait à sa fin. Fallait-il chanter aussi en hiver ? Elle ne savait pas. Le grillon avait dit qu'il hibernerait, lui aussi, et elle n'avait presque plus de public. Si elle ne composait pas en dormant, à quoi allait-elle rêver tout ce temps ?"
+                "text": "Et voilà que cette chanson d'été touchait à sa fin. Fallait-il chanter aussi en hiver ? Elle ne \nsavait pas. Le grillon avait dit qu'il hibernerait, lui aussi, et elle n'avait presque plus de public. \nSi elle ne composait pas en dormant, à quoi allait-elle rêver tout ce temps ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2028,18 +2220,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La question finit par tomber, elle aussi, dans ce rêve noir comme un puits. Les doutes y tombèrent, les mélodies y tombèrent, les pensées y tombèrent, et la cigale elle-même manqua d'y tomber."
+                "text": "La question finit par tomber, elle aussi, dans ce rêve noir comme un puits. Les doutes \ny tombèrent, les mélodies y tombèrent, les pensées y tombèrent, et la cigale \nelle-même manqua d'y tomber."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2049,18 +2243,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle dormait d'un sommeil si lourd qu'un instant, elle crut même ne plus jamais se réveiller. Mais elle avait encore la neige à voir !"
+                "text": "Elle dormait d'un sommeil si lourd qu'un instant, elle crut même ne plus jamais se \nréveiller. Mais elle avait encore la neige à voir !"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2070,18 +2266,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Alors, de toutes ses forces, la cigale roula sur elle-même et fit vibrer ses ailes. Et ses ailes fines secouèrent le noir, comme on secoue la pluie d'un jour gris."
+                "text": "Alors, de toutes ses forces, la cigale roula sur elle-même et fit vibrer ses ailes. Et ses \nailes fines secouèrent le noir, comme on secoue la pluie d'un jour gris."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2091,18 +2289,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Puis elle sentit le froid. En dormant, elle avait roulé hors de son trou d'arbre, et maintenant, tout autour, il n'y avait plus que du blanc, un blanc très pur."
+                "text": "Puis elle sentit le froid. En dormant, elle avait roulé hors de son trou d'arbre, et \nmaintenant, tout autour, il n'y avait plus que du blanc, un blanc très pur."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2119,11 +2319,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2133,18 +2335,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "D'abord, la cigale en oublia même d'être contente. Quel prodige ! Le monde d'avant s'était partagé en deux : l'un flottait à la surface, blanc et paisible ; l'autre se cachait tout au fond, mystérieux et familier."
+                "text": "D'abord, la cigale en oublia même d'être contente. Quel prodige ! Le monde d'avant \ns'était partagé en deux : l'un flottait à la surface, blanc et paisible ; l'autre se cachait \ntout au fond, mystérieux et familier."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2154,18 +2358,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale resta allongée sans bruit dans la neige. Sous ses pattes, la neige fondit peu à peu, et le contact de la terre, qu'elle connaissait bien, la ramena au monde d'avant. Elle se rappela que, dans ce monde-là, elle avait encore une promesse à tenir."
+                "text": "La cigale resta allongée sans bruit dans la neige. Sous ses pattes, la neige fondit peu à \npeu, et le contact de la terre, qu'elle connaissait bien, la ramena au monde d'avant. \nElle se rappela que, dans ce monde-là, elle avait encore une promesse à tenir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2175,18 +2381,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand il a neigé, les chemins ne sont pas commodes. La cigale mit bien longtemps à trouver le trou d'arbre qu'indiquait la petite feuille."
+                "text": "Quand il a neigé, les chemins ne sont pas commodes. La cigale mit bien longtemps à \ntrouver le trou d'arbre qu'indiquait la petite feuille."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2196,18 +2404,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le grillon était couché dans un tas de feuilles déjà un peu jaunes, déjà sèches. C'étaient sans doute ses provisions d'hiver, mais elles ne devaient plus être bien bonnes. Quel dommage, se dit la cigale."
+                "text": "Le grillon était couché dans un tas de feuilles déjà un peu jaunes, déjà sèches. \nC'étaient sans doute ses provisions d'hiver, mais elles ne devaient plus être bien \nbonnes. Quel dommage, se dit la cigale."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2217,18 +2427,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki était tout entière dans le conte, mais arrivée là, Tomori ne dit plus rien. Le front dans les mains, elle réfléchissait, les yeux au sol."
+                "text": "Taki était tout entière dans le conte, mais arrivée là, Tomori ne dit plus rien. Le front \ndans les mains, elle réfléchissait, les yeux au sol."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2238,18 +2450,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle cherchait encore, apparemment, comment agencer la suite. Taki, elle, avait déjà une fin, dans les grandes lignes."
+                "text": "Elle cherchait encore, apparemment, comment agencer la suite. Taki, elle, avait déjà \nune fin, dans les grandes lignes."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2266,11 +2480,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2280,18 +2496,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale le secoua doucement. Mais le grillon avait l'air de dormir à poings fermés, et il ne se réveilla pas."
+                "text": "La cigale le secoua doucement. Mais le grillon avait l'air de dormir à poings fermés, et \nil ne se réveilla pas."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2308,11 +2526,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2322,18 +2542,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Peut-être qu'il hiberne, lui aussi ? se dit la cigale. C'est bien dommage de manquer cette neige. »"
+                "text": "« Peut-être qu'il hiberne, lui aussi ? se dit la cigale. C'est bien dommage de \nmanquer cette neige. »"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2350,11 +2572,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2364,18 +2588,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Toute cette neige blanche fondrait à la fin de l'hiver. Mais une chanson, elle, peut passer de bouche en bouche pour toujours."
+                "text": "Toute cette neige blanche fondrait à la fin de l'hiver. Mais une chanson, elle, peut \npasser de bouche en bouche pour toujours."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2392,11 +2618,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2406,18 +2634,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et ce jour-là, elle pourrait aussi raconter au grillon comment était la neige, et ce qu'elle avait ressenti en la voyant."
+                "text": "Et ce jour-là, elle pourrait aussi raconter au grillon comment était la neige, et ce \nqu'elle avait ressenti en la voyant."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2434,11 +2664,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2448,18 +2680,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un texte trahit ce que son auteur a vécu, et l'humeur où il était en l'écrivant. Sans s'en apercevoir, Taki avait teint l'histoire de ses propres couleurs."
+                "text": "Un texte trahit ce que son auteur a vécu, et l'humeur où il était en l'écrivant. Sans \ns'en apercevoir, Taki avait teint l'histoire de ses propres couleurs."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2476,11 +2710,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2497,11 +2733,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2511,18 +2749,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La neige tombait de plus en plus dru. Elle allait boucher tout à fait l'entrée du trou quand la cigale, dans le peu de lumière qui restait, posa sur la feuille sèche sa toute dernière note."
+                "text": "La neige tombait de plus en plus dru. Elle allait boucher tout à fait l'entrée du trou \nquand la cigale, dans le peu de lumière qui restait, posa sur la feuille sèche sa \ntoute dernière note."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2539,11 +2779,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2553,18 +2795,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle commençait à avoir sommeil, elle aussi. Elle posa sa partition à côté du grillon : comme ça, à la fin de son hibernation, il la verrait tout de suite."
+                "text": "Elle commençait à avoir sommeil, elle aussi. Elle posa sa partition à côté du grillon : \ncomme ça, à la fin de son hibernation, il la verrait tout de suite."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2581,11 +2825,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2602,11 +2848,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2623,11 +2871,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2637,18 +2887,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki avait conclu d'un ton un peu abattu. En coupant court, elle espérait rendre la fin moins pessimiste."
+                "text": "Taki avait conclu d'un ton un peu abattu. En coupant court, elle espérait rendre la fin \nmoins pessimiste."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2665,11 +2917,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2686,11 +2940,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2700,18 +2956,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale a déjà vu l'hiver, elle a déjà vu toute cette neige blanche. Ce qu'elle voulait le plus au monde, elle l'a fait."
+                "text": "La cigale a déjà vu l'hiver, elle a déjà vu toute cette neige blanche. Ce qu'elle voulait \nle plus au monde, elle l'a fait."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2721,18 +2979,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pourquoi est-ce qu'elle aurait encore besoin d'écrire une chanson pour prouver au grillon qu'elle a vu la neige ?"
+                "text": "Pourquoi est-ce qu'elle aurait encore besoin d'écrire une chanson pour prouver au \ngrillon qu'elle a vu la neige ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2749,11 +3009,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2770,11 +3032,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2784,18 +3048,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était sorti presque tout seul. Maintenant que le plus dur était fait, Tomori y voyait clair et répondait sans se faire prier."
+                "text": "C'était sorti presque tout seul. Maintenant que le plus dur était fait, Tomori y voyait \nclair et répondait sans se faire prier."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2805,18 +3071,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais je me dis : si, dans un conte, une cigale peut vivre jusqu'à l'hiver, pourquoi est-ce que le grillon ne pourrait pas se réveiller de sa longue hibernation ?"
+                "text": "Mais je me dis : si, dans un conte, une cigale peut vivre jusqu'à l'hiver, pourquoi \nest-ce que le grillon ne pourrait pas se réveiller de sa longue hibernation ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2826,18 +3094,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et si la cigale réveillait le grillon à force de le secouer, pour qu'il se lève et vienne voir la neige ?"
+                "text": "Et si la cigale réveillait le grillon à force de le secouer, pour qu'il se lève et vienne \nvoir la neige ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2847,18 +3117,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ou alors, elle croit qu'il s'est évanoui de froid, et elle rappelle au grillon endormi tout ce qu'ils ont vécu ensemble ?"
+                "text": "Ou alors, elle croit qu'il s'est évanoui de froid, et elle rappelle au grillon endormi tout \nce qu'ils ont vécu ensemble ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2868,18 +3140,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Ça, c'est la feuille que tu m'avais donnée pour m'abriter de la pluie. Ça, c'est l'éclat de verre que tu avais trouvé, celui qui fait des arcs-en-ciel... »"
+                "text": "« Ça, c'est la feuille que tu m'avais donnée pour m'abriter de la pluie. Ça, c'est l'éclat \nde verre que tu avais trouvé, celui qui fait des arcs-en-ciel... »"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2896,11 +3170,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2910,18 +3186,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et bing, et bang ! La cigale fait autant de raffut que pour un déménagement, et le grillon, réveillé, ne sait plus s'il doit continuer à faire semblant de dormir."
+                "text": "Et bing, et bang ! La cigale fait autant de raffut que pour un déménagement, et le \ngrillon, réveillé, ne sait plus s'il doit continuer à faire semblant de dormir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2938,11 +3216,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2952,18 +3232,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki s'arracha enfin à l'atmosphère pesante du conte. Devant cette fin un peu farfelue, la question lui avait échappé."
+                "text": "Taki s'arracha enfin à l'atmosphère pesante du conte. Devant cette fin un peu farfelue, \nla question lui avait échappé."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -2980,11 +3262,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3001,11 +3285,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3022,11 +3308,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3036,18 +3324,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand j'ai ajouté le grillon, au départ, je voulais écrire une histoire qui dise que la vie est courte, et qui apprenne aux enfants à profiter des beaux jours."
+                "text": "Quand j'ai ajouté le grillon, au départ, je voulais écrire une histoire qui dise que la \nvie est courte, et qui apprenne aux enfants à profiter des beaux jours."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3057,18 +3347,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais une fois les beaux jours passés ? Quand la cigale a compris que sa vie touchait à sa fin, elle a mis toute son énergie à préparer ce qu'il fallait pour que son vœu se réalise."
+                "text": "Mais une fois les beaux jours passés ? Quand la cigale a compris que sa vie \ntouchait à sa fin, elle a mis toute son énergie à préparer ce qu'il fallait pour que \nson vœu se réalise."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3078,18 +3370,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maintenant que ce vœu est exaucé, la cigale va bien se trouver de nouvelles envies, non ? Voir tout renaître l'année d'après, avec le grillon à ses côtés. Et même, après toute cette neige, goûter à l'automne doré, celui des récoltes."
+                "text": "Maintenant que ce vœu est exaucé, la cigale va bien se trouver de nouvelles envies, \nnon ? Voir tout renaître l'année d'après, avec le grillon à ses côtés. Et même, après \ntoute cette neige, goûter à l'automne doré, celui des récoltes."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3106,11 +3400,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3120,18 +3416,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Même perdue, continuer d'avancer. Et même après avoir vu la neige, ne pas s'arrêter. Finalement, c'est bien de ça que j'ai envie de parler."
+                "text": "Même perdue, continuer d'avancer. Et même après avoir vu la neige, ne pas s'arrêter. \nFinalement, c'est bien de ça que j'ai envie de parler."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3141,18 +3439,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori tenait son stylo à deux mains, le regard aussi doux que lorsqu'elle contemplait sa collection de galets."
+                "text": "Tomori tenait son stylo à deux mains, le regard aussi doux que lorsqu'elle contemplait \nsa collection de galets."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3169,11 +3469,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3190,11 +3492,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3204,18 +3508,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais là, ça devient ton histoire, Taki... Si je la donne à l'éditeur, il faudra peut-être que je partage les droits avec toi, moitié-moitié."
+                "text": "Mais là, ça devient ton histoire, Taki... Si je la donne à l'éditeur, il faudra peut-être \nque je partage les droits avec toi, moitié-moitié."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3232,11 +3538,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3246,18 +3554,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elles échangèrent un sourire. Chercher la bonne idée pour un conte est une affaire sérieuse, mais cette petite plaisanterie avait détendu l'atmosphère."
+                "text": "Elles échangèrent un sourire. Chercher la bonne idée pour un conte est une affaire \nsérieuse, mais cette petite plaisanterie avait détendu l'atmosphère."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3274,11 +3584,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3295,11 +3607,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3316,11 +3630,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3330,18 +3646,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori ne l'appelait presque jamais « Taki » tout court : c'était dire si l'histoire lui plaisait. Mais Taki ruminait encore cette fin."
+                "text": "Tomori ne l'appelait presque jamais « Taki » tout court : c'était dire si l'histoire lui \nplaisait. Mais Taki ruminait encore cette fin."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3358,11 +3676,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3372,18 +3692,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ça fait une meilleure fin que d'écrire un morceau... Dommage que ça n'arrive que dans les contes.)"
+                "text": "(Ça fait une meilleure fin que d'écrire un morceau... Dommage que ça n'arrive que \ndans les contes.)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3393,18 +3715,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Mais je me dis : si, dans un conte, une cigale peut vivre jusqu'à l'hiver, pourquoi est-ce que le grillon ne pourrait pas se réveiller de sa longue hibernation ? »"
+                "text": "« Mais je me dis : si, dans un conte, une cigale peut vivre jusqu'à l'hiver, pourquoi \nest-ce que le grillon ne pourrait pas se réveiller de sa longue hibernation ? »"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3421,11 +3745,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3442,11 +3768,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3463,11 +3791,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -3484,11 +3814,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

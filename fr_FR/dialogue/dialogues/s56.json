@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette danse mal apprise n'avait laissé aucun souvenir aux muscles de la batteuse. Question exercice, une cadre supérieure penchée depuis des années sur son bureau n'arrivait tout de même pas à la cheville de Taki Shiina."
+                "text": "Cette danse mal apprise n'avait laissé aucun souvenir aux muscles de la batteuse. \nQuestion exercice, une cadre supérieure penchée depuis des années sur son bureau \nn'arrivait tout de même pas à la cheville de Taki Shiina."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -32,11 +34,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -46,18 +50,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si l'on avait demandé à Taki de résumer la journée de vie qu'elle venait de perdre, elle n'aurait pu rendre qu'une copie blanche."
+                "text": "Si l'on avait demandé à Taki de résumer la journée de vie qu'elle venait de perdre, \nelle n'aurait pu rendre qu'une copie blanche."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -67,18 +73,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais peut-être que, quoi qu'elles aient fait de ces dix heures d'éveil, il en serait resté la même chose entre les mains de Taki Shiina."
+                "text": "Mais peut-être que, quoi qu'elles aient fait de ces dix heures d'éveil, il en serait resté \nla même chose entre les mains de Taki Shiina."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -88,18 +96,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce matin, dans le miroir, les chiffres avaient encore perdu un cycle. Au milieu de la mousse, celle qui se brossait les dents releva un coin de bouche. Peut-être était-elle plutôt de bonne humeur, aujourd'hui."
+                "text": "Ce matin, dans le miroir, les chiffres avaient encore perdu un cycle. Au milieu de la \nmousse, celle qui se brossait les dents releva un coin de bouche. Peut-être était-elle \nplutôt de bonne humeur, aujourd'hui."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -116,11 +126,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -130,18 +142,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quelques mots échangés, quelques paroles de chanson : voilà, des dix heures d'éveil qu'elle venait de vivre, le peu qui méritait qu'on s'en souvienne."
+                "text": "Quelques mots échangés, quelques paroles de chanson : voilà, des dix heures d'éveil \nqu'elle venait de vivre, le peu qui méritait qu'on s'en souvienne."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -158,11 +172,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -172,18 +188,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais peut-être que, quoi qu'elles aient fait de ces dix heures d'éveil, il en serait resté la même chose entre les mains de Taki."
+                "text": "Mais peut-être que, quoi qu'elles aient fait de ces dix heures d'éveil, il en serait resté \nla même chose entre les mains de Taki."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -193,18 +211,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce matin, dans le miroir, les chiffres avaient encore perdu un cycle. Au milieu de la mousse, celle qui se brossait les dents releva un coin de bouche. Non sans mal : les muscles raidis bridaient la courbe du sourire. Mais Taki Shiina allait leur prouver qui était la maîtresse de ce corps."
+                "text": "Ce matin, dans le miroir, les chiffres avaient encore perdu un cycle. Au milieu de la mousse, celle \nqui se brossait les dents releva un coin de bouche. Non sans mal : les muscles raidis bridaient la \ncourbe du sourire. Mais Taki Shiina allait leur prouver qui était la maîtresse de ce corps."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 33,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -221,11 +241,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -242,11 +264,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

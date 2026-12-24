@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Umiri craignait-elle le vent glacial du soir, ou voulait-elle ménager les nerfs de sa passagère ? Au retour, elle ne roula pas vite."
+                "text": "Umiri craignait-elle le vent glacial du soir, ou voulait-elle ménager les nerfs de sa \npassagère ? Au retour, elle ne roula pas vite."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il était donc très tard quand Taki rentra chez elle, et le morceau, évidemment, n'avait pas avancé d'une note."
+                "text": "Il était donc très tard quand Taki rentra chez elle, et le morceau, évidemment, n'avait \npas avancé d'une note."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -67,18 +73,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il lui suffisait de fermer les yeux pour que le bruit des vagues, à peine perceptible, résonne au fond d'elle et emporte sa fébrilité et ses angoisses."
+                "text": "Il lui suffisait de fermer les yeux pour que le bruit des vagues, à peine perceptible, \nrésonne au fond d'elle et emporte sa fébrilité et ses angoisses."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -88,18 +96,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Toute une nuit en tête à tête avec elle-même n'avait pas fait avancer le morceau : presque à chaque minute, une nouvelle pensée parasite lui venait à l'esprit."
+                "text": "Toute une nuit en tête à tête avec elle-même n'avait pas fait avancer le morceau : \npresque à chaque minute, une nouvelle pensée parasite lui venait à l'esprit."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -109,18 +119,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'étaient tous les sujets qu'elle avait prévu d'aborder autour d'un verre, et que son refus, lâché sans réfléchir, avait fait taire un par un."
+                "text": "C'étaient tous les sujets qu'elle avait prévu d'aborder autour d'un verre, et que son \nrefus, lâché sans réfléchir, avait fait taire un par un."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -130,18 +142,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina ne regrettait jamais ses décisions. L'espace d'un instant, pourtant, elle s'aperçut qu'elle aurait beaucoup aimé la connaître, cette destination qu'Umiri avait en tête."
+                "text": "Taki Shiina ne regrettait jamais ses décisions. L'espace d'un instant, pourtant, \nelle s'aperçut qu'elle aurait beaucoup aimé la connaître, cette destination \nqu'Umiri avait en tête."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -158,11 +172,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

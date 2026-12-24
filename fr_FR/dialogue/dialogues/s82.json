@@ -11,12 +11,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.63,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.63
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -27,18 +29,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pas besoin de bien entendre pour comprendre que Tomori s'inquiétait pour elle. Ce que Taki s'apprêtait à lui dire n'en paraissait que plus cruel."
+                "text": "Pas besoin de bien entendre pour comprendre que Tomori s'inquiétait pour elle. Ce \nque Taki s'apprêtait à lui dire n'en paraissait que plus cruel."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -48,18 +52,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Depuis qu'elle avait poussé la porte, elle n'avait pas osé regarder Tomori dans les yeux. Tête baissée, elle ne voyait que deux bottes qui avançaient toutes seules. Elles la traînèrent jusqu'à une tache verte : la jupe de son amie."
+                "text": "Depuis qu'elle avait poussé la porte, elle n'avait pas osé regarder Tomori dans les \nyeux. Tête baissée, elle ne voyait que deux bottes qui avançaient toutes seules. Elles la \ntraînèrent jusqu'à une tache verte : la jupe de son amie."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -69,18 +75,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Leurs pieds se touchaient presque, pointe contre pointe, quand Taki entendit enfin distinctement ce que lui demandait la propriétaire de cette jupe verte si familière."
+                "text": "Leurs pieds se touchaient presque, pointe contre pointe, quand Taki entendit enfin \ndistinctement ce que lui demandait la propriétaire de cette jupe verte si familière."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -97,11 +105,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -119,11 +129,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -133,18 +145,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La question s'acheva sur un miaulement. Taki releva brusquement la tête. Le chat qui hantait ses rêves depuis des jours était là, bel et bien là, sur le parquet, derrière Tomori, assis avec calme et élégance, la queue ramenée en douceur devant lui."
+                "text": "La question s'acheva sur un miaulement. Taki releva brusquement la tête. Le chat qui \nhantait ses rêves depuis des jours était là, bel et bien là, sur le parquet, derrière \nTomori, assis avec calme et élégance, la queue ramenée en douceur devant lui."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -161,11 +175,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -182,11 +198,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -196,18 +214,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat ne bougeait pas. Quand leurs regards se croisèrent, il secoua la tête, comme pour lui signaler qu'elle venait de faire le mauvais choix."
+                "text": "Le chat ne bougeait pas. Quand leurs regards se croisèrent, il secoua la tête, comme \npour lui signaler qu'elle venait de faire le mauvais choix."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -217,18 +237,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Puis il se leva, poussa du front la porte entrebâillée de la chambre et s'y glissa sans un bruit."
+                "text": "Puis il se leva, poussa du front la porte entrebâillée de la chambre et s'y \nglissa sans un bruit."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -245,11 +267,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -266,11 +290,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]

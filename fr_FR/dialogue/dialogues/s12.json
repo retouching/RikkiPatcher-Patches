@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le jour baissait. La rue restait déserte, une humidité glaciale imprégnait l'air et, après tous les contretemps de la journée, on n'avait qu'une envie : regagner son gîte au plus vite."
+                "text": "Le jour baissait. La rue restait déserte, une humidité glaciale imprégnait l'air et, \naprès tous les contretemps de la journée, on n'avait qu'une envie : regagner son \ngîte au plus vite."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pour Taki, ce gîte tenait dans un mouchoir de poche : un bureau, une chaise et un écran, au fond d'une chambre obscure aux rideaux tirés."
+                "text": "Pour Taki, ce gîte tenait dans un mouchoir de poche : un bureau, une chaise et un \nécran, au fond d'une chambre obscure aux rideaux tirés."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -46,18 +50,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La supérette donnait sur une rue toute droite qui filait d'est en ouest. Dans un sens comme dans l'autre, on arrivait à la maison que louait Taki, mais ni la distance, ni le décor, ni ce qu'on croisait en chemin n'étaient les mêmes."
+                "text": "La supérette donnait sur une rue toute droite qui filait d'est en ouest. Dans un sens \ncomme dans l'autre, on arrivait à la maison que louait Taki, mais ni la distance, ni le \ndécor, ni ce qu'on croisait en chemin n'étaient les mêmes."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -75,18 +81,20 @@
             },
             {
                 "html": "style='color:#FfFffF'",
-                "text": ". À cause du relief, c'était un peu plus long que par l'ouest."
+                "text": ". À cause du relief, \nc'était un peu plus long que par l'ouest."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -96,18 +104,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les boutiques n'y manquaient pas, mais depuis son déménagement, Taki n'avait jamais eu le loisir de flâner. Par prudence, elle y passait en vitesse les soirs où elle rentrait tard, et n'aurait pas su dire au juste quels magasins s'y trouvaient."
+                "text": "Les boutiques n'y manquaient pas, mais depuis son déménagement, Taki n'avait jamais \neu le loisir de flâner. Par prudence, elle y passait en vitesse les soirs où elle rentrait \ntard, et n'aurait pas su dire au juste quels magasins s'y trouvaient."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -125,18 +135,20 @@
             },
             {
                 "html": "style='color:#FfFffF'",
-                "text": " presque à l'abandon, où l'on ne croisait plus âme qui vive le soir venu : pas l'itinéraire rêvé pour qui marche seul la nuit."
+                "text": " \npresque à l'abandon, où l'on ne croisait plus âme qui vive le soir venu : pas \nl'itinéraire rêvé pour qui marche seul la nuit."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -146,18 +158,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(D'habitude, je prends la rue marchande, il y a du monde. Mais là, je suis déjà crevée... Je passe par où ?)"
+                "text": "(D'habitude, je prends la rue marchande, il y a du monde. Mais là, je suis déjà \ncrevée... Je passe par où ?)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -167,18 +181,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans sa tête résonnait encore le cri de cet inquiétant chat noir, et la peur gagnait Taki peu à peu."
+                "text": "Dans sa tête résonnait encore le cri de cet inquiétant chat noir, et la peur gagnait \nTaki peu à peu."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -195,11 +211,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -209,18 +227,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je suis trop fatiguée. Pour une fois, je prends le raccourci. Si je fonce, il ne se passera rien...)"
+                "text": "(Je suis trop fatiguée. Pour une fois, je prends le raccourci. Si je fonce, il ne se \npassera rien...)"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

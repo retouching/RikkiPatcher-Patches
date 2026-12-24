@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La maison louée gardait l'empreinte de ses vrais maîtres : dans la cuisine, un vieil évier aux auréoles indélébiles ; dans la buanderie, un lave-linge dont le séchage manquait à l'appel ; dans le salon, devant la table à manger, un téléviseur."
+                "text": "La maison louée gardait l'empreinte de ses vrais maîtres : dans la cuisine, un vieil \névier aux auréoles indélébiles ; dans la buanderie, un lave-linge dont le séchage \nmanquait à l'appel ; dans le salon, devant la table à manger, un téléviseur."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La maîtresse provisoire des lieux recracha la mousse de son dentifrice et, la menthe encore aux lèvres, passa devant la table pour filer droit au réfrigérateur."
+                "text": "La maîtresse provisoire des lieux recracha la mousse de son dentifrice et, la menthe \nencore aux lèvres, passa devant la table pour filer droit au réfrigérateur."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -46,18 +50,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« ... Une nette baisse des températures est attendue aujourd'hui sur l'ensemble de la région, accompagnée de vents forts et, par endroits, de possibles chutes de neige. Pensez à bien vous couvrir... »"
+                "text": "« ... Une nette baisse des températures est attendue aujourd'hui sur l'ensemble de la \nrégion, accompagnée de vents forts et, par endroits, de possibles chutes de neige. \nPensez à bien vous couvrir... »"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -67,18 +73,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki, elle, retournait le canapé en quête d'un manteau et d'une écharpe bien secs. Elle pouvait dire merci au lave-linge, dont le séchage était en grève. Personne n'écoutait la voix suave du bulletin."
+                "text": "Taki, elle, retournait le canapé en quête d'un manteau et d'une écharpe bien secs. Elle \npouvait dire merci au lave-linge, dont le séchage était en grève. Personne n'écoutait \nla voix suave du bulletin."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -95,11 +103,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -116,11 +126,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -137,11 +149,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -151,18 +165,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mauvaise nouvelle, l'écharpe n'y était pas. Dans la chambre, peut-être ? La propriétaire de l'objet n'en avait aucun souvenir."
+                "text": "Mauvaise nouvelle, l'écharpe n'y était pas. Dans la chambre, peut-être ? La \npropriétaire de l'objet n'en avait aucun souvenir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -179,11 +195,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -193,18 +211,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Prendre soin de ma santé, au point où j'en suis, je ne vois plus trop l'intérêt... Bon, je prends quand même l'écharpe. Si jamais l'autre me surprend encore le cou à l'air, ce soir, Dieu sait quelles amabilités elle va me sortir."
+                "text": "Prendre soin de ma santé, au point où j'en suis, je ne vois plus trop l'intérêt... Bon, je \nprends quand même l'écharpe. Si jamais l'autre me surprend encore le cou à l'air, ce \nsoir, Dieu sait quelles amabilités elle va me sortir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -214,18 +234,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki fonça dans la chambre. Au terme de fouilles peu glorieuses, dignes d'un canidé creusant son terrier, elle exhuma enfin la disparue du fond de l'armoire."
+                "text": "Taki fonça dans la chambre. Au terme de fouilles peu glorieuses, dignes d'un canidé \ncreusant son terrier, elle exhuma enfin la disparue du fond de l'armoire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -235,18 +257,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une écharpe de laine dans les tons bleu-noir, ornée d'une bête de somme bariolée : Taki Shiina refusait catégoriquement d'y voir un loup. Cadeau d'un Noël ou d'un autre, sans doute, cet article de grand froid faisait enfin ses preuves, juste au moment où l'hiver s'achevait."
+                "text": "Une écharpe de laine dans les tons bleu-noir, ornée d'une bête de somme bariolée : Taki Shiina \nrefusait catégoriquement d'y voir un loup. Cadeau d'un Noël ou d'un autre, sans doute, cet \narticle de grand froid faisait enfin ses preuves, juste au moment où l'hiver s'achevait."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -256,18 +280,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sa maîtresse saisit ce corps tout souple, l'arracha à l'armoire et, tout en chargeant vers l'entrée, l'enroula autour de son propre cou, pas bien chaud, avec une poigne d'étrangleur."
+                "text": "Sa maîtresse saisit ce corps tout souple, l'arracha à l'armoire et, tout en \nchargeant vers l'entrée, l'enroula autour de son propre cou, pas bien chaud, avec \nune poigne d'étrangleur."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -277,18 +303,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La porte d'entrée claqua sans grande politesse. La voix suave de la présentatrice résonnait encore."
+                "text": "La porte d'entrée claqua sans grande politesse. La voix suave de la présentatrice \nrésonnait encore."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -298,18 +326,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Entre une étudiante et une salariée, la grande différence, c'est que personne ne règle plus l'addition de vos erreurs. Ce qu'un mot d'excuse suffisait à faire pardonner du temps des études se paie désormais d'une entaille dans votre propre salaire."
+                "text": "Entre une étudiante et une salariée, la grande différence, c'est que personne ne règle \nplus l'addition de vos erreurs. Ce qu'un mot d'excuse suffisait à faire pardonner du \ntemps des études se paie désormais d'une entaille dans votre propre salaire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -319,18 +349,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au diable l'écharpe, au diable le vent, au diable le froid ! Tant que toutes ces causes de maladie et cet étrange compte à rebours ne l'avaient pas rappelée à Dieu, Taki Shiina tenait à s'épargner un rappel de loyer au téléphone."
+                "text": "Au diable l'écharpe, au diable le vent, au diable le froid ! Tant que toutes ces causes \nde maladie et cet étrange compte à rebours ne l'avaient pas rappelée à Dieu, Taki \nShiina tenait à s'épargner un rappel de loyer au téléphone."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -340,18 +372,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À Tokyo, quand on veut gagner sa vie sans renoncer à vivre décemment, on n'a que sa jeune carcasse de vingt-trois ans à presser comme un citron."
+                "text": "À Tokyo, quand on veut gagner sa vie sans renoncer à vivre décemment, on n'a que sa \njeune carcasse de vingt-trois ans à presser comme un citron."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -361,18 +395,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La porte d'entrée claqua sans grande politesse. La voix suave de la présentatrice s'était tue net : Taki ne tenait pas à payer un supplément d'électricité."
+                "text": "La porte d'entrée claqua sans grande politesse. La voix suave de la présentatrice \ns'était tue net : Taki ne tenait pas à payer un supplément d'électricité."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

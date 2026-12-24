@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'hiver s'en était allé, le printemps s'ouvrait à peine. À la cime des arbres pointaient quelques braves en fleur, clairsemés et téméraires. À Tokyo, la saison des cerisiers approchait : la vie repartait pour un tour."
+                "text": "L'hiver s'en était allé, le printemps s'ouvrait à peine. À la cime des arbres pointaient \nquelques braves en fleur, clairsemés et téméraires. À Tokyo, la saison des cerisiers \napprochait : la vie repartait pour un tour."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki abrita l'enfant derrière elle, s'avança à grandes enjambées et, en éclaireuse, ouvrit la porte."
+                "text": "Taki abrita l'enfant derrière elle, s'avança à grandes enjambées et, en éclaireuse, \nouvrit la porte."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -74,11 +80,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -95,11 +103,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -109,18 +119,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina était une professeure qui en imposait : sa minuscule élève s'empressa d'obéir."
+                "text": "Taki Shiina était une professeure qui en imposait : sa minuscule élève \ns'empressa d'obéir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -130,18 +142,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Seulement, ces petits membres tout juste sortis d'usine manquaient un peu d'adresse. La fermeture éclair poussa un gémissement rauque et laborieux : la propriétaire du manteau n'était pas encore prête à prendre soin d'elle-même."
+                "text": "Seulement, ces petits membres tout juste sortis d'usine manquaient un peu d'adresse. \nLa fermeture éclair poussa un gémissement rauque et laborieux : la propriétaire du \nmanteau n'était pas encore prête à prendre soin d'elle-même."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -151,18 +165,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À vrai dire, côté vie pratique, Taki Shiina n'était guère plus dégourdie que son élève. Mais les adultes ont un privilège : ils peuvent choisir de mourir de froid plutôt que de perdre la face."
+                "text": "À vrai dire, côté vie pratique, Taki Shiina n'était guère plus dégourdie que son élève. \nMais les adultes ont un privilège : ils peuvent choisir de mourir de froid plutôt que \nde perdre la face."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -172,18 +188,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les mains dans les poches, l'imposante professeure poussa d'un coup d'épaule l'épais panneau de verre serti dans son cadre."
+                "text": "Les mains dans les poches, l'imposante professeure poussa d'un coup d'épaule l'épais \npanneau de verre serti dans son cadre."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -193,18 +211,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. À 17 h 30 passées, le couchant lui-même s'était éteint. Un bleu de crayon de couleur flottait dans le ciel, au plus près de Taki ; un bleu d'encre traînait loin derrière. Il était l'heure de rentrer."
+                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. À 17 h 30 passées, le \ncouchant lui-même s'était éteint. Un bleu de crayon de couleur flottait dans le ciel, au \nplus près de Taki ; un bleu d'encre traînait loin derrière. Il était l'heure de rentrer."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -221,11 +241,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -242,11 +264,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -263,11 +287,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -277,18 +303,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Soyo prit tout naturellement la main de l'enfant, et son regard, comme par hasard, effleura le cou nu de Taki. L'imposante adulte en eut froid dans le dos : elle était soudain l'élève que la maîtresse surprend sans ses devoirs."
+                "text": "Soyo prit tout naturellement la main de l'enfant, et son regard, comme par hasard, \neffleura le cou nu de Taki. L'imposante adulte en eut froid dans le dos : elle était \nsoudain l'élève que la maîtresse surprend sans ses devoirs."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -298,18 +326,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas fini son travail et m'a demandé de venir chercher la petite..."
+                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas fini son travail et \nm'a demandé de venir chercher la petite..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -326,11 +356,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -340,18 +372,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Je ne m'attendais pas à ce que sa professeure, ce soit justement toi, Taki. Tant mieux. J'étais en retard, et je m'inquiétais un peu pour elle."
+                "text": "... Je ne m'attendais pas à ce que sa professeure, ce soit justement toi, Taki. Tant \nmieux. J'étais en retard, et je m'inquiétais un peu pour elle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -368,11 +402,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -382,18 +418,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. Madame Yamada aurait dû m'envoyer un message."
+                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. Madame Yamada \naurait dû m'envoyer un message."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -403,18 +441,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une chance que je te connaisse. Autrement, pas question de laisser une inconnue repartir seule avec une enfant."
+                "text": "Une chance que je te connaisse. Autrement, pas question de laisser une inconnue \nrepartir seule avec une enfant."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -424,18 +464,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina resserra son col. Le printemps mordait, la nuit tombait et devant elle se dressait, tenant son élève par la main, une camarade qu'elle n'avait pas revue depuis des jours, depuis l'échec de la dernière répétition. Fréquenter le groupe en dehors du groupe : elle n'y était pas encore prête."
+                "text": "Taki Shiina resserra son col. Le printemps mordait, la nuit tombait et devant elle se dressait, tenant \nson élève par la main, une camarade qu'elle n'avait pas revue depuis des jours, depuis l'échec de la \ndernière répétition. Fréquenter le groupe en dehors du groupe : elle n'y était pas encore prête."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 32,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -445,18 +487,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le jeune printemps n'avait pas encore échappé aux griffes de l'hiver : à peine Taki eut-elle ouvert la porte de l'école de musique qu'une bourrasque glacée s'y engouffra."
+                "text": "Le jeune printemps n'avait pas encore échappé aux griffes de l'hiver : à peine Taki \neut-elle ouvert la porte de l'école de musique qu'une bourrasque glacée s'y engouffra."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -466,18 +510,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki la referma aussitôt. L'adulte toujours en coup de vent se rappela enfin l'écharpe emportée le matin, au fond de son sac, et s'accroupit bien vite pour la passer au cou de la petite Hina."
+                "text": "Taki la referma aussitôt. L'adulte toujours en coup de vent se rappela enfin l'écharpe \nemportée le matin, au fond de son sac, et s'accroupit bien vite pour la passer au cou \nde la petite Hina."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -487,18 +533,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une louve qui vit en solitaire depuis des années manque cruellement de pratique dès qu'il faut nouer l'écharpe d'autrui. L'épaisse étoffe finit en un vilain nœud autour du cou de l'enfant. Au moins, elle coupait le vent."
+                "text": "Une louve qui vit en solitaire depuis des années manque cruellement de pratique dès \nqu'il faut nouer l'écharpe d'autrui. L'épaisse étoffe finit en un vilain nœud autour du \ncou de l'enfant. Au moins, elle coupait le vent."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -515,11 +563,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -529,18 +579,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un goût désastreux et un culot en béton armé : de ces deux belles qualités, Taki Shiina ne possédait ni l'une ni l'autre. Il ne lui restait qu'à se frotter le bout du nez, piteuse, et à rouvrir la porte sans un mot, consciente d'être dans son tort."
+                "text": "Un goût désastreux et un culot en béton armé : de ces deux belles qualités, Taki \nShiina ne possédait ni l'une ni l'autre. Il ne lui restait qu'à se frotter le bout du nez, \npiteuse, et à rouvrir la porte sans un mot, consciente d'être dans son tort."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -550,18 +602,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. À 17 h 30 passées, le couchant lui-même s'était éteint. Un bleu de crayon de couleur flottait dans le ciel, au plus près de Taki ; un bleu d'encre traînait loin derrière. Il était l'heure de rentrer."
+                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. À 17 h 30 passées, le \ncouchant lui-même s'était éteint. Un bleu de crayon de couleur flottait dans le ciel, au \nplus près de Taki ; un bleu d'encre traînait loin derrière. Il était l'heure de rentrer."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -578,11 +632,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -599,11 +655,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -620,11 +678,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -634,18 +694,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Soyo prit tout naturellement la main de l'enfant, et son regard, comme par hasard, effleura le petit cou emmailloté n'importe comment. Taki en eut froid dans le dos : elle était soudain l'élève dont la maîtresse découvre le bricolage raté."
+                "text": "Soyo prit tout naturellement la main de l'enfant, et son regard, comme par hasard, \neffleura le petit cou emmailloté n'importe comment. Taki en eut froid dans le dos : \nelle était soudain l'élève dont la maîtresse découvre le bricolage raté."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -655,18 +717,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas fini son travail et m'a demandé de venir chercher la petite..."
+                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas fini son travail et \nm'a demandé de venir chercher la petite..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -676,18 +740,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je ne m'attendais pas à ce que sa professeure, ce soit justement toi, Taki. Tant mieux. J'étais en retard, et je m'inquiétais un peu pour elle."
+                "text": "Je ne m'attendais pas à ce que sa professeure, ce soit justement toi, Taki. Tant mieux. \nJ'étais en retard, et je m'inquiétais un peu pour elle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -697,18 +763,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. Madame Yamada aurait dû m'envoyer un message."
+                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. Madame Yamada \naurait dû m'envoyer un message."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -718,18 +786,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une chance que je te connaisse. Autrement, pas question de laisser une inconnue repartir seule avec une enfant."
+                "text": "Une chance que je te connaisse. Autrement, pas question de laisser une inconnue \nrepartir seule avec une enfant."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -739,18 +809,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki resserra son col. Le printemps mordait, la nuit tombait et devant elle se dressait, tenant son élève par la main, une camarade qu'elle n'avait pas revue depuis des jours, depuis l'échec de la dernière répétition. Fréquenter le groupe en dehors du groupe : elle n'y était pas encore prête."
+                "text": "Taki resserra son col. Le printemps mordait, la nuit tombait et devant elle se dressait, tenant son \nélève par la main, une camarade qu'elle n'avait pas revue depuis des jours, depuis l'échec de la \ndernière répétition. Fréquenter le groupe en dehors du groupe : elle n'y était pas encore prête."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 33,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -767,11 +839,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -781,18 +855,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Madame Yamada faisait encore des heures supplémentaires au bureau, et Soyo Nagasaki, qu'elle avait chargée de la commission, s'était fait attendre à son tour : le travail, manifestement, ne leur laissait aucun répit."
+                "text": "Madame Yamada faisait encore des heures supplémentaires au bureau, et Soyo \nNagasaki, qu'elle avait chargée de la commission, s'était fait attendre à son tour : le \ntravail, manifestement, ne leur laissait aucun répit."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -802,18 +878,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On ne pouvait pas laisser à une amie épuisée, en plus du reste, la charge de lancer la conversation. Seulement, quand il manquait une tierce personne pour faire le pitre, ni Taki Shiina ni Soyo Nagasaki n'allaient jamais interroger l'autre sur sa vie, sa santé mise à part."
+                "text": "On ne pouvait pas laisser à une amie épuisée, en plus du reste, la charge de lancer la \nconversation. Seulement, quand il manquait une tierce personne pour faire le pitre, ni Taki \nShiina ni Soyo Nagasaki n'allaient jamais interroger l'autre sur sa vie, sa santé mise à part."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -830,11 +908,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -851,11 +931,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -872,11 +954,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -886,18 +970,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une Toyota Century familière attendait non loin de là. La cadre supérieure s'y dirigea, l'enfant par la main, et Taki n'eut plus droit qu'à son dos."
+                "text": "Une Toyota Century familière attendait non loin de là. La cadre supérieure s'y dirigea, \nl'enfant par la main, et Taki n'eut plus droit qu'à son dos."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -914,11 +1000,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -935,11 +1023,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -949,18 +1039,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au bout d'un après-midi entier de cours, la petite Hina s'était depuis longtemps écroulée de sommeil à l'arrière, et la conversation des adultes avait baissé d'un ton."
+                "text": "Au bout d'un après-midi entier de cours, la petite Hina s'était depuis longtemps \nécroulée de sommeil à l'arrière, et la conversation des adultes avait baissé d'un ton."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -970,18 +1062,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'autoradio passait une playlist chargée par Soyo en personne. Il fallait bien l'admettre : dans presque tous les domaines, cette fille avait un goût infaillible. Musique comprise."
+                "text": "L'autoradio passait une playlist chargée par Soyo en personne. Il fallait bien \nl'admettre : dans presque tous les domaines, cette fille avait un goût infaillible. \nMusique comprise."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -991,18 +1085,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Interrompue par un minuscule ronflement, la conversation leur ressortit par l'autre oreille, comme la musique. Personne ne se rappelait la dernière phrase : c'est dire si elle manquait de sel."
+                "text": "Interrompue par un minuscule ronflement, la conversation leur ressortit par l'autre \noreille, comme la musique. Personne ne se rappelait la dernière phrase : c'est dire si \nelle manquait de sel."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1019,11 +1115,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1040,12 +1138,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.53,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.53
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1063,12 +1163,14 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "alpha": 0.53,
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1,
+                    "alpha": 0.53
                 },
                 {
                     "font": {},
                     "fontSize": {},
+                    "letterSpacing": {},
                     "alpha": {}
                 }
             ]
@@ -1079,18 +1181,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les mots de la bassiste étaient aussi silencieux que l'instrument qu'elle n'avait pas emporté : l'orchestre les engloutit. La batteuse n'entendit pas bien."
+                "text": "Les mots de la bassiste étaient aussi silencieux que l'instrument qu'elle n'avait pas \nemporté : l'orchestre les engloutit. La batteuse n'entendit pas bien."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1107,11 +1211,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1128,11 +1234,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -1149,11 +1257,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

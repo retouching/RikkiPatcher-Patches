@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Chargée du peu de provisions qui lui restaient et du mijoté à la crème que Tomori avait tenu à lui faire emporter, Taki Shiina s'engagea, dans la lumière du couchant, sur la passerelle Chitose."
+                "text": "Chargée du peu de provisions qui lui restaient et du mijoté à la crème que Tomori \navait tenu à lui faire emporter, Taki Shiina s'engagea, dans la lumière du couchant, \nsur la passerelle Chitose."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le vent de ce début de printemps apportait le froid de la nuit. Elle resserra son manteau autour d'elle."
+                "text": "Le vent de ce début de printemps apportait le froid de la nuit. Elle resserra son \nmanteau autour d'elle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -53,11 +57,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -67,18 +73,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se tourna vers la voix. Debout sur son balcon, Tomori lui disait au revoir de la main."
+                "text": "Elle se tourna vers la voix. Debout sur son balcon, Tomori lui disait au \nrevoir de la main."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -95,11 +103,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -109,18 +119,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était une formule toute banale, et pourtant Taki sentit soudain ses yeux piquer. Elle n'eut plus qu'à garder la tête levée vers ce balcon, en agitant les bras n'importe comment."
+                "text": "C'était une formule toute banale, et pourtant Taki sentit soudain ses yeux piquer. \nElle n'eut plus qu'à garder la tête levée vers ce balcon, en agitant les bras \nn'importe comment."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -137,11 +149,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -158,11 +172,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -172,18 +188,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle ne vit pas bien à quel moment Tomori se retourna pour rentrer. Le balcon tout entier, les immeubles et la rue avec lui, avaient perdu sous ses yeux leur forme habituelle."
+                "text": "Elle ne vit pas bien à quel moment Tomori se retourna pour rentrer. Le balcon \ntout entier, les immeubles et la rue avec lui, avaient perdu sous ses yeux leur \nforme habituelle."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -193,18 +211,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans le crépuscule, on aurait dit que tout se passait sur une pellicule de cinéma, avec quelque chose d'humide dans l'air."
+                "text": "Dans le crépuscule, on aurait dit que tout se passait sur une pellicule de cinéma, avec \nquelque chose d'humide dans l'air."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -214,18 +234,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Enfin, elle cessa de faire signe. En glissant la main dans la poche de son manteau, elle retrouva sous ses doigts la fleur en épluchure de pomme de terre, piquée sur son cure-dent."
+                "text": "Enfin, elle cessa de faire signe. En glissant la main dans la poche de son manteau, \nelle retrouva sous ses doigts la fleur en épluchure de pomme de terre, piquée sur \nson cure-dent."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -242,11 +264,13 @@
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }

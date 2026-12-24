@@ -4,18 +4,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur la table de chevet attendait le cadeau qu'elle avait failli oublier. Taki tira la boîte du sac en papier. À l'intérieur, un casque de monitoring, de la marque qu'elle utilisait toujours."
+                "text": "Sur la table de chevet attendait le cadeau qu'elle avait failli oublier. Taki tira la \nboîte du sac en papier. À l'intérieur, un casque de monitoring, de la marque qu'elle \nutilisait toujours."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
@@ -25,18 +27,20 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle hésita un instant, remit le casque dans sa boîte et la rangea précieusement dans le tiroir."
+                "text": "Elle hésita un instant, remit le casque dans sa boîte et la rangea \nprécieusement dans le tiroir."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
-                    "fontSize": {}
+                    "fontSize": {},
+                    "letterSpacing": {}
                 }
             ]
         }
