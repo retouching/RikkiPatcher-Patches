@@ -287,7 +287,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu veux boire quelque chose, Taki-chan ? Il y a des jus de fruits et du thé."
+                "text": "Tu veux boire quelque chose, Taki ? Il y a des jus de fruits et du thé."
             }
         ],
         "atts": {
@@ -329,7 +329,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Il se fait vraiment tard », tu te souviens ? Pas d'alcool non plus. Quand ce n'est pas pour le travail, bois-en un peu moins, tu veux bien, Taki-chan ?"
+                "text": "« Il se fait vraiment tard », tu te souviens ? Pas d'alcool non plus. Quand ce n'est pas pour le travail, bois-en un peu moins, tu veux bien, Taki ?"
             }
         ],
         "atts": {
@@ -2141,7 +2141,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "D'ailleurs, que tu sois sagement restée jusqu'à maintenant, Taki-chan, j'avoue que ça me surprend."
+                "text": "D'ailleurs, que tu sois sagement restée jusqu'à maintenant, Taki, j'avoue que ça me surprend."
             }
         ],
         "atts": {
@@ -2414,7 +2414,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il y a encore quelque chose que tu aimerais faire, Taki-chan ?"
+                "text": "Il y a encore quelque chose que tu aimerais faire, Taki ?"
             }
         ],
         "atts": {
