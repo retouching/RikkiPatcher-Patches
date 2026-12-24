@@ -361,7 +361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les chats errants non plus, ils ont pas de maison. Pourquoi c'est pas des animaux sauvages ?"
+                "text": "Les chats errants, ils ont pas de maison non plus. Pourquoi c'est pas des animaux sauvages ?"
             }
         ],
         "atts": {
@@ -424,7 +424,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En disant cela, Taki guetta Raana du coin de l'œil. Elle ne vit rien de particulier."
+                "text": "En disant cela, Taki guetta Raana du coin de l'œil, sans rien remarquer de particulier."
             }
         ],
         "atts": {
@@ -571,7 +571,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il y a quelque temps, j'ai même reçu le prospectus d'une association de protection des animaux errants. Leurs adoptions ont l'air bien rodées, maintenant."
+                "text": "Il y a quelque temps, j'ai même reçu le prospectus d'une association de protection des animaux errants. Leur procédure d'adoption a l'air bien rodée, maintenant."
             }
         ],
         "atts": {
