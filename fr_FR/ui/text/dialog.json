@@ -1,0 +1,18 @@
+{
+    "delete_save_file": {
+        "system": "Message système",
+        "text": "Supprimer la sauvegarde [@p0] ?"
+    },
+    "back_to_title_alert": {
+        "system": "Message système",
+        "text": "Revenir à l'écran titre ?"
+    },
+    "save_file_read_error": {
+        "system": "Message système",
+        "text": "Erreur de lecture de la sauvegarde. Le fichier est peut-être endommagé."
+    },
+    "save_file_write_error": {
+        "system": "Message système",
+        "text": "La sauvegarde a échoué !"
+    }
+}

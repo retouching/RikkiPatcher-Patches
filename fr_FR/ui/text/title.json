@@ -1,0 +1,34 @@
+{
+    "unlocked_select_chapter_msgbox": {
+        "title": {
+            "font": "fr-dia",
+            "color": "#ffffff",
+            "size": 40,
+            "x": 0,
+            "y": 30,
+            "width": 600,
+            "show": true,
+            "text": "Sélection de chapitre débloquée"
+        },
+        "line_1": {
+            "font": "fr-dia",
+            "color": "#ffffff",
+            "size": 24,
+            "x": 0,
+            "y": 97,
+            "width": 600,
+            "show": true,
+            "text": "Chapitres et épilogue accessibles depuis « Nouvelle partie »"
+        },
+        "line_2": {
+            "font": "fr-dia",
+            "color": "#ffffff",
+            "size": 20,
+            "x": 0,
+            "y": 147,
+            "width": 600,
+            "show": true,
+            "text": "Note : si vous commencez par un chapitre ultérieur,\nvos choix du chapitre 1 ne seront pas pris en compte"
+        }
+    }
+}
