@@ -1,0 +1,905 @@
+{
+    "0": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Là, on sort de la ville.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "1": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "On ne va pas remettre ça dans un autre bar ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "2": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Ma voix résonne, étouffée, dans l'espace étroit du casque.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "3": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Non."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "4": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il y a un peu de route."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "5": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "......"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "6": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Elle ne compte pas me dire où on va, alors... ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "7": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Bah... j'ai l'habitude.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "8": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La moto s'engagea sur la nationale."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "9": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Loin de Tokyo et de son agitation, il régnait sur la route silencieuse une solitude vivifiante."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "10": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Il n'y a que nous.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "11": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Pas désagréable.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "12": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(La vitesse, le vent violent qui m'empoigne tout entière... Tout devient plus léger.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "13": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Et ce froid, juste ce qu'il faut pour avoir les doigts gourds.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "14": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(... Le casque me gêne un peu.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "15": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Décidément, il me le faut, ce froid, cette pointe de douleur qui me rentre dans le corps.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "16": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Sans douleur ni punition, je ne sais pas prendre du bon temps l'esprit tranquille.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "17": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Si Soyo savait ce qui me passe par la tête, elle me dirait à coup sûr : « Tu es malade. »)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "18": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Et Umiri, qui fonce comme ça en plein hiver...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "19": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(On est bien malades, toutes les deux.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "20": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une voiture passa à côté d'elles en silence et disparut aussitôt."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "21": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ce monde assourdissant et silencieux paraissait ne jamais devoir changer."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "22": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La moto lancée à pleine vitesse, la conductrice et ses cheveux qui claquaient derrière elle, le ciel qui s'assombrissait sans rien perdre de son immensité et, par rafales rugissantes, un vent solitaire qui composait une berceuse."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "23": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Nul besoin de mots pour bâtir tout cela, ni pour le faire tenir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "24": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ici, il n'y avait plus que le monde lui-même."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "25": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Umiri, tu ne me donnes toujours pas notre destination ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "26": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et si je te disais que nous sommes à destination depuis le départ ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "27": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Je m'en doutais un peu. On roule depuis un bon moment, quand même."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "28": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Sentir le vent comme ça, c'est vrai que ça fait du bien."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "29": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Moi aussi, j'aime beaucoup cette route."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "30": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Cela dit, il y a tout de même une prochaine étape. Nous y sommes presque."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "31": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tu ne pourrais pas me le dire, tout simplement ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "32": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Depuis quand Umiri joue les mystérieuses...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "33": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Te le dire de but en blanc risquerait de gâcher un moment rare : c'est une réponse très banale."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "34": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Si ta première pensée était « quel intérêt d'aller là-bas ? », je trouverais cela dommage."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "35": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Et tu crois, Umiri, que je vais râler « quel intérêt d'aller là-bas ? » quand je verrai la réponse ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "36": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pour l'instant, tu râlerais plutôt « quel intérêt de me le cacher ? »."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "37": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais je te l'ai dit : ce trajet aussi, c'est notre destination."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "38": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki... Tu te sens mieux, maintenant ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "39": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "............"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "40": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Je te l'ai dit : ça fait du bien."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "41": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "En effet."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "42": {
+        "speaker": "Umiri Yahata",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors tout est pour le mieux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    }
+}

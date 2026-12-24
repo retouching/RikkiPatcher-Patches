@@ -1,0 +1,4769 @@
+{
+    "0": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elles ne s'attardèrent pas dans l'entrée : faute de tremper assez longtemps, les coquillages risquaient de ne pas dégorger tout leur sable. Elles portèrent leurs achats à la cuisine et se lancèrent dans les préparatifs du déjeuner."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "1": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori, tu les ranges où, tes saladiers ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "2": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ici. Et si tu as besoin de quoi que ce soit d'autre, Taki-chan, tu peux tout me dire."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "3": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori lui tendit un petit saladier en céramique. Taki le remplit d'eau et y plongea les coquillages aux motifs tous différents. Quand elle se pencha pour frotter le sable collé aux coquilles, son propre visage apparut dans l'eau."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "4": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et, au-dessus de sa tête, le compte à rebours et ses chiffres qui ne cessaient de décroître."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "5": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Et merde.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "6": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Depuis quelques jours, elle faisait tout pour éviter les miroirs, mais une ville moderne ne manque jamais de surfaces où se refléter. Elle avait beau s'être réfugiée dans une cuisine sans miroir, l'eau était là pour lui rappeler dans quel pétrin elle se trouvait."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "7": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Dès qu'elle avait compris que son pouls descendait, marche après marche, vers zéro, elle s'était demandé comment donner rendez-vous à Tomori, et comment lui expliquer l'histoire absurde qui lui arrivait."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "8": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais tomber sur elle comme ça, au supermarché, n'était pas du tout prévu au programme..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "9": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et se retrouver chez Tomori à présent, par un concours de circonstances, encore moins."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "10": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle tourna la tête vers Tomori, qui cassait des œufs dans un bol en fredonnant à mi-voix quelques paroles de MyGO. De ces bribes sans suite coulait pourtant une joie égale et continue, comme de l'eau."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "11": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki ne savait plus, tout à coup, s'il fallait ouvrir la bouche et interrompre cette joie."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "12": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il était possible qu'elle meure. Ce n'était qu'une hypothèse, mais elle suffisait à la pousser aussitôt dans le rôle de celle qui brise la promesse d'un groupe pour la vie."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "13": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle qui avait dit oui à Tomori, oui pour jouer ensemble toute la vie, devenait la première à rompre la promesse. Rien que d'y penser, son estomac se tordait, brûlait, et elle avait honte. Honte, surtout, vis-à-vis de Tomori."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "14": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori avait le droit de savoir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "15": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Mais par où commencer ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "16": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Par un sujet un peu moins brutal, peut-être.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "17": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Je crois que je veille trop, ces derniers temps... Je ne suis pas malade, mais je ne suis pas vraiment en forme non plus. Et si ça continue à empirer...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "18": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Non, la suite ne venait toujours pas. Et puis, elle n'avait aucune raison de mentir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "19": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Quelque chose lui disait que, même si elle déballait sans détour cette histoire de compte à rebours, Tomori la croirait."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "20": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Après tout, Tomori était écrivaine. Et, ces temps-ci, une écrivaine qui donnait dans le conte."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "21": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais ensuite, une fois qu'elle l'aurait crue ? Cette histoire sortait de nulle part, comme un début de roman de Kafka. Aucun raisonnement ne pouvait mener à une solution."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "22": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle se rappela son désarroi, quelques jours plus tôt, après une nuit entière de recherches qui n'avaient rien donné. Dans quel état était-elle, au juste ? À cause de quoi ? Comment y remédier ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "23": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Trois questions, zéro réponse.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "24": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Et même si je lui dis tout, comment Tomori pourrait encaisser ça calmement ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "25": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle ne ferait qu'annoncer d'avance qu'elle partait avant la fin, comme une traîtresse qui demande pardon à celle qu'elle trahit. Cela ne consolerait qu'elle-même."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "26": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Tomori ne resterait jamais les bras croisés. Et après ? Ça changerait quoi ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "27": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une amertume au fond de la gorge lui arracha un soupir, et la faiblesse de ceux qui n'y peuvent rien s'empara d'elle."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "28": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Il ne faut pas que ça gagne Tomori à son tour. Ce serait trop cruel pour elle.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "29": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(C'est peut-être aussi bien comme ça. Pour l'instant, je ne lui dis rien.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "30": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tu es très fatiguée en ce moment, Taki-chan ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "31": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Je me couche un peu tard, c'est vrai. Mais ça va."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "32": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ce soupir, à l'instant... on n'aurait pas dit de la fatigue ordinaire."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "33": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Je l'ai trouvé... très lourd."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "34": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Ça s'entend tant que ça ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "35": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ce n'est rien. C'est juste que ces trucs-là sont vraiment pénibles à laver."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "36": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle rinça une bonne fois les coquillages qu'elle avait en main et, dans l'eau, leurs coquilles hachèrent menu le reflet du compte à rebours."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "37": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Remarque, avec le mal qu'on se donne, ça n'en sera que meilleur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "38": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "J'ai hâte de goûter ta cuisine, Tomori."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "39": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki-chan..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "40": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Je sais. C'est là-dedans, non ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "41": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori, la bouche entrouverte, avait visiblement encore quelque chose à dire. Mais Taki, déjà accroupie, avait déniché la marmite au fond du placard et l'emportait dans ses bras jusqu'au robinet pour la remplir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "42": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ce n'est pas ça."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "43": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle n'y couperait donc pas : la question de Tomori arrivait."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "44": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Ce n'est pas quoi ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "45": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle se retourna. Une intuition bizarre lui soufflait que Tomori avait déjà mis le doigt sur le cœur du problème ; les excuses censées expliquer son état se traînaient derrière, sans grande conviction : un rhume, une allergie au pollen..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "46": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais la question de Tomori freina net, puis braqua à fond, comme une voiture dans un virage en épingle."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "47": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pour cette soupe, il faut d'abord faire revenir la garniture..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "48": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori lui prit la petite marmite des mains et s'affaira. Bientôt, on n'entendit plus dans la cuisine que le grésillement des dés d'oignon dans l'huile."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "49": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(C'est passé... non ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "50": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(On dirait qu'elle a encore quelque chose à dire.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "51": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(... Mieux vaut ne pas lui demander quoi.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "52": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Quand la raison bâillonne l'envie de parler, ce qu'on a sur le cœur trouve une autre sortie."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "53": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le couteau claquait sans répit sur la planche, et tout ce qu'elles avaient préparé à deux eut vite envahi le plan de travail."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "54": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les tomates cerises sont coupées aussi. On les mettra en salade tout à l'heure."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "55": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "J'ai l'impression qu'on n'aura bientôt plus de place..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "56": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Toute la garniture de la soupe est dans la marmite. Le reste, je vais le poser sur la table en attendant."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "57": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tu voulais préparer autre chose ? Pour deux, ça devrait suffire, non ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "58": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les légumes, ça rend de l'eau à la cuisson. À l'arrivée, il y en a toujours moins qu'on croit."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "59": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Cela dit, c'est vrai qu'il y en a bien assez. Tomori en aura pour plusieurs jours, à elle toute seule. Il serait temps de s'arrêter.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "60": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pour finir, je vais faire une julienne de pommes de terre, sautée au poivron vert. Tu as quelque chose de pratique pour éplucher, ici ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "61": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un épluche-légumes, tu veux dire ? Je crois que j'en ai acheté un, une fois... Attends, je vais chercher, je devrais avoir ça."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "62": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori fit quelques pas jusqu'à la marmite, versa la crème dans la soupe épaisse, qui mijotait depuis un moment, et quitta la cuisine. Il n'y resta que Taki, en compagnie d'un tas de poivrons et de pommes de terre."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "63": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Comme après un soupir de soulagement, les épaules de Taki retombèrent."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "64": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pff..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "65": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle prit un poivron et s'y attaqua."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "66": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Quand est-ce que ça a commencé, au juste ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "67": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tout était parti de cette sensation bizarre, dans l'entrée, la porte à peine poussée. L'étrange écart de température, l'évanouissement soudain, le rêve incompréhensible, et ce compte à rebours suspendu au-dessus de sa tête, qui se rapprochait de zéro, seconde après seconde."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "68": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Depuis qu'elle s'était éloignée de ce lavabo, elle avait complètement perdu la cadence, comme une fillette à qui l'on vient d'ôter ses petites roues et qui s'en va, les jambes en coton, vers sa première chute."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "69": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "S'affoler ainsi devant l'inconnu lui coûterait cher tôt ou tard, c'était certain. Les faits établis, eux, ne lui faisaient pas peur. Et pourtant, elle n'était toujours pas dans son assiette."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "70": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La raison en était simple : cette chute, qu'est-ce qu'elle attendait pour venir ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "71": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Plus tôt encore, peut-être ? Elle ne s'en était pas aperçue, voilà tout."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "72": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les cernes qui allaient et venaient, les maux de tête devenus quotidiens... Elle les avait pris pour des avertissements de son corps. Et si c'étaient en réalité les signes avant-coureurs d'une autre catastrophe, qui la dépassait ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "73": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle avait bien envisagé une simple réaction de son corps à tant de surmenage. Mais ce pouls qui baissait par paliers, contre toute logique, flanquait l'hypothèse par terre."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "74": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat noir du rêve, celui qui lui avait annoncé que ses jours étaient comptés, se confondait avec le souvenir du chat croisé un soir, en rentrant chez elle."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "75": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Est-ce que ça existait pour de vrai, un chat noir qui parle ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "76": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki Shiina ferma les yeux : un jour qu'elle y allait trop fort, elle avait reçu des graines de piment en plein dans l'œil. Pour ôter le trognon d'un poivron, mieux valait l'enfoncer que tirer dessus comme une brute."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "77": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais les pensées qui la tourmentaient roulaient toujours sur leur élan. Son pouce n'eut pas plus de freins qu'elles, et le poivron s'éventra dans sa main."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "78": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(J'aurais dû me concentrer un peu...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "79": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki Shiina essaya de s'ôter ces questions du crâne comme on épépine un poivron. Sa décision était prise, inutile de ruminer. Mais autour d'elle, tout était silencieux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "80": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle secoua la tête et prit la pomme de terre. Le creux verdâtre la fixait toujours, comme un œil."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "81": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Brr... Rien que de la voir, ça me met mal à l'aise. Autant lui régler son compte tout de suite."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "82": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "83": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "J'arrive ! Je cherche encore..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "84": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "......"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "85": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La réponse lui parvint du fond de l'appartement, affaiblie de mur en mur, comme venue de très loin."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "86": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki n'allait évidemment pas la presser. Elle retourna à la planche à découper et passa en revue tout ce qu'elle avait préparé."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "87": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Qu'est-ce qu'il reste à faire ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "88": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Son regard tomba sur le bol d'œufs battus, encore couvert de bulles."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "89": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Je les ai salés, tout à l'heure ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "90": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle prit le bol, et ses baguettes se remirent d'elles-mêmes à battre. Un tamagoyaki n'a nul besoin de toutes ces bulles : c'était seulement sa façon de se défouler en cuisine."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "91": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Contre la porcelaine, les baguettes tapaient à intervalles réguliers. Une batteuse est toujours plus sensible au rythme que les autres : là, c'était du 120. Elle ralentit : 100. Encore un peu : 60."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "92": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "À force de s'affairer, elle avait les bras en compote, et la cadence baissait peu à peu. Le rythme, lui, restait celui qu'elle connaissait si bien, et le bruit des petits coups tournait en rond dans la cuisine déserte."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "93": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tac... tac... tac..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "94": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Le tempo d'une trotteuse.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "95": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Sa main s'arrêta, mais pas le bruit. Suspendue au-dessus de sa tête comme une épée de Damoclès, la trotteuse qui courait sans relâche avait désormais droit à son propre bruitage, et elle venait parader à l'oreille de Taki Shiina."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "96": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Je sors pour gagner du temps, et me voilà à traîner chez Tomori toute la matinée.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "97": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Être avec Tomori, ce n'est pas du temps perdu, évidemment. Sauf que...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "98": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Sauf que plusieurs jours avaient déjà passé depuis l'apparition du compte à rebours."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "99": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Je ne comprends toujours rien à rien, et le morceau n'avance pas comme je voudrais...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "100": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Mais qu'est-ce que je suis censée faire, à la fin ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "101": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Depuis la fin de leurs études, chaque répétition s'achevait sur un « on remet ça la prochaine fois qu'on peut », et la suivante s'ouvrait sur un grand déballage d'agendas. Cette ardeur à prendre au mot une formule de politesse avait stupéfié Taki elle-même, à une époque."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "102": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "« On trouvera toujours un moment. On est un groupe pour la vie, après tout. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "103": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'était Tomori qui avait dit ça."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "104": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tant de calme et d'assurance reposaient sur une idée simple : toute une vie, c'est long. Puisque Taki comptait bien jouer encore de la batterie une fois devenue une petite vieille, elles n'étaient pas à une ou deux répétitions près dans leur jeunesse."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "105": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Sauf que maintenant, celle qui rompt la promesse, c'est moi...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "106": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(D'abord, je profite de ce repas avec Tomori, jusqu'à la dernière bouchée... L'occasion ne se représentera peut-être plus.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "107": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Au diable ces chiffres, qui finiraient à zéro de toute façon. Tout le monde meurt un jour ; ce qui comptait, c'était de se dépêcher de laisser quelque chose."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "108": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Certes, la partition, qui aurait dû couler de source, était restée coincée à mi-chemin. Mais créer, ce n'est pas se laisser guider par l'inspiration... enfin, pas seulement."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "109": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Dans la masse sans fin des brouillons ratés se cachait peut-être un passage tout juste utilisable. Les perles de l'inspiration ne se ramassent pas toutes par hasard : il y faut aussi la douleur du polissage."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "110": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Et si je rentrais m'y remettre, là, maintenant...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "111": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "L'idée avait à peine surgi que Taki Shiina se rabroua elle-même."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "112": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Non mais je rigole ou quoi ? Comment je peux penser un truc pareil !)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "113": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Je suis possédée, ma parole... D'abord le repas avec Tomori, ensuite la musique.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "114": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les idées bouillonnaient sous son crâne. Elle fit de son mieux pour garder le couvercle sur les plus sombres."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "115": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les œufs battus n'allaient pas, par égard pour ses malheurs, pousser la délicatesse jusqu'à s'assaisonner tout seuls. Salés ou pas salés ? La question restait entière et, pour le savoir, il fallait goûter."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "116": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mmh... Beurk."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "117": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un goût d'œuf cru, et pas la moindre trace de sel. La moitié du problème était réglée, c'était déjà ça."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "118": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Plutôt que de rester les bras ballants, autant assaisonner les œufs avant le retour de Tomori et, dans la foulée, s'occuper du tamagoyaki."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "119": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Où est-ce qu'elle range son sel, Tomori..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "120": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il y avait sur le plan de travail un petit flacon de verre à couvercle de bois. Elle le prit et le secoua doucement : les grains blancs crissèrent à l'intérieur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "121": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Je ne suis plus une débutante, et pourtant, chaque fois, j'ai peur de confondre le sel et le glutamate.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "122": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Je manque à ce point de confiance en moi ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "123": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki Shiina dévissa le flacon et en approcha le nez. Une odeur piquante lui monta aux narines : ce n'était ni l'un ni l'autre, mais du poivre blanc."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "124": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Eh ben, j'ai tiré le gros lot."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "125": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Avec ça dedans, bonjour le goût."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "126": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Après cette fausse alerte, elle mit bien plus de sérieux dans ses recherches : l'un après l'autre, les pots montaient et redescendaient dans sa main."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "127": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Quand vint le tour d'un petit pot de porcelaine céladon, collé contre le mur, ses doigts sentirent quelque chose de bizarre."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "128": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "129": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle tourna le pot. Côté mur, sous un morceau de ruban adhésif transparent, un bout de papier portait un mot de la main de Tomori Takamatsu : « Sel »."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "130": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pfft."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "131": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle n'était donc pas la seule à avoir peur de se tromper de condiment. Taki craignait toujours que ces doutes ne la trahissent ; mais du moment que Tomori les partageait, elle respirait mieux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "132": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "On sent que quelqu'un vit ici..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "133": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ce petit détail tout bête balaya d'un coup ses idées noires. Détendue, elle se consacra tout entière au plat qui l'attendait."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "134": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une petite cuillère comme ça, ça devrait suffire. Allez, aux fourneaux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "135": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Poser la poêle, allumer la plaque. Pour la première du groupe à avoir vécu seule, ces gestes relevaient désormais de l'instinct."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "136": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le temps que la poêle chauffe, elle se retourna pour prendre l'huile du tamagoyaki."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "137": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les œufs battus n'allaient pas, par égard pour ses malheurs, pousser la délicatesse jusqu'à s'assaisonner tout seuls. Salés ou pas salés ? La question restait entière et, pour le savoir, il fallait goûter."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "138": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mmh... Beurk."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "139": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un goût d'œuf cru, et pas la moindre trace de sel. La moitié du problème était réglée, c'était déjà ça."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "140": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La conclusion qu'elle venait de tirer la pressait d'accélérer : autant avoir fini le tamagoyaki avant le retour de Tomori."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "141": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et le sel ? Ça doit être ça, non ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "142": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle prit un flacon de verre à couvercle de bois et le secoua doucement : les grains blancs crissèrent à l'intérieur. Avec précaution, Taki Shiina en fit tomber la juste dose dans les œufs."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "143": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Une petite cuillère, et on redonne un coup de baguettes.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "144": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'est alors que survint l'imprévu."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "145": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Au lieu de fondre comme Taki s'y attendait, ces cristaux coulèrent dans l'œuf, puis remontèrent à la surface. La preuve était faite : c'étaient des débris végétaux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "146": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle leva le flacon à hauteur de ses yeux et l'examina de plus près."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "147": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mince, c'est du poivre blanc... Il faut tout jeter ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "148": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle souleva le bol. Il pesait son poids, et elle hésita."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "149": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "L'obstacle surgi en travers de sa route avait coupé court à ses idées noires. Elle soupira et chercha une solution."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "150": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(En fait, j'ai mis la dose pour du sel, il ne doit pas y en avoir tant que ça. Le goût ne devrait pas trop en souffrir.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "151": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Et si j'en faisais plutôt une soupe aux œufs battus ? Du poivre dans une soupe, ça passe bien, et ça relèvera le goût.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "152": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pff... Tant pis, on fera avec."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "153": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Poser la casserole, allumer la plaque. Dire que la première de MyGO!!!!! à avoir vécu seule en était encore à faire des erreurs de débutante..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "154": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tout en s'accablant de reproches, elle se retourna pour aller chercher l'eau de la soupe."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "155": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki-chan ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "156": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Waah !"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "157": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori se tenait derrière elle, depuis quand, mystère, un petit couteau de cuisine à la main. Voilà ce qui arrive quand des nerfs tendus depuis des jours se relâchent d'un coup : Taki avait bondi de frayeur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "158": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori, tu es revenue quand ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "159": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "À l'instant. Tu étais si concentrée sur le déjeuner..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "160": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "J'ai cherché dans toutes les pièces, mais je n'ai pas retrouvé l'épluche-légumes... On n'a qu'à faire ça au couteau."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "161": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Donne, Tomori, je m'en occupe. Il ne faudrait pas que tu te coupes."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "162": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle prit le couteau des mains de Tomori et attrapa une pomme de terre. Du doigt, elle poussa la lame sous la peau, fit tourner, et une longue épluchure se déroula."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "163": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori s'approcha de la marmite et y versa les coquillages bien nettoyés."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "164": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Voilà. Maintenant, il n'y a plus qu'à laisser mijoter tout doucement."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "165": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ah, au fait, tu as déjà vu ça, Taki-chan ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "166": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle pinça le bout de la longue épluchure et l'enroula plusieurs fois sur elle-même, entre ses mains refermées. Une petite fleur de peau brune s'épanouit au creux de sa paume."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "167": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "À la maison, quand j'aidais à la cuisine, ma mère me faisait des fleurs comme ça."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "168": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori se redressa de toute sa taille, pour se rapprocher un peu de celle de sa mère."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "169": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "À la base de la pyramide des besoins, il y a les besoins physiologiques, comme manger. Et ce qui fleurit au pied de la pyramide, ce sont ces petites fleurs-là."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "170": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tu t'es donné beaucoup de mal en cuisine aujourd'hui, Taki-chan. Toi aussi, tu as droit à une fleur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "171": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori fixa la fleur avec un cure-dent et la tendit à Taki, occupée à tailler sa julienne."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "172": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'est... ah... Merci, Tomori."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "173": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "J'en prendrai bien soin."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "174": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Les poches de mon manteau sont grandes, elle ne risque pas de s'y faire écraser. Je l'enveloppe dans du papier et je la range là.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "175": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pendant que Taki s'interrompait pour ranger la fleur en épluchure, Tomori puisa une louche de mijoté."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "176": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "J'aimerais que tu prennes soin de toi, Taki-chan, avant de prendre soin de cette fleur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "177": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Toi qui cuisines si bien, qu'est-ce que tu manges, d'habitude ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "178": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et si tu achètes tout ça d'un coup, c'est qu'en réalité tu as encore quelque chose à faire et que tu ne comptes pas manger correctement. Je me trompe ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "179": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Aïe...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "180": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Bon... je n'insiste pas. Goûte d'abord, Taki-chan."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "181": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Touchée qu'on se soucie d'elle, gênée d'avoir été percée à jour, Taki Shiina ne trouva plus rien à répondre au sourire résigné de Tomori."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "182": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tomori lui tendit un bol. Un fumet savoureux, avec un parfum de crème, montait de la soupe enfin prête. La faim de toute une matinée de travail se réveilla à point nommé, et Taki Shiina but une petite gorgée au bord du bol."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "183": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'est très bon."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "184": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle s'arma d'une petite cuillère et en reprit. Des palourdes à la chair douce et délicate, un bouillon chaud et généreux : une cuillerée, et la fatigue des derniers jours parut s'alléger un peu. Un long soupir d'aise lui échappa."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "185": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Aucune cuisinière ne reste insensible quand une convive fait cette tête-là. Tomori puisa une nouvelle louche, visiblement bien décidée à la rassasier avec ce seul plat."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "186": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mange encore. Tu es toujours en train de te faire du souci pour les autres."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "187": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pendant nos études, tu te faisais du souci pour le groupe. Depuis ton stage, tu t'en fais aussi pour tes petits élèves. Et quand chacune de nous est partie vivre seule, après le diplôme, tu t'en faisais encore pour moi, à te demander si je saurais cuisiner."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "188": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle versa la soupe crémeuse aux palourdes dans les bols."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "189": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pour le groupe, le plus dur, c'étaient les débuts, et ils sont derrière nous depuis longtemps."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "190": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La petite fille sur les photos que tu nous as envoyées, on dirait qu'elle aussi a pris goût à la batterie, ces derniers temps."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "191": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Quant à la dernière réponse, elle était déjà dans les bols : Tomori la portait à table, et sa voix arriva du salon."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "192": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tout le monde fait de son mieux pour avancer."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "193": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors tu peux être tranquille, Taki-chan, et te faire un peu plus de souci pour toi, non ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "194": {
+        "speaker": "Tomori Takamatsu",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Allez, à table."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "195": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki Shiina avait les joues en feu, comme sous l'effet de la fièvre, et une chaleur lui montait aux yeux. Elle baissa la tête, et ses longs cheveux glissèrent comme de l'eau jusqu'à couvrir ses oreilles rouges de confusion."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "196": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Oui. Je finis ce plat et j'arrive."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "197": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "L'eau bouillait déjà à gros bouillons. Du bout de ses baguettes, Taki démêla le kombu dans la casserole. En reprenant le bol d'œufs, elle y jeta tout de même un regard inquiet : le plus gros du poivre blanc était retombé au fond."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "198": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Ça devrait aller... non ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "199": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle versa l'œuf dans l'eau. De fins filaments, pareils à des fils d'or, tournoyèrent dans le sillage de ses baguettes."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "200": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ensuite, le sel."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "201": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Cette fois, pas question de me tromper.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "202": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle trouva le bon pot, fit tomber deux petites cuillères de sel dans la soupe et continua de remuer."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "203": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Quand le sel aura complètement fondu, je pourrai retirer la soupe du feu.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "204": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les yeux fixés sur le tourbillon que ses baguettes creusaient au milieu de la casserole, elle compta les secondes dans sa tête."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "205": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "206": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(C'est le fond du tourbillon qui aspire l'œuf et le kombu, ou c'est ma main qui les en fait ressortir ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "207": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Deux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "208": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Et si quelqu'un était pris dans un tourbillon pareil...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "209": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Trois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "210": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(À quoi je pense, moi ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "211": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle se sentit pencher vers la droite. Elle voulut se redresser un peu vers la gauche, mais sa main alla se plaquer sur le plan de travail."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "212": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La plaque à induction, qui venait de servir pour la soupe crémeuse aux palourdes, était encore chaude. Elle retira sa main avec une grimace de douleur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "213": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(C'est pas vrai...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "214": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le monde avait fini de tourner, apparemment, mais le sol n'était pas encore redevenu solide. Le vertige entrait dans une phase qu'elle connaissait bien."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "215": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Pas maintenant !)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "216": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La poêle avait atteint la bonne température. Taki en huila le fond au pinceau, versa l'œuf, inclina la poêle et roula la couche qui avait pris."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "217": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Huiler, verser l'œuf, incliner la poêle, rouler la couche prise. Tout le tamagoyaki tient dans ces gestes, répétés encore et encore."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "218": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle poussa l'œuf vers le haut avec sa spatule en bois. Il avait attaché au fond : pas assez d'huile, sans doute."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "219": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Huiler, verser l'œuf, incliner la poêle, rouler la couche prise."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "220": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Du calme, bon sang !"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "221": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle avait juré à mi-voix. C'est en s'entendant qu'elle comprit qu'elle avait pensé tout haut."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "222": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Mais pourquoi je panique comme ça ?!)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "223": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Son souffle se fit plus court, et son cœur battait aussi fort que s'il avait été tout contre son oreille."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "224": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle eut soudain le sentiment que cette panique sans raison n'en était pas à sa première visite."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "225": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Il fallait que ça tombe maintenant !)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "226": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle éteignit la plaque et, sous les yeux de Tomori qui dressait la table, fonça tête baissée dans la salle de bains."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    }
+}

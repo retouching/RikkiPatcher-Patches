@@ -1,0 +1,5105 @@
+{
+    "0": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une lumière trouble baignait la poussière en suspension. Taki plissa les yeux et parcourut la pièce du regard."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "1": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une salle de repos on ne peut plus classique. Contre le mur, il restait même une partie du matériel de scène : sous les housses de velours noir couvertes de poussière, on devinait chaque instrument à sa forme."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "2": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors, Rikki ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "3": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pas mal... Je pensais pas que ce serait aussi bien conservé."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "4": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hé hé."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "5": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Qu'est-ce que t'as à faire la fière ? C'est pas toi qui fais le ménage, que je sache..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "6": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ses yeux s'étaient à peu près faits à la pénombre, et Taki allait rejoindre Raana quand, l'espace d'un éclair, une fine silhouette noire glissa devant elle et la laissa interdite."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "7": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "D'instinct, Taki se rejeta en arrière et tituba sur quelques pas ; par chance, sa main trouva derrière elle, au dernier moment, un appui qui lui cala fermement les reins et lui épargna l'accident."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "8": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hélas, à peine avait-elle retrouvé l'équilibre que l'« édifice » qui venait de la tirer d'affaire s'effondrait avec fracas et soulevait dans la pénombre une poussière plus fine et plus dense encore."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "9": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Y a quoi, Rikki ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "10": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La demoiselle, qui adorait jouer les animaux nocturnes, s'était contentée d'observer les réactions de sa camarade de groupe. Une fois ce bruyant effondrement terminé, elle daigna enfin appuyer sur l'interrupteur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "11": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Éblouie à en avoir mal aux yeux, Taki regarda derrière elle, un peu hébétée."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "12": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Une hallucination... ? Cette ombre que j'ai vue, c'était... ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "13": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Rikki ? Ça va ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "14": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "......"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "15": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki chassa les idées noires qui la reprenaient et s'épousseta les mains."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "16": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Dis donc, toi... Si la lumière marche, pourquoi tu l'as pas allumée tout de suite ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "17": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'est bien plus drôle. Rikki qui avance à tâtons dans le noir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "18": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki toisa de la tête aux pieds la jeune fille qui se tenait devant elle, l'air innocent."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "19": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Puis elle baissa la tête et poussa un long soupir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "20": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pff... Alors d'ici ma mort, je viendrai vraiment jamais à bout de toi ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "21": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Rikki. Les livres sont tombés."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "22": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La réponse n'avait aucun rapport avec la question : Raana montrait du doigt les livres répandus en vrac derrière Taki."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "23": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki se massa les tempes, se retourna, résignée, et s'accroupit."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "24": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le seul profit, ou presque, qu'elle avait tiré de toutes ces années, c'était sans doute de comprendre enfin les phrases que Raana Kaname avait toujours la flemme de finir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "25": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "S'ils étaient pas tombés, c'est moi qui serais par terre, je te signale."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "26": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Kof, kof, toute cette poussière... C'est quoi, tout ça ? Partition, « Rock : l'anthologie anniversaire », « Jazz : morceaux choisis », partition, partition, « Virtuose de la guitare en cent jours », partition, livre d'images..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "27": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mmh ? Un livre d'images ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "28": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un mince petit volume, qui n'avait rien à faire dans ce tas de papier contaminé par le virus de la musique."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "29": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki l'en tira, le secoua et essuya la couverture avec la manche de son manteau."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "30": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le Chat qui est mort... un million de fois ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "31": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "« Le Chat qui est mort un million de fois »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "32": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un classique national des toutes premières lectures, une histoire que presque tous les enfants savent par cœur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "33": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Des bribes que les années avaient effacées sans qu'elle s'en aperçoive lui revinrent d'un coup. Taki resta un bon moment à fixer le titre, l'air absent, sans remarquer qu'à côté d'elle on s'approchait à pas de velours."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "34": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Aaah !"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "35": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un petit cri de surprise, et l'un de ses genoux s'écrasa sur le plancher avec un « boum » sourd."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "36": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "L'adolescence passée sans encombre, la jeune fille n'avait plus rien de la gamine fluette d'autrefois. Les bras solidement noués au cou d'une esclave de bureau dont les forces, pour diverses raisons, déclinaient doucement, elle en profitait pour lui laisser sur le dos presque tout son poids."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "37": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Malgré un mal de chien au genou, Taki tendit d'abord, par réflexe, les mains en arrière pour retenir celle qui l'escaladait, et s'assura que leur équilibre tenait bon. Alors seulement, les dents serrées, elle cria ce surnom qu'elle n'avait plus prononcé depuis la fin du lycée, bien des années plus tôt :"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "38": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Espèce de chat errant !!!"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "39": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Rikki, t'as moins de forces qu'avant."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "40": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Commence par descendre de mon dos."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "41": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Rikki, tu me lis ça ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "42": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Non mais t'as quel âge ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "43": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un long doigt pâle passa par-dessus l'épaule de Taki, se planta en plein sur la couverture, encore grise de poussière malgré le coup de manche, et y ramena le regard de la batteuse."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "44": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le Chat... qui est mort un million de fois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "45": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'est bien ton livre d'images, alors ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "46": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Avant. Quand SPACE avait pas encore fermé. Mamie me le lisait souvent."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "47": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Alors, Rikki, tu me lis ça ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "48": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Devant la porte du live house, Taki s'était décidée tout de suite. Cette fois, elle ne répondit pas aussitôt."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "49": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un court temps de silence. La batteuse voyait la poussière monter et retomber, entendait le souffle ténu de la guitariste, dont la tiédeur moite lui battait l'épaule et le cou. La douleur du genou s'était comme évaporée. Son cœur, lui, battait toujours la mesure qui lui chantait."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "50": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Dans cette pièce pas si petite, mais bien assez close, Taki laissa échapper un soupir presque inaudible."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "51": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Commence par descendre de mon dos."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "52": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La personne haut placée se tortilla en signe de refus."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "53": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Descends. Et après, on se trouve un coin bien éclairé."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "54": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Qui aurait cru que le coin bien éclairé se trouvait à deux pas ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "55": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais c'est..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "56": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... le hall de SPACE."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "57": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "L'endroit que Taki avait épié de loin, tant et tant de fois, par la baie vitrée aux trois quarts cachée derrière l'enseigne du parking automatique et par la porte de verre tapissée d'avis."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "58": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et voilà qu'elle s'y tenait avec Raana, à regarder du dedans vers le dehors. Vu d'ici, le parking au soleil couchant n'avait plus du tout la même allure."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "59": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le même or qui recouvrait le béton du parking s'étalait à profusion sous leurs pieds."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "60": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Par-dessus une faille de dix ans, le soleil d'aujourd'hui tombait en plein dans un passé couvert de poussière."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "61": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors voilà ce que ça donne, vu de l'intérieur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "62": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hé hé~~~ Par ici."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "63": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Sans attendre sa réponse, Raana cala les mains sur les épaules de Taki, la poussa de force vers le comptoir d'accueil, près de l'entrée, et la fit pivoter."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "64": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ah..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "65": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki la vit enfin : la porte principale de la salle de concert, close. Le mur en saillie du guichet lui prenait presque tout le soleil et la laissait dans l'ombre d'un recoin, près du couloir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "66": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une idée lui traversa l'esprit, et Taki, pour une fois, eut la vivacité de la saisir au vol. Un peu étonnée, elle se retourna vers sa voisine."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "67": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "T'étais souvent ici, avant ? Devant la porte de la salle ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "68": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mamie. Stricte."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "69": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Des concerts, y en avait pas tous les jours."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "70": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "J'attendais ici. Mamie me lisait des livres d'images."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "71": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki songea malgré elle à la vieille patronne, qui avait gardé bon pied bon œil et surgissait encore de temps à autre dans d'autres live houses, pour regarder les concerts les sourcils froncés."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "72": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Même Ririko-san avait glissé un jour, en douce : « En ce bas monde, il n'y a sans doute que la Patronne pour faire une tête plus sévère que Taki. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "73": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il faut dire ce qui est : les rares fois où Taki avait croisé la vieille dame, elle ne lui avait guère vu d'expression que l'on puisse qualifier de douce. Même devant Raana, l'autorité de la doyenne du milieu l'emportait de loin sur la tendresse de la grand-mère."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "74": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki se demandait même parfois si le « zéro mot, zéro émotion, zéro expression » de Raana ne venait pas aussi de là : d'avoir été élevée, depuis toute petite, par une aïeule de cette trempe."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "75": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et ce souvenir qui aurait dû déborder de tendresse, Raana l'évoquait d'un ton et d'un air que n'importe qui aurait trouvés un peu trop neutres. Si bien que, même à présent, Taki avait du mal à croire une telle grand-mère et une telle petite-fille capables d'une chose pareille."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "76": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Cela dit, à côté de ce qui lui arrivait à elle, que Tsuzuki-san ait lu à Raana Kaname des livres d'images plutôt que « Mon premier solfège » paraissait d'une banalité affligeante."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "77": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Raana montra ensuite le canapé de cuir, un peu poussiéreux, près de la fenêtre."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "78": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Avant, c'était toujours ici."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "79": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki s'en approcha et, pour voir, passa un doigt dans la poussière."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "80": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'était compter sans la guitariste, qui, à bout de patience, se laissa tomber sur elle de tout son long. Déséquilibrée, la batteuse n'eut d'autre choix que de s'effondrer dans le canapé moelleux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "81": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hééé !"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "82": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tu pèses un âne mort ! Lève-toi ! Comment tu veux que je lise, comme ça ?!"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "83": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki s'empressa d'attraper par la peau du cou le chat qui comptait faire son nid sur elle et de le pousser de côté. Mais le canapé avachi se creusait au milieu, et la pesanteur les colla flanc contre flanc, bien à l'étroit."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "84": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Assez propre. Allez, lis."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "85": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Toi, alors..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "86": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle n'avait pas encore l'âge de raconter des histoires aux plus jeunes. Après une longue hésitation, elle se résolut à imiter un passé très lointain : la voix que prenait sa sœur pour lui faire la lecture, quand elle était toute petite."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "87": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "« Le Chat qui est mort un million de fois »."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "88": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il était une fois un chat qui avait vécu un million de fois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "89": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle-même trouvait ça gauche, et raide comme la justice."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "90": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki serra les dents et continua."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "91": {
+        "speaker": "Taki Shiina & Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il avait vécu un million de fois, et il était mort un million de fois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "92": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "......"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "93": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'était un—"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "94": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... beau chat noir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "95": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki tourna la page à grand bruit, secoua le livre et toussota deux fois, histoire de rappeler à l'auditrice d'à côté qui, des deux, était chargée de la lecture."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "96": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un—"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "97": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Peine perdue, ce fut pire : elle n'en était qu'à la première syllabe, et la tête calée contre son épaule débitait déjà la phrase entière."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "98": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Dis, si tu le connais par cœur à ce point, à quoi ça sert qu'on le lise ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "99": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'est ta façon de lire, Rikki. Ennuyeuse."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "100": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pitié..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "101": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une histoire dont on nous rebat les oreilles depuis toutes petites, tu veux que je la rende intéressante comment, au juste ? Avec de la musique en direct ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "102": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "De la musique en direct. Intéressant."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "103": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hé !"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "104": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors, Rikki, raconte autre chose."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "105": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Toi, on te donne le doigt et tu prends tout le bras."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "106": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Rikki. Femme ennuyeuse."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "107": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hein ?!"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "108": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Chiche ! Faut pas me sous-estimer : l'autre jour, quand Tomori écrivait l'histoire de son nouveau livre d'images, j'ai donné un coup de main, moi aussi !"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "109": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Chiche ! C'est jamais qu'une histoire à raconter !"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "110": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hé hé~~~"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "111": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Fanfaronner, c'était facile. Mais raconter une histoire n'était pas si simple."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "112": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les yeux rivés sur la page, Taki resta un long moment la tête vide. Les lettres mêmes se dédoublaient déjà quand elle repensa soudain à ce chat noir qui, depuis des jours, apparaissait et disparaissait autour d'elle."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "113": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Peu à peu, les lettres superposées prirent l'air de chats noirs entassés les uns sur les autres, chacun dans sa pose, qui grouillaient sans fin sous ses yeux. Et l'on aurait dit que des « miaou » étouffés se glissaient au creux de son oreille."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "114": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki fixait obstinément ces lettres qui remuaient, ces chats noirs qui remuaient."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "115": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "De leurs pupilles violettes, les chats noirs la fixaient tout aussi obstinément."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "116": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et soudain, Taki parla."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "117": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat est mort un million de fois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "118": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Chaque fois, il est mort l'esprit embrumé, sans avoir trouvé le sens de la vie."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "119": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'était vraiment le pire chat du monde."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "120": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle avait sauté tout un pan de l'histoire et lâché ces deux phrases, sans queue ni tête."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "121": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Raana leva vers elle un regard perplexe."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "122": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "123": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un jour, le chat vit de nouveau la Mort. C'était bien elle, il en était certain : il était déjà mort un million de fois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "124": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La Mort des chats... c'est un chat aussi ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "125": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un chat aussi, oui. C'est la Mort des chats."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "126": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La Mort des chats n'avait ni faux ni cape. À part son poil, si luisant qu'il attirait l'œil, rien ne la distinguait de n'importe quel chat noir du monde."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "127": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ni, bien sûr, du chat noir qui était mort un million de fois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "128": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle dit au chat qui était mort un million de fois : « Dans dix jours, tu vas mourir. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "129": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "« La belle affaire, dit le chat qui était mort un million de fois. Je suis déjà mort un million de fois. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "130": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "« Oui, lui répondit la Mort. Tu es déjà mort un million de fois. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "131": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#ff0000'",
+                "text": "« Alors, après cette mort-là, tu ne reviendras plus jamais à la vie. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "132": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki sentit une main se refermer d'un coup sur son bras."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "133": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et après."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "134": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki étira les lèvres en un semblant de sourire."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "135": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat qui était mort un million de fois pensa : « Dans dix jours, je vais mourir. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "136": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat se tourmentait, car il avait encore tant de choses à finir, tant de buts à atteindre. Et il n'avait toujours pas trouvé le sens de la vie."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "137": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Or voilà qu'il allait mourir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "138": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et mourir pour toujours."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "139": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle va mourir toute seule ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "140": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... J'en sais rien, moi non plus."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "141": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais je crois bien... qu'il n'a pas envie de mourir tout seul."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "142": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors il choisit de ne plus se tourmenter pour lui-même et de reporter son regard sur le monde qui l'entourait."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "143": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il décida de sortir de sa tanière."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "144": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "......"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "145": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et ensuite, qu'allait-il arriver ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "146": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Sur ce point, la conteuse n'avait pour l'heure aucun argument à avancer."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "147": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "À court d'idées, Taki jeta un regard embarrassé à sa voisine, et la découvrit tout entière captivée par l'histoire : elle lui serrait le bras sans vouloir le lâcher, les yeux brillants, avec une attente à vous clouer sur place."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "148": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et la suite de l'histoire lui vint tout à coup."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "149": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Plus tard... il rencontra un autre chat. Un petit chat blanc."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "150": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat blanc vivait dans un parking. Il n'avait rien à faire de ses journées, à part bâiller au soleil."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "151": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Quand il vit ce chat noir, moustaches et oreilles en berne, le chat blanc lui donna la moitié de son parking, et ils se prélassèrent ensemble au soleil tout chaud."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "152": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Maintenant aussi, le soleil est tout chaud."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "153": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Oui. Maintenant aussi, le soleil est tout chaud."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "154": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki leva la tête et regarda au-dehors, à travers la vitre, le ciel désormais entièrement orangé. Moelleux comme un jaune d'œuf mollet, le soleil avait encore baissé depuis leur arrivée."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "155": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle comprit soudain combien Raana avait bien choisi sa place : même à cette heure, alors que plus de la moitié du hall avait sombré dans la pénombre, on était encore ici sur le territoire du couchant."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "156": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Raana se serra un peu plus contre Taki."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "157": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un peu comme le chat noir, qui était mort un million de fois, le chat blanc, lui, avait erré un million de fois."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "158": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pourquoi ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "159": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Euh... parce que son ancienne maison a été démolie ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "160": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et maintenant ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "161": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mmh... Maintenant, la maison du chat blanc, c'est le parking."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "162": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "163": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat noir aussi trouva ça bizarre : un parking, ça peut être une maison ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "164": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais le chat blanc répondit qu'ici, il y avait un chien, une renarde, et une petite fille qui venait chanter tous les jours."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "165": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "« Tout le monde, autour, fait la même chose chaque jour. Ce n'est pas ça, une maison ? »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "166": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat noir réfléchit. À ce compte-là, des deux, c'était plutôt lui qui n'avait pas de maison."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "167": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat noir s'installa au parking."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "168": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Lui aussi voulait essayer d'y voir sa maison, et même en faire une maison encore meilleure."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "169": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat noir était heureux."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "170": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat noir se dit que le sens de la vie, c'était peut-être une maison. Et que peut-être... mourir comme ça, ce ne serait pas si mal."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "171": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Et après ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "172": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Après..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "173": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La Mort des chats finit quand même par le rattraper."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "174": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La Mort des chats annonça au chat noir qu'elle viendrait bientôt moissonner sa vie. Et le malheur qu'elle apportait avec elle retomba aussi sur le parking, qui se trouva menacé de démolition."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "175": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le chat noir ne voulait pas qu'on s'inquiète pour lui. Il décida d'attendre que tout le monde soit parti, puis de mourir en cachette."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "176": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Peu à peu, le petit chien, la petite renarde et la petite fille se mirent à partir plus tôt et à rentrer plus tard : tous trois cherchaient un nouvel abri pour tout le monde."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "177": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Seul le chat blanc ne quittait pas le parking d'une semelle."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "178": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il avait erré trop longtemps. Maintenant qu'il avait enfin trouvé une maison, il ne voulait plus errer."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "179": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors le chat blanc sema la pagaille : il effrayait les ouvriers avec ses farces, il jouait les blessés et les malades pour apitoyer les passants."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "180": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais rien n'y fit."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "181": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "......"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "182": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Puis des gens découvrirent ce chat blanc : il avait un don, et il était malin. Une association de protection des animaux voulait l'aider, et on ne comptait plus ceux qui attendaient de l'adopter."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "183": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "« Va, dit le chat noir. Tu peux avoir une nouvelle maison, maintenant. »"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "184": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais le chat blanc ne voulait toujours pas partir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "185": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pourquoi ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "186": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pourquoi, hein..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "187": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki tourna la tête et rencontra les yeux de Raana."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "188": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Deux pupilles de couleurs différentes, et pourtant aussi humides, à présent, l'une que l'autre."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "189": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Peut-être... peut-être qu'il a peur que ça change."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "190": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il a erré trop longtemps. Il voudrait une maison qui ne change pas."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "191": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Raana secoua la tête."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "192": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Il aime cet endroit, c'est tout..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "193": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tout ça, c'est la faute du chat noir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "194": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": ".........."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "195": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Raana, ton mémoire, ton devoir de composition... c'est vraiment que t'y arrives pas ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "196": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "........."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "197": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le changement de sujet était si appuyé que même le chat flaira quelque chose."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "198": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais Raana ne dit rien : elle répondit par des actes."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "199": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "L'instant d'avant, elle s'appuyait encore contre Taki. Et la voilà déjà sous le comptoir d'accueil, le corps aux trois quarts enfoncé dans le placard, à chercher quelque chose."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "200": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki posa le livre d'images sur le canapé, se leva et contempla d'un œil amusé la guitariste solo de leur groupe."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "201": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Celle qu'elle avait traitée de chat errant pendant des années faisait le dos rond comme un vrai chat et grattait dans ses trésors cachés."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "202": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une liasse de partitions de guitare. Une grosse boîte de médiators au logo de SPACE, comme ceux dont Raana se servait souvent. Un petit sapin de Noël vert, long comme l'avant-bras : ses clochettes avaient perdu toute couleur, et Taki soupçonnait Raana de ne l'avoir gardé que pour sa couleur matcha."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "203": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Puis tout un bric-à-brac de pièces d'instruments, rouillées pour la plupart."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "204": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais ce qui valait le plus cher, c'étaient sans doute les billets d'entrée et les affiches. Taki y repéra quantité d'autographes de musiciennes dont les groupes comptaient aujourd'hui parmi les piliers du milieu : toutes, à ce qu'il semblait, avaient donné ici un bon nombre de petits concerts."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "205": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hélas, c'était apparemment le cadet des soucis de leur propriétaire : et hop, le grand classeur où ils étaient rangés vola hors du placard d'un seul coup."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "206": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki, occupée à réviser dans sa tête la cote du « trésor du méchant chat », toqua du doigt sur le comptoir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "207": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Au bout d'un moment, Raana trouva enfin ce qu'elle voulait. Elle traîna hors de l'accueil un sac de jute un peu trop grand pour elle, l'installa dans l'angle du mur qui jouxtait le guichet, là où donnait encore le soleil, et s'accroupit aussitôt pour l'ouvrir."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "208": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Curieuse, Taki s'approcha."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "209": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Euh... C'est quoi, tout ça ? Il a pas de fond, ce placard ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "210": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Tu cherches quoi, au juste ? Tu veux un coup de—"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "211": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Trouvé."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "212": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "D'une poussée en arrière, Raana envoya une boîte pas bien grande glisser sur le sol jusqu'aux pieds de Taki."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "213": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "On balance pas les affaires comme ça... Attends—"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "214": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mais c'est un cajón, ça, non ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "215": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "C'était bien un cajón, un modèle de voyage, et d'une marque loin d'être donnée."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "216": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki n'avait plus le cœur à discuter. Elle retourna le petit caisson, qui avait tout d'une boîte à pizza, attrapa une serviette de concert dans le tas de « trésors » et, toute à sa tâche, épousseta le vénérable instrument avant de lui faire passer une visite médicale."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "217": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Le bois n'a pas moisi, la caisse est encore solide, le timbre n'a rien... Même le vernis est superbe. Un peu d'usure dessus et aux coins, c'est tout..."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "218": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mmh, mmh, mmh, et il sonne bien, en plus. Un petit réglage, et il est de nouveau bon pour le service."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "219": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Dis donc, Raana, t'en as, de belles choses, ici."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "220": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Quand Mamie a décidé de fermer SPACE, y a pas mal d'instruments en dépôt ici que personne est venu réclamer."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "221": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pour une musicienne, l'instrument, c'est le plus important. Quand elle a un groupe, les concerts aussi, c'est le plus important."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "222": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Mamie dit que SPACE doit être un point de départ, pas une destination."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "223": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Alors je me dis que les propriétaires de ces instruments, eux aussi, ils voyaient peut-être SPACE comme leur dernier foyer."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "224": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Peu à peu, Taki avait levé le nez de ses réglages pour écouter Raana avec attention."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "225": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Elle n'avait pas connu SPACE à sa grande époque, mais quiconque avait un jour voulu rejoindre ou monter un groupe devait connaître la légende du lieu."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "226": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Or, mieux encore que cette histoire, Taki connaissait Raana."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "227": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... Raana."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "228": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "......"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "229": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Si t'étais capable d'en sortir autant d'une traite pour ton mémoire, t'aurais plus aucun souci à te faire pour la longueur."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "230": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Une interruption brutale, et d'un manque de tact achevé."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "231": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Un silence s'abattit."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "232": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Taki se demanda avec inquiétude si elle n'avait pas mis les pieds dans le plat."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "233": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Peu après, Raana se leva, la rejoignit en deux enjambées et l'attrapa par le manteau."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "234": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hé, t'es fâchée ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "235": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "On y va."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "236": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Ma guitare. On va au parking."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "237": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hein ?"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "238": {
+        "speaker": "Raana Kaname",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Au parking."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "239": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Hé, hé, hééé ! Attends, Raana, tire pas—"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "240": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Raana, faut faire le tour par-derrière pour ressortir, ça sert à rien de—"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "241": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "... se presser."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "242": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Voilà, du moins, ce que Taki s'apprêtait à dire."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    }
+}

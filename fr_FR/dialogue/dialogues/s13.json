@@ -1,0 +1,228 @@
+{
+    "0": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La nuit était tombée. La rue restait déserte, une humidité glaciale imprégnait l'air et, après tous les contretemps de la journée, on n'avait qu'une envie : regagner son gîte au plus vite."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "1": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Pour Taki, ce gîte tenait dans un mouchoir de poche : un bureau, une chaise et un écran, au fond d'une chambre obscure aux rideaux tirés."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "2": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "La supérette donnait sur une rue toute droite qui filait d'est en ouest. Dans un sens comme dans l'autre, on arrivait à la maison que louait Taki, mais ni la distance, ni le décor, ni ce qu'on croisait en chemin n'étaient les mêmes."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "3": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Vers l'est, on traversait la bruyante "
+            },
+            {
+                "html": "style='color:#f50c59'",
+                "text": "rue marchande du quartier"
+            },
+            {
+                "html": "style='color:#FfFffF'",
+                "text": ". À cause du relief, c'était un peu plus long que par l'ouest."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "4": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Les boutiques n'y manquaient pas, mais depuis son déménagement, Taki n'avait jamais eu le loisir de flâner. Elle y passait en vitesse les soirs où elle rentrait tard, par prudence, et n'aurait pas su dire au juste quels magasins s'y trouvaient."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "5": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Vers l'ouest, c'était plus court, mais il fallait passer par un chantier et un "
+            },
+            {
+                "html": "style='color:#3aeb7a'",
+                "text": "petit parc"
+            },
+            {
+                "html": "style='color:#FfFffF'",
+                "text": " presque à l'abandon, où l'on ne croisait plus âme qui vive le soir venu : pas l'itinéraire rêvé pour qui marche seul la nuit."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "6": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(D'habitude, je prends la rue marchande, il y a du monde. Mais là, je suis déjà crevée... Je passe par où ?)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "7": {
+        "speaker": "",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "Dans sa tête résonnait encore le cri de cet inquiétant chat noir, et la peur gagnait Taki peu à peu."
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "8": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Allez, la rue marchande. C'est plus long, tant pis. Au moins, on n'y risque rien...)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    },
+    "9": {
+        "speaker": "Taki Shiina",
+        "spans": [
+            {
+                "html": "style='color:#FfFffF'",
+                "text": "(Il est un peu tard... Mais je suis vraiment fatiguée, aujourd'hui, et avec ce gros sac de bières à porter... Allez, je prends le raccourci.)"
+            }
+        ],
+        "atts": {
+            "dialog": [
+                {
+                    "font": "fr-dia",
+                    "fontSize": 34
+                },
+                {
+                    "font": {},
+                    "fontSize": {}
+                }
+            ]
+        }
+    }
+}
