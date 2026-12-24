@@ -15,3 +15,4 @@ For more details, check out: [https://kaniteru.github.io/project/rikkipatcher](h
 ## Finished
 - ko_KR
 - en_US (Machine translated)
+- fr_FR (AI translated)
