@@ -556,7 +556,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki... tu n'as jamais composé que pour MyGO ?"
+                "text": "Taki... depuis le début, tu ne composes que pour MyGO ?"
             }
         ],
         "atts": {
@@ -947,7 +947,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand elle se donne tout entière sur scène, on ne voit qu'elle."
+                "text": "Quand elle donne tout sur scène, on ne voit qu'elle."
             }
         ],
         "atts": {
@@ -1108,7 +1108,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La section rythmique a beaucoup de présence. Surtout ta batterie."
+                "text": "La section rythmique est très présente, surtout ta batterie."
             }
         ],
         "atts": {
@@ -1154,7 +1154,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Il n'y a que moi dont le boulot touche encore un peu aux instruments. Je ne peux \nquand même pas demander aux autres de s'exercer autant que moi. Alors, pour avoir \nl'effet que je veux, je suis bien obligée de commencer par la batterie.)"
+                "text": "(Je suis la seule dont le boulot a encore un rapport avec les instruments. Je ne peux \npas demander aux autres de s'entraîner autant que moi. Alors, pour avoir l'effet que \nje veux, je suis bien obligée de miser d'abord sur la batterie.)"
             }
         ],
         "atts": {
@@ -1177,7 +1177,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Mais si même ma sœur entend que la batterie ressort, c'est que... Et si je la mets en \nretrait, où est-ce que je vais rattraper l'effet perdu...)"
+                "text": "(N'empêche, si même ma sœur entend que la batterie ressort, c'est que... Mais si je la \nmets en retrait, avec quoi je compense ?)"
             }
         ],
         "atts": {
@@ -1223,7 +1223,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je me souviens qu'au collège, déjà, on vantait ta technique."
+                "text": "Je me souviens qu'au collège, déjà, on te complimentait sur ta technique."
             }
         ],
         "atts": {
@@ -1246,7 +1246,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et quand tu as quitté le club d'harmonie, tu t'es jetée à corps perdu dans la batterie."
+                "text": "Et quand tu as quitté la fanfare, tu t'es lancée à fond dans la batterie."
             }
         ],
         "atts": {
@@ -1269,7 +1269,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je ne faisais que..."
+                "text": "Je cherchais juste..."
             }
         ],
         "atts": {
@@ -1292,7 +1292,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Que fuir la lumière de ma sœur, à l'époque, je crois...)"
+                "text": "(... à fuir la lumière de ma sœur, à l'époque, je crois...)"
             }
         ],
         "atts": {
@@ -1361,7 +1361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Allons, ce n'est pas un reproche."
+                "text": "Ne t'en fais pas, ce n'est pas un reproche."
             }
         ],
         "atts": {
@@ -1768,14 +1768,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki repensa à cette ancienne partenaire de groupe, perdue de vue depuis longtemps. Son nom figurait \nsur des chansons de tous les genres, et elle avait ce que le monde appelle le succès. Celle que les gens \ntenaient pour une grande artiste changeait de style en souplesse et renonçait sans peine à sa propre voix."
+                "text": "Taki repensa à cette fille de son ancien groupe, perdue de vue depuis longtemps. Elle signait \ndes chansons de tous les genres. Pour les gens, elle avait réussi : une grande artiste, qui \nchangeait de style sans effort et renonçait facilement à ce qu'elle avait à dire."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 31,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {
@@ -1791,7 +1791,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le verre panda heurta la table avec un tintement clair, et Taki revint à elle."
+                "text": "Le verre panda tinta contre la table, et Taki sortit de ses pensées."
             }
         ],
         "atts": {
@@ -1814,7 +1814,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À quoi bon penser à ça maintenant..."
+                "text": "Ça sert à quoi, de penser à ça maintenant..."
             }
         ],
         "atts": {
@@ -1906,7 +1906,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle dénicha une gelée énergétique dans le réfrigérateur et, sitôt le sachet ouvert, en \nengloutit plus de la moitié."
+                "text": "Elle dénicha une gelée énergétique dans le frigo, l'ouvrit et en avala plus de la \nmoitié d'un coup."
             }
         ],
         "atts": {
@@ -1929,7 +1929,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sa faim un peu calmée, elle se rendit compte qu'elle ne s'était pas souciée de celle de \nsa sœur. Il faut dire qu'au moment où elle l'avait appelée, ce n'était pas encore \nl'heure de manger."
+                "text": "Une fois sa faim un peu calmée, elle se rendit compte qu'elle n'avait même pas \ndemandé à sa sœur si elle avait mangé. Il faut dire qu'au moment du coup de fil, ce \nn'était pas encore l'heure du repas."
             }
         ],
         "atts": {
@@ -1952,7 +1952,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(C'est à elle que j'aurais dû demander en premier...)"
+                "text": "(J'aurais dû commencer par lui poser la question...)"
             }
         ],
         "atts": {
@@ -2021,7 +2021,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maki regarda le réfrigérateur, vide, puis le sachet de gelée énergétique dans la main \nde Taki, vide lui aussi."
+                "text": "Maki regarda le frigo, vide, puis le sachet de gelée énergétique dans la main de \nTaki, vide lui aussi."
             }
         ],
         "atts": {
@@ -2067,7 +2067,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "E-enfin, on peut aussi aller manger dehors..."
+                "text": "E-enfin, on peut aussi sortir manger..."
             }
         ],
         "atts": {
@@ -2113,7 +2113,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À peine avait-elle fini sa phrase que la foudre tomba non loin de là et les fit \nsursauter toutes les deux. Puis ce fut le déluge."
+                "text": "Elle venait à peine de finir sa phrase quand la foudre tomba, pas loin de là. Elles \nsursautèrent toutes les deux. Puis ce fut le déluge."
             }
         ],
         "atts": {
@@ -2251,7 +2251,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le cœur de Taki battait avec la précision d'un métronome. À un rythme aussi paisible, \nelle n'avait en effet pas besoin d'avaler davantage."
+                "text": "Le cœur de Taki battait avec la précision d'un métronome. Et c'est vrai qu'à un \nrythme aussi calme, elle n'avait pas besoin de manger plus."
             }
         ],
         "atts": {
@@ -2274,7 +2274,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La pluie ne montrait aucun signe de faiblesse. Elles n'étaient pas près de \npouvoir sortir."
+                "text": "La pluie ne se calmait pas. Elles n'étaient pas près de pouvoir sortir."
             }
         ],
         "atts": {
@@ -2412,7 +2412,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(J'aime chercher l'inspiration au milieu de la nuit, voilà tout... D'ailleurs, après une \nnuit blanche, je ne suis plus bonne à rien.)"
+                "text": "(J'aime juste chercher l'inspiration au milieu de la nuit... Et encore, après une nuit \nblanche, je ne suis plus bonne à rien.)"
             }
         ],
         "atts": {
@@ -2481,7 +2481,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Moi, je n'ai pas cette aisance que ma sœur a en tout. Alors je compense à \nforce de travail.)"
+                "text": "(Moi, je ne suis pas comme ma sœur, à l'aise dans tout ce qu'elle fait. Alors je \ncompense en travaillant.)"
             }
         ],
         "atts": {
@@ -2504,7 +2504,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le vent et la pluie vinrent tambouriner aux fenêtres. Les deux sœurs regardèrent \ndehors, chacune à ses pensées."
+                "text": "Le vent et la pluie se mirent à tambouriner aux fenêtres. Les deux sœurs regardèrent \ndehors, chacune dans ses pensées."
             }
         ],
         "atts": {
@@ -2550,7 +2550,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maki sortit deux bières du réfrigérateur."
+                "text": "Maki sortit deux bières du frigo."
             }
         ],
         "atts": {
@@ -2619,7 +2619,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il paraît que chez certains créateurs, l'alcool catalyse l'inspiration."
+                "text": "Il paraît que chez certains artistes, l'alcool stimule l'inspiration."
             }
         ],
         "atts": {
@@ -2688,7 +2688,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Les faits l'ont prouvé : je ne suis absolument pas de ceux-là.)"
+                "text": "(Les faits l'ont prouvé : sur moi, ça ne marche absolument pas.)"
             }
         ],
         "atts": {
@@ -2711,7 +2711,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Qu'y a-t-il ?"
+                "text": "Qu'est-ce qu'il y a ?"
             }
         ],
         "atts": {
@@ -2803,7 +2803,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À partir de maintenant, mange à heures fixes... Au moins le midi. Un repas digne de \nce nom, compris ?"
+                "text": "À partir de maintenant, mange à heures fixes... Au moins le midi. Un vrai \nrepas, compris ?"
             }
         ],
         "atts": {
@@ -2849,7 +2849,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Toi, au lycée, tu réussissais aussi bien au club que dans tes études."
+                "text": "... Toi, au lycée, tu réussissais aussi bien à la fanfare que dans tes études."
             }
         ],
         "atts": {
@@ -3102,7 +3102,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Dans l'orchestre dont ma sœur s'occupait, celles qui travaillaient dur étaient déjà, au \ndépart, des génies triés sur le volet.)"
+                "text": "(Pour pouvoir travailler dur dans l'orchestre dont ma sœur s'occupait, il fallait déjà \nêtre un génie trié sur le volet.)"
             }
         ],
         "atts": {
@@ -3171,14 +3171,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki ouvrit sa canette en silence. Les mots de sa sœur ne la consolaient guère. La femme assise en \nface d'elle appartenait à l'élite. Elle avait beau devoir veiller, elle aussi, pour finir son travail, elles \nn'avaient rien en commun : dix ans plus tôt, et même avant, un gouffre les séparait déjà."
+                "text": "Taki ouvrit sa canette en silence. Ces mots ne la consolaient pas vraiment. La femme en face \nd'elle faisait partie de l'élite. Elle aussi veillait tard pour finir son travail, mais ça n'avait rien à \nvoir : dix ans plus tôt, et même avant, un gouffre les séparait déjà."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 33,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {
@@ -3263,7 +3263,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les bulles éclatèrent dans sa bouche, et son humeur vint ajouter à la légère amertume \nde la bière. Mieux valait ne pas trop boire aujourd'hui, se dit Taki."
+                "text": "Les bulles éclatèrent dans sa bouche. La bière était un peu amère, et son humeur \nn'arrangeait rien. Taki se dit qu'il valait mieux ne pas trop boire ce jour-là."
             }
         ],
         "atts": {
@@ -3286,7 +3286,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki, depuis toujours, tu te tues à la tâche comme si de rien n'était."
+                "text": "Taki, depuis toujours, tu te tues à la tâche et tu trouves ça normal."
             }
         ],
         "atts": {
@@ -3332,7 +3332,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "ne dilapide pas trop vite ta jeunesse."
+                "text": "la jeunesse est un capital, ne le dépense pas trop vite."
             }
         ],
         "atts": {
@@ -3470,7 +3470,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu n'es pas comme d'habitude, aujourd'hui. D'ordinaire, tu ne dis pas des \nchoses pareilles."
+                "text": "Tu n'es pas comme d'habitude, aujourd'hui. Normalement, tu ne dis pas ce \ngenre de choses."
             }
         ],
         "atts": {
@@ -3631,7 +3631,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pendant un moment, le silence régna de nouveau sur la salle à manger."
+                "text": "Le silence retomba un moment dans la salle à manger."
             }
         ],
         "atts": {
@@ -3746,7 +3746,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Moi qui croyais que tu passais tout ce temps à préparer du nouveau."
+                "text": "Moi qui croyais que tu passais tout ce temps à préparer de nouveaux morceaux."
             }
         ],
         "atts": {
@@ -3976,7 +3976,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ça m'est revenu d'un coup, voilà tout : ton amie compositrice, elle, n'écrit pas que \npour son groupe, semble-t-il."
+                "text": "Je viens juste d'y repenser : ton amie compositrice, elle, n'écrit pas que pour son \ngroupe, je crois."
             }
         ],
         "atts": {
@@ -4022,7 +4022,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Bien sûr, je ne suis qu'une profane."
+                "text": "Bien sûr, ce n'est pas mon domaine."
             }
         ],
         "atts": {
@@ -4091,7 +4091,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et puis... un groupe formé au lycée qui tient depuis sept ans, par la seule amitié, c'est \nvraiment remarquable."
+                "text": "Et puis... un groupe formé au lycée, qui tient depuis sept ans rien que par amitié, \nc'est vraiment impressionnant."
             }
         ],
         "atts": {
@@ -4160,7 +4160,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Elle a la nostalgie du club d'harmonie ?)"
+                "text": "(Elle a la nostalgie de la fanfare ?)"
             }
         ],
         "atts": {
@@ -4183,7 +4183,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maki fixait sans un mot les bulles qui dansaient, et Taki devina en elle une \nmélancolie inavouée."
+                "text": "Maki fixait sans un mot les bulles qui dansaient. Taki la sentait un peu triste, même \nsi elle n'en disait rien."
             }
         ],
         "atts": {
@@ -4321,7 +4321,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les deux canettes s'entrechoquèrent. En voyant sa sœur sourire, Taki respira."
+                "text": "Les deux canettes s'entrechoquèrent. En voyant sa sœur sourire, Taki se \nsentit soulagée."
             }
         ],
         "atts": {
@@ -4666,7 +4666,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu as pu choisir un métier qui te plaît. J'en suis heureuse."
+                "text": "Tu as pu choisir un métier qui te plaît. Je suis heureuse pour toi."
             }
         ],
         "atts": {
@@ -4689,7 +4689,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maki leva sa canette et trinqua toute seule, contre celle que Taki avait posée sur la \ntable, puis renversa la tête et but la dernière gorgée."
+                "text": "Maki leva sa canette, trinqua toute seule avec celle que Taki avait posée sur la table, \npuis renversa la tête et but la dernière gorgée."
             }
         ],
         "atts": {
@@ -4735,7 +4735,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le soulagement aidant, le peu d'alcool qu'elle avait bu fit son effet : une vague \nde chaleur monta de son cœur de métronome, et Taki se détendit au point \nd'avoir sommeil."
+                "text": "Rassurée, elle sentit le peu d'alcool qu'elle avait bu faire son effet. Une vague \nde chaleur monta de son cœur de métronome, et elle se détendit au point \nd'avoir sommeil."
             }
         ],
         "atts": {
@@ -4919,7 +4919,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je te laisse travailler. Mais couche-toi tôt. Plus tôt que tu ne l'avais prévu, en tout cas."
+                "text": "Je te laisse travailler. Mais couche-toi tôt. Plus tôt que prévu, en tout cas."
             }
         ],
         "atts": {
@@ -4965,7 +4965,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et puis tu n'es au Japon que depuis aujourd'hui. À la maison, rien n'est \nprêt, j'imagine ?"
+                "text": "Et puis tu es rentrée au Japon aujourd'hui même. À la maison, rien n'est \nprêt, j'imagine ?"
             }
         ],
         "atts": {
@@ -5080,7 +5080,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Soit. Je préviens papa et maman. Merci de m'héberger cette nuit."
+                "text": "Très bien. Je préviens papa et maman. Merci de m'héberger cette nuit."
             }
         ],
         "atts": {

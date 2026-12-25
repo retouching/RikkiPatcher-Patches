@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Clac, clac. Clac, clac. Le bruit de ses talons se répercutait sans fin dans la gare \ndéserte, à croire qu'il venait de réveiller quelque monstre tapi dans le noir."
+                "text": "Clac, clac. Clac, clac. Le bruit de ses talons se répercutait sans fin dans la gare \ndéserte, comme s'il venait de réveiller un monstre tapi dans le noir."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À cette idée surgie de nulle part, un frisson d'effroi la parcourut. Elle se débarrassa à \nla hâte de ses souliers et posa ses pieds nus sur le ciment glacé. Derrière elle, les \nténèbres eurent tôt fait d'avaler les chaussures abandonnées."
+                "text": "L'idée était sortie de nulle part, mais elle en eut froid dans le dos. Elle retira ses \ntalons n'importe comment et posa ses pieds nus sur le ciment glacé. Derrière elle, \nl'obscurité avala très vite les chaussures abandonnées."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle atteignit le quai. De toutes les gares, c'était celle qu'elle connaissait le mieux. \nPanneaux d'affichage, distributeurs, supérette : rien n'avait bougé, tout était \ncomme à l'ordinaire."
+                "text": "Elle atteignit le quai. De toutes les gares, c'était celle qu'elle connaissait le mieux. \nPanneaux d'affichage, distributeurs, supérette : rien n'avait bougé, tout était \ncomme d'habitude."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À ceci près qu'il n'y avait personne d'autre qu'elle."
+                "text": "Sauf qu'il n'y avait personne d'autre qu'elle."
             }
         ],
         "atts": {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au-dessus du quai pendait une horloge arrêtée, les aiguilles tout près du zéro. C'était, \nelle le savait, le peu de vie qui lui restait."
+                "text": "Une horloge arrêtée pendait au-dessus du quai, les aiguilles tout près du zéro. Elle le \nsavait : c'était le peu de vie qu'il lui restait."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Avant de disparaître, cette maudite chose lui avait laissé ces mots, sans l'ombre d'une \némotion : ou bien rester ici, et embrasser la vie et la solitude éternelles ; ou bien \nretourner à la réalité, et affronter une fin déjà scellée."
+                "text": "Avant de disparaître, cette maudite chose lui avait laissé ces mots, sans la moindre \némotion : soit rester ici, et accepter une vie et une solitude éternelles, soit retourner \nà la réalité, et affronter une fin déjà décidée."
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était justement pour épargner le spectacle de sa fin à ceux qui l'aimaient qu'elle \ns'était enfuie de l'hôpital et jetée dans cette gare maudite."
+                "text": "Elle ne voulait pas que ceux qui l'aimaient assistent à sa fin. C'était justement pour ça \nqu'elle s'était enfuie de l'hôpital et s'était jetée dans cette gare maudite."
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Clac, clac. Dans le tunnel noir et béant, le bruit sinistre reprit. Du plus profond des \nténèbres, quelque chose d'énorme fondait sur elle."
+                "text": "Clac, clac. Dans le tunnel noir et vide, le bruit sinistre reprit. Du plus profond des \nténèbres, quelque chose d'énorme fonçait sur elle."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le clac-clac s'enfla peu à peu en un grondement assourdissant, qui couvrit jusqu'aux \nbattements de son cœur, comme si elle était déjà morte."
+                "text": "Le clac-clac devint peu à peu un grondement assourdissant. Elle n'entendait même \nplus son cœur battre, comme si elle était déjà morte."
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans une clarté à donner le vertige, le train jaillit du tunnel et vint s'arrêter devant \nelle, comme doué d'une volonté propre."
+                "text": "Dans une lumière à donner le vertige, le train jaillit du tunnel et vint s'arrêter devant \nelle, comme s'il avait une volonté propre."
             }
         ],
         "atts": {
@@ -384,7 +384,7 @@
             },
             {
                 "html": "style='color:#db0b0b'",
-                "text": "L'incarnation d'un cauchemar que j'étais impuissante à secouer."
+                "text": "L'incarnation d'un cauchemar dont je n'arrivais pas à \nme débarrasser."
             }
         ],
         "atts": {
@@ -517,22 +517,22 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "[L'ambiance faisait bien flipper au début, mais je sais pas pourquoi, lu par toi, ça vire toujours au comique...]\n"
+                "text": "[l'ambiance faisait flipper au début, mais je sais pas pourquoi, lu par toi ça vire toujours au comique...]\n"
             },
             {
                 "html": "style='color:#FfFffF'",
-                "text": "[Tu pourras lire une fanfic, la prochaine fois ?]\n"
+                "text": "[tu pourras lire une fanfic la prochaine fois ?]\n"
             },
             {
                 "html": "style='color:#FfFffF'",
-                "text": "[Nonon qui nous sort d'un coup son plus bel accent british à la fin, mdrrr]"
+                "text": "[Nonon qui nous sort d'un coup son plus bel accent british à la fin mdrrr]"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 30,
+                    "fontSize": 32,
                     "letterSpacing": 0
                 },
                 {
@@ -571,18 +571,18 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "[Je vois moins le chat noir comme un mauvais présage que comme une sorte de guide]\n"
+                "text": "[pour moi le chat noir c'est plutôt une sorte de guide qu'un mauvais présage]\n"
             },
             {
                 "html": "style='color:#FfFffF'",
-                "text": "[À part le chat noir et les allusions mystérieuses aux jours comptés de l'héroïne, y a rien de surnaturel, en \nfait. C'est de l'horreur psychologique, tout se passe dans sa tête] [Perso, je la trouve juste cinglée, l'héroïne...]"
+                "text": "[à part le chat noir et le mystère des jours comptés, y a rien de surnaturel en fait, c'est de l'horreur \npsychologique, tout se passe dans la tête de l'héroïne] [perso je la trouve juste cinglée, l'héroïne...]"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 30,
+                    "fontSize": 32,
                     "letterSpacing": 0
                 },
                 {
@@ -667,7 +667,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les rideaux étaient tirés, la pièce était très sombre. Des recherches sur « chat noir », « compte \nà rebours » et le reste envahissaient l'écran aveuglant. Il y avait tant d'onglets qu'ils se \nserraient les uns contre les autres, et leurs titres tronqués n'étaient plus lisibles."
+                "text": "Les rideaux étaient fermés, la pièce était très sombre. L'écran, aveuglant, débordait de \nrecherches sur « chat noir », « compte à rebours » et le reste. Il y avait tellement \nd'onglets, serrés les uns contre les autres, qu'on ne pouvait même plus lire leurs titres."
             }
         ],
         "atts": {
@@ -675,7 +675,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -736,7 +736,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Toujours est-il que la vidéo d'Anon l'avait tirée de ce chaos."
+                "text": "En tout cas, la vidéo d'Anon l'avait sortie de ce chaos."
             }
         ],
         "atts": {
@@ -782,7 +782,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans la tête de Taki, tout restait pourtant emmêlé. Et l'affreux arrière-goût des \nvomissements et de la peur la suivait comme son ombre."
+                "text": "Mais dans la tête de Taki, tout était encore embrouillé. Et l'horrible arrière-goût du \nvomi et de la peur ne la lâchait pas."
             }
         ],
         "atts": {
@@ -966,7 +966,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle poussa la fenêtre. Après l'averse, l'air un peu frais avait un parfum qui faisait du \nbien jusqu'au fond de la poitrine."
+                "text": "Elle poussa la fenêtre. Après l'averse, l'air frais sentait bon, et ça faisait du bien \njusqu'au fond des poumons."
             }
         ],
         "atts": {
@@ -989,7 +989,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le pépiement des oiseaux, le bruit des voitures qui passaient : la vie de la ville se \ndéversait dans cette chambre morte et, après une nuit de tourments, Taki s'en trouva \nun peu mieux. Malgré elle, elle respira à fond et savoura cet instant de calme."
+                "text": "Les oiseaux qui piaillaient, les voitures qui passaient : toute la vie de la ville entrait d'un coup \ndans cette chambre sans vie. Après la nuit horrible qu'elle avait passée, Taki se sentit un peu \nmieux. Elle respira à fond, sans même y penser, et profita de ce moment de calme."
             }
         ],
         "atts": {
@@ -997,7 +997,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1012,7 +1012,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au même moment, un joyeux vacarme monta de la rue."
+                "text": "C'est là qu'un joyeux vacarme monta de la rue."
             }
         ],
         "atts": {
@@ -1081,14 +1081,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki ne regardait presque jamais par la fenêtre à cette heure-là. D'ordinaire, ou bien elle était \npartie au travail depuis longtemps, ou bien elle rattrapait son sommeil au fond du lit. Comment \naurait-elle su que cette bande de lycéens passait presque tous les jours sous ses fenêtres ?"
+                "text": "Taki ne regardait presque jamais par la fenêtre à cette heure-là. D'habitude, soit elle était partie \nau travail depuis longtemps, soit elle rattrapait son sommeil au fond du lit. Elle ne pouvait donc \npas savoir que cette bande de lycéens passait presque tous les jours sous ses fenêtres."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 34,
+                    "fontSize": 33,
                     "letterSpacing": 0
                 },
                 {
@@ -1104,7 +1104,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Il y a donc un lycée, dans le coin...)"
+                "text": "(Tiens, il y a un lycée dans le coin...)"
             }
         ],
         "atts": {
@@ -1127,7 +1127,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le vacarme s'éteignit peu à peu au bout de la rue. Taki, le regard perdu, repensait à \ncette soirée chez Anon, il y avait très, très longtemps."
+                "text": "Le vacarme s'éteignit peu à peu au bout de la rue. Taki, le regard perdu, repensait à \ncette soirée chez Anon, qui remontait à très, très longtemps."
             }
         ],
         "atts": {
@@ -1242,7 +1242,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une sensation étrange la tira de ses pensées. Devant un tableau aussi paisible, son \ncœur, lui, ne tenait pas en place."
+                "text": "Une sensation étrange la tira de ses pensées. Tout était si calme, dehors, et pourtant \nson cœur ne tenait pas en place."
             }
         ],
         "atts": {
@@ -1265,7 +1265,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle continua de respirer à fond pour se calmer. Mais ce trouble, s'aperçut-elle, ne \nvenait pas de ses états d'âme : il venait du « cœur » lui-même, de l'organe."
+                "text": "Elle continua à respirer à fond pour se calmer. Mais elle se rendit compte que \ncette agitation ne venait pas de ses émotions : elle venait du « cœur » \nlui-même, de l'organe."
             }
         ],
         "atts": {
@@ -1380,7 +1380,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais plus elle s'y appliquait, plus c'était peine perdue."
+                "text": "Mais plus elle essayait, moins ça marchait."
             }
         ],
         "atts": {
@@ -1426,7 +1426,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki se remémora l'étrangeté qui suintait entre les lignes et tenta de s'en convaincre."
+                "text": "Taki repensa à l'étrangeté qui suintait entre les lignes, et essaya de se convaincre que \nça venait de là."
             }
         ],
         "atts": {
@@ -1495,7 +1495,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'idée surgit d'un coup, et Taki sentit sa peur et son affolement se diluer dans un vide \nbien plus profond."
+                "text": "L'idée surgit sans prévenir, et Taki sentit sa peur et son affolement se diluer dans un \nvide bien plus profond."
             }
         ],
         "atts": {
