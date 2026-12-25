@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La rue marchande. Le soleil avait perdu son dernier éclat, et dans cette nuit branchée \nsur le secteur, aucun animal ne regagnait son nid."
+                "text": "La rue marchande. Le dernier rayon de soleil s'était éteint, et dans cette nuit \nbranchée sur secteur, aucun animal ne rentrait au nid."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Des boutiques inconnues l'encerclaient. Le fumet des plats chauds, le chatoiement des \nlumières... Elle, elle n'avait qu'une idée : s'évader vers sa tanière. Là-bas l'attendait tout ce dont \nelle avait besoin. Une louve aux abois, qui ne rêvait que de rentrer chez elle."
+                "text": "Cernée de boutiques inconnues, d'odeurs de plats chauds et de lumières de toutes les \ncouleurs, elle n'avait qu'une idée : se sauver jusqu'à sa tanière. Là-bas, il y avait tout \nce dont elle avait besoin. Une louve apeurée, qui ne rêvait que de rentrer chez elle."
             }
         ],
         "atts": {
@@ -35,7 +35,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki fit en hâte deux pas de côté, vers le bord du trottoir. Par chance, il ne \npleuvait pas ce jour-là, sans quoi l'affaire aurait tourné à l'accident classique de la \nlouve mouillée."
+                "text": "Taki fit vite deux pas de côté, vers la chaussée. Par chance, il n'avait pas plu ce \njour-là, sinon on aurait eu droit à l'accident classique : la louve trempée de la \ntête aux pieds."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'âme ailleurs, la professeure de musique ralentit, puis s'arrêta au bord du trottoir, les sourcils \nfroncés. Elle leva les yeux : un réverbère à la peinture écaillée se dressait juste devant son nez. \nSon trouble l'avait sauvée. Taki Shiina se donna deux bonnes claques sur les joues."
+                "text": "L'esprit ailleurs, la professeure de musique ralentit et s'arrêta au bord du trottoir, \nsourcils froncés. Elle leva la tête : un lampadaire tout écaillé, juste devant son nez. Sa \ndistraction l'avait sauvée. Taki Shiina se donna deux bonnes claques sur les joues."
             }
         ],
         "atts": {
@@ -104,7 +104,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -142,14 +142,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dix-huit heures passées. L'ampoule clignota deux fois et reçut enfin le courant que payaient les impôts \nde Taki. Peur de quoi, au juste ? Elle était une humaine, une citoyenne moderne, pas une bête sauvage \négarée dans la forêt d'acier. Le monde devait encore tourner comme elle l'avait toujours connu."
+                "text": "Dix-huit heures passées. L'ampoule clignota deux fois et reçut enfin le courant payé par les \nimpôts de Taki. Peur de quoi ? Elle était un être humain, une citoyenne moderne, pas une bête \nsauvage perdue dans la forêt d'acier. Le monde devait tourner comme d'habitude."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 32,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki baissa la tête et ferma un instant les yeux. Maintenant que son âme avait \nregagné sa cage, inutile de fixer plus longtemps cette lampe à LED. Il fallait se \nremettre en marche."
+                "text": "Taki baissa la tête et ferma un instant les yeux. Maintenant que son âme était rentrée \nau bercail, ça ne servait plus à rien de fixer cette lampe LED. Il fallait repartir."
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il y avait aussi une autre raison, bien sûr : pour tout dire, l'ampoule \néblouissait un peu."
+                "text": "Il y avait une autre raison, bien sûr : franchement, l'ampoule éblouissait un peu."
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Que fais-tu de beau ?"
+                "text": "Qu'est-ce que tu fais de beau ?"
             }
         ],
         "atts": {
@@ -257,7 +257,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une voix on ne peut plus familière, quoique dans sa version professionnelle."
+                "text": "Une voix qu'elle connaissait par cœur, même en version service client."
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais aucune familiarité ne résiste au temps, et même une sauvage comme Taki Shiina \nne tenait pas à se tromper de nom en pleine rue."
+                "text": "Mais on a beau bien connaître quelqu'un, le temps finit toujours par gagner, et même \nune sauvage comme Taki Shiina n'avait pas envie de se tromper de nom en pleine rue."
             }
         ],
         "atts": {
@@ -349,7 +349,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Par bonheur, cette femme compliquée ne relevait d'aucune de ces « perceptions » fumeuses, \nprésages, visions et compagnie. Des talons hauts, un chemisier, un manteau dont on renonçait à \ncompter les zéros... Celle-là appartenait sans l'ombre d'un doute au monde normal."
+                "text": "Heureusement, cette femme compliquée n'avait rien à voir avec ces « perceptions » fumeuses, \nprésages, visions et compagnie. Des talons hauts, un chemisier, un manteau si cher qu'on \nrenonçait à compter les zéros... Celle-là appartenait au monde normal, aucun doute."
             }
         ],
         "atts": {
@@ -464,7 +464,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki hocha la tête. Après quoi elle n'eut plus rien à dire."
+                "text": "Taki hocha la tête. Et là, elle n'eut plus rien à dire."
             }
         ],
         "atts": {
@@ -487,7 +487,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Non qu'elle fût vraiment à court de sujets. Mais enfin, elles se croisaient par hasard, \net Soyo Nagasaki n'avait sans doute pas le temps de l'écouter disserter sur le groupe."
+                "text": "Elle aurait bien fini par trouver un sujet. Mais elles se croisaient par hasard, et \nSoyo Nagasaki n'avait sûrement pas le temps de l'écouter parler du groupe \npendant des heures."
             }
         ],
         "atts": {
@@ -510,7 +510,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Allez savoir pourquoi, elle avait un peu froid au visage. Elle avait réussi à détourner \nla conversation : restait à espérer que Soyo Nagasaki songerait à la laisser filer."
+                "text": "Elle ne savait pas trop pourquoi, mais elle avait un peu froid au visage. Elle \navait réussi à changer de sujet : il ne lui restait plus qu'à espérer que Soyo \nNagasaki la laisse filer."
             }
         ],
         "atts": {
@@ -556,7 +556,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana Kaname, et puis ce chat inconnu... Les perceptions de Taki ne valaient \ndonc plus rien ?"
+                "text": "Raana Kaname, un chat inconnu... Les perceptions de Taki étaient à ce \npoint en panne ?"
             }
         ],
         "atts": {
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sans y penser, Taki porta sa main libre à son visage. Froid. Mais sec, semblait-il."
+                "text": "Sans y penser, Taki toucha son visage de sa main libre. Froid. Mais sec, apparemment."
             }
         ],
         "atts": {
@@ -671,7 +671,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Vider ses poubelles dans la conversation de groupe sept ans durant, sans faiblir, à la \nmanière d'Anon Chihaya, c'était un don aussi. D'ailleurs, Soyo elle-même y \nrépondait-elle si souvent, à ces messages ?"
+                "text": "Vider ses poubelles dans la conversation de groupe pendant sept ans sans jamais \nfaiblir, comme Anon Chihaya, c'était un don, ça aussi. Et puis Soyo elle-même ne \nrépondait pas si souvent à ces messages, non ?"
             }
         ],
         "atts": {
@@ -694,7 +694,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le silence retomba. Soyo regardait le sac que portait Taki. Celle-ci s'en aperçut et, \nobligeante, le souleva un peu : le logo de la supérette fit un demi-tour sur lui-même."
+                "text": "Le silence retomba. Taki s'aperçut que Soyo regardait le sac qu'elle tenait à la \nmain. Bonne joueuse, elle le souleva un peu, et le logo de la supérette fit un \ndemi-tour sur lui-même."
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les perceptions de Taki n'étaient donc pas détraquées. Simplement, cette pluie fine \nn'avait aucune chance d'atteindre Soyo Nagasaki, qui marchait du côté des façades."
+                "text": "Les perceptions de Taki n'étaient donc pas en panne. Simplement, la pluie, toute fine, \nn'avait aucune chance d'atteindre Soyo Nagasaki, qui marchait du côté des façades."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Aucun animal n'aime avoir la fourrure trempée, même quand cette fourrure n'est pas \nla sienne. En porter une d'emprunt était leur privilège d'êtres humains ; le prix à \npayer, c'était de ne pas flairer l'humidité dans l'air."
+                "text": "Aucun animal n'aime avoir la fourrure trempée, même quand celle qu'il a sur le dos n'est pas la \nsienne. Se promener dans une fourrure empruntée, c'était leur privilège d'êtres humains. Le \nprix à payer, c'était de ne pas sentir l'odeur de l'humidité dans l'air."
             }
         ],
         "atts": {
@@ -817,7 +817,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -832,7 +832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Soyo détestait-elle toujours la pluie ?"
+                "text": "... Est-ce que Soyo détestait toujours la pluie ?"
             }
         ],
         "atts": {
@@ -901,15 +901,15 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'asphalte sait taire le passage d'une paire de bottes, pas celui de talons hauts. Ce jour-là encore, \nla propriétaire de la voiture de luxe s'était sans doute reposée, yeux clos, sur la banquette arrière : \nl'élégance, ça s'entretient. Mais la sienne, acquise sur le tard, était soluble dans l'eau."
+                "text": "Sur le bitume, des bottes ne font pas de bruit. Des talons hauts, si. Ce jour-là encore, \nla propriétaire de la voiture de luxe avait dû se reposer à l'arrière, les yeux fermés : \nl'élégance, ça s'entretient. Mais la sienne, acquise sur le tard, était soluble dans l'eau."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 33,
-                    "letterSpacing": 0
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -924,7 +924,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand Taki Shiina atteignit la voiture, sa propriétaire était encore à cinq bons pas derrière elle. \nAu volant, le chauffeur entendit du bruit, tourna la tête et se trouva nez à nez, dans l'ombre, \navec un visage de cendre. Le jeune homme se renversa d'un bloc contre son dossier."
+                "text": "Quand Taki Shiina arriva à la voiture, sa propriétaire était encore à cinq bons pas derrière. Au \nvolant, le chauffeur entendit du bruit, tourna la tête et tomba, dans l'ombre, sur un visage gris \ncomme la cendre. Le jeune homme se plaqua d'un coup contre son dossier."
             }
         ],
         "atts": {
@@ -1016,7 +1016,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En voyant apparaître le visage de sa patronne, le chauffeur reprit enfin un peu de couleurs. La \nportière s'ouvrit. Taki Shiina se pencha à l'intérieur et, sous l'œil encore effaré du jeune \nemployé, fouilla dans les biens de sa vieille amie, qui venait de se glisser à l'arrière."
+                "text": "En voyant le visage de sa patronne, le chauffeur reprit enfin un peu de couleurs. La \nportière s'ouvrit. Taki Shiina se pencha à l'intérieur et, sous l'œil encore inquiet du \njeune employé, fouilla dans les affaires de sa vieille amie, qui s'était glissée à l'arrière."
             }
         ],
         "atts": {
@@ -1024,7 +1024,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -1085,7 +1085,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Presque sans y penser, Taki prit le dernier, le noir. L'envie de plaisanter et le \nmerci qu'elle devait la poussèrent à se tourner vers Soyo, mais elle ne rencontra \nqu'un regard fuyant."
+                "text": "Presque sans réfléchir, Taki prit le dernier, le noir. Elle avait envie de plaisanter, et il \nfallait bien dire merci : elle se tourna vers Soyo, mais tomba sur un regard fuyant."
             }
         ],
         "atts": {
@@ -1108,7 +1108,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Son instinct lui souffla que ce n'était pas le moment de servir, par excès de franchise, \nune blague à peine sortie du four et déjà froide."
+                "text": "Son instinct lui soufflait que ce n'était pas le moment de dire tout haut la blague qui \nlui venait, tout juste sortie du four et déjà froide."
             }
         ],
         "atts": {
@@ -1131,7 +1131,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Rien d'étonnant : Soyo et elle avaient chacune des choses qu'elles rougissaient \nd'avouer. Des choses pas forcément mauvaises, d'ailleurs. Par exemple la sollicitude, la \nsollicitude, sans oublier la sollicitude."
+                "text": "Rien d'étonnant : Soyo et elle avaient toutes les deux honte d'avouer certaines choses. \nDes choses pas forcément mauvaises, d'ailleurs. Par exemple, s'inquiéter pour l'autre, \ns'inquiéter pour l'autre et, bien sûr, s'inquiéter pour l'autre."
             }
         ],
         "atts": {
@@ -1154,7 +1154,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais rester plantée là, bouche ouverte, sans rien dire, c'était vraiment trop bête. Taki \nShiina empoigna le parapluie, lui fit faire un demi-tour et le cala contre sa hanche, \ncomme on porte l'épée au côté."
+                "text": "Mais rester plantée là, bouche ouverte, sans rien dire, c'était vraiment trop bête. Taki \nShiina attrapa le parapluie par le manche, lui fit faire un demi-tour et le cala contre \nsa hanche, comme une épée."
             }
         ],
         "atts": {
@@ -1177,7 +1177,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'humeur badine lui était venue d'un coup, mais tardait à repartir. Dans ce silence, \nTaki, pour une fois, avait envie de faire de l'esprit."
+                "text": "L'envie de plaisanter lui était venue d'un coup, mais elle mettait du temps à repartir. \nDans ce silence, pour une fois, Taki voulait être drôle."
             }
         ],
         "atts": {
@@ -1200,7 +1200,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ça tombe dru, dis donc... Tu me prends en stop ?"
+                "text": "Ça tombe fort, dis donc... Tu me prends en stop ?"
             }
         ],
         "atts": {
@@ -1269,7 +1269,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Blague ratée. Cela dit, même sous cette averse à éteindre la nuit, Taki Shiina ne tenait \npas tant que ça à se faire raccompagner."
+                "text": "Blague ratée. Cela dit, même sous cette averse capable d'éteindre la nuit, Taki Shiina \nne tenait pas tant que ça à se faire raccompagner."
             }
         ],
         "atts": {
@@ -1315,7 +1315,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais un refus sincère et embarrassé laisse toujours un brin de tristesse."
+                "text": "Mais un refus sincère et gêné, ça rend toujours vaguement triste."
             }
         ],
         "atts": {
@@ -1338,7 +1338,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au creux de la vague, c'est encore la sollicitude qui remonte le plus facilement à la \nsurface. Le sac plastique lui sciait le bras gauche : Taki Shiina décida de s'alléger. Ce \nsoir-là, quelqu'un n'allait sans doute pas manger à sa faim."
+                "text": "Quand on n'a pas le moral, le plus facile, c'est encore de s'inquiéter pour l'autre. Le \nsac plastique lui sciait le bras gauche : Taki Shiina décida de s'alléger. Ce soir-là, \nquelqu'un n'allait sans doute pas manger à sa faim."
             }
         ],
         "atts": {
@@ -1430,7 +1430,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La voiture démarra en douceur. La silhouette au parapluie salua de la main cette \nbrève rencontre. La chaleur volée à l'habitacle se dissipa au premier souffle. Le vent \nétait froid, la pluie mouillée, et elle, pour l'instant, une flamme pas encore éteinte."
+                "text": "La voiture démarra en douceur. Sous son parapluie, Taki fit au revoir de la main à cette courte \nrencontre. La chaleur volée à la voiture disparut au premier souffle. Le vent était froid, la pluie \nétait mouillée, et elle, pour l'instant, une flamme pas encore éteinte."
             }
         ],
         "atts": {
@@ -1438,7 +1438,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
