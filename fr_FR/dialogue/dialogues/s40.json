@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il manque encore à ce morceau ces détails qui touchent les gens."
+                "text": "Ce morceau manque encore de ces détails qui touchent les gens."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Face au bureau courait une longue étagère de bois brut : à gauche, des livres de musique, \nmanuels d'arrangement et autres ; à droite, des boissons énergisantes et des gelées coupe-faim. \nCanettes et sachets vides encombraient les coins du bureau et remplissaient la corbeille."
+                "text": "Face au bureau, une longue étagère en bois brut : à gauche, des livres de musique, sur \nl'arrangement entre autres ; à droite, des boissons énergisantes et des gelées coupe-faim. La \ncorbeille et les coins du bureau débordaient de canettes et de sachets vides."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En hiver, plus besoin de surveiller les dates de péremption : Taki avait entassé exprès \nses provisions sur cette étagère, à portée de main. C'était du temps de gagné, et rien \nne risquait d'interrompre l'inspiration en plein travail."
+                "text": "En hiver, plus besoin de surveiller les dates de péremption : Taki avait fait exprès \nd'entasser ses provisions sur cette étagère, à portée de main. Elle gagnait du temps, et \nelle ne risquait pas d'être coupée en pleine inspiration."
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un gargouillis embarrassant monta de son ventre vide, et Taki s'aperçut d'un coup \nqu'elle n'avait pas décollé de son ordinateur du matin jusqu'au crépuscule."
+                "text": "Son ventre vide laissa échapper un gargouillis embarrassant, et Taki se rendit \ncompte d'un coup que le soir tombait : elle n'avait pas décollé de son ordinateur \ndepuis le matin."
             }
         ],
         "atts": {
@@ -395,7 +395,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Et au passage... j'irai voir si le vieux patron est remis.)"
+                "text": "(Et au passage... j'irai voir si le vieux patron va mieux.)"
             }
         ],
         "atts": {
