@@ -35,7 +35,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina s'approcha du rayon où s'égosillait le vendeur. Elle peinait un peu à traîner son \npanier, qui contenait déjà bien plus de fruits et de légumes qu'une personne seule n'en mange \nen un jour ou deux. Mais pour la Taki Shiina d'aujourd'hui, on était encore loin du compte."
+                "text": "Taki Shiina traîna son panier, avec un peu de mal, jusqu'au rayon où le vendeur s'égosillait. Elle \navait déjà pris bien plus de fruits et de légumes que ce qu'une personne seule mange en un \njour ou deux. Mais pour elle, en ce moment, on était encore loin du compte."
             }
         ],
         "atts": {
@@ -58,7 +58,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Hokkaido, passe encore... mais « fraîches », il faut le dire vite, non ?)"
+                "text": "(Hokkaido, admettons... Mais « fraîches » ? Où ça, fraîches ?)"
             }
         ],
         "atts": {
@@ -81,7 +81,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle n'allait évidemment pas le dire tout haut. Mais la pomme de terre a beau être un \nlégume de garde, celles du rayon avaient déjà la peau qui tirait sur le vert, manière \nde prévenir que leur taux de toxines frôlait la cote d'alerte."
+                "text": "Elle n'allait évidemment pas le dire à voix haute. Mais les pommes de terre ont beau \nse garder longtemps, celles du rayon avaient déjà la peau qui tirait sur le vert, \nhistoire de prévenir que leur taux de toxines frôlait la zone rouge."
             }
         ],
         "atts": {
@@ -173,7 +173,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit l'une des pommes de terre vertes et se vit aussitôt retourner à l'hôpital, pour \nintoxication alimentaire."
+                "text": "Elle prit l'une des pommes de terre vertes et s'imagina aussitôt de retour à l'hôpital, \npour intoxication alimentaire."
             }
         ],
         "atts": {
@@ -311,7 +311,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "De plus en plus de voix s'en mêlaient. Vaguement agacée, elle secoua la tête."
+                "text": "Ça commençait à faire beaucoup de voix dans son crâne. Un peu agacée, elle \nsecoua la tête."
             }
         ],
         "atts": {
@@ -380,7 +380,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina se donna mentalement raison, mais son regard revenait malgré elle sur la \npomme de terre verte."
+                "text": "Taki Shiina était bien d'accord avec elle-même, mais ses yeux retombaient toujours \nsur la pomme de terre verte."
             }
         ],
         "atts": {
@@ -472,7 +472,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(C'est comme ce cœur. Dans quelques jours, la mécanique s'arrêtera, et en attendant, il \nme porte encore, sur un rythme insensé.)"
+                "text": "(C'est comme mon cœur. Dans quelques jours, la mécanique va s'arrêter, et en \nattendant, il me fait encore tenir debout, sur un rythme insensé.)"
             }
         ],
         "atts": {
@@ -495,7 +495,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'approche de la mort l'avait peut-être vraiment transformée. En tout cas, la Taki \nShiina ordinaire n'aurait jamais acheté, après mûre réflexion, une pomme de terre sur \nle point de germer."
+                "text": "À l'approche de la mort, elle avait peut-être vraiment beaucoup changé. En tout cas, \nla Taki Shiina de tous les jours n'aurait jamais réfléchi aussi longtemps pour finir par \nacheter une pomme de terre sur le point de germer."
             }
         ],
         "atts": {
@@ -541,7 +541,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle s'appliqua à la poser bien d'aplomb au sommet, mais le panier, plein à craquer, \navait atteint ses limites. Quand elle voulut se relever en le soulevant avec mille \nprécautions, les pommes de terre refusèrent de coopérer et dégringolèrent sur le sol."
+                "text": "Elle s'appliqua à la caler tout en haut, mais le panier, plein à craquer, avait atteint \nses limites. Quand elle voulut se relever en le soulevant tout doucement, les pommes \nde terre refusèrent de coopérer et dégringolèrent par terre."
             }
         ],
         "atts": {
@@ -633,7 +633,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Besoin d'aide ?"
+                "text": "Vous avez besoin d'aide ?"
             }
         ],
         "atts": {
@@ -725,14 +725,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle avait des horaires si sains qu'elle pouvait faire ses courses de bon matin en ayant dormi tout \nson soûl. Et Taki, qui n'achetait d'ordinaire le repas du lendemain qu'en sortant du travail, venait \nd'entrer par hasard dans ce cercle vertueux. Motif : « acheter de quoi tenir jusqu'à ma mort »."
+                "text": "Elle avait un rythme de vie si sain qu'elle faisait ses courses tôt le matin, bien reposée. Taki, \nqui d'habitude achetait le repas du lendemain en sortant du travail, venait d'entrer par hasard \ndans ce cercle vertueux. Motif : « acheter de quoi tenir jusqu'à ma mort »."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 33,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {
@@ -909,7 +909,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori prit une pomme de terre. Un creux verdâtre, pareil à un œil, était tourné vers \nTaki. Une vie y couvait."
+                "text": "Tomori prit une pomme de terre. Un creux verdâtre fixait Taki, comme un œil. À \nl'intérieur, une vie était en train de germer."
             }
         ],
         "atts": {
@@ -1254,7 +1254,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les yeux de Tomori retrouvèrent aussitôt leur éclat."
+                "text": "Les yeux de Tomori se remirent aussitôt à briller."
             }
         ],
         "atts": {
@@ -1277,7 +1277,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La promesse du repas était faite, mais Taki n'avait pas encore la moindre idée de ce \nqu'il fallait cuisiner."
+                "text": "Elles s'étaient mises d'accord pour ce repas, mais Taki n'avait pas encore la moindre \nidée de ce qu'il fallait cuisiner."
             }
         ],
         "atts": {
@@ -1484,7 +1484,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Car la scène avait beau remonter à loin, elle la revoyait comme si c'était hier : Tomori \ndevant des sushis aux œufs de poisson, les sourcils à peine froncés, la mine triste."
+                "text": "C'était à cause d'une scène qui remontait à loin, mais qu'elle revoyait comme si \nc'était hier : Tomori devant des sushis aux œufs de poisson, les sourcils un peu \nfroncés, l'air triste."
             }
         ],
         "atts": {
@@ -1553,7 +1553,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle considéra le maquereau, qu'elle achetait souvent : une chair fraîche et tendre, \naussi bonne grillée au sel que braisée à la sauce soja."
+                "text": "Elle se tourna vers le maquereau, qu'elle achetait souvent : une chair fraîche et \ntendre, aussi bonne grillée au sel que cuite à la sauce soja."
             }
         ],
         "atts": {
@@ -1645,7 +1645,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle considéra le bœuf couché dans le rayon. Couleur uniforme, chair qui reprenait \naussitôt sa forme sous le doigt ; une légère odeur de sang achevait de prouver \ncombien il était frais."
+                "text": "Elle se tourna vers un morceau de bœuf couché dans le rayon. Une couleur uniforme, \nune chair qui reprenait tout de suite sa forme sous le doigt, et une légère odeur de \nsang pour bien montrer à quel point il était frais."
             }
         ],
         "atts": {
@@ -1691,7 +1691,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur l'affiche du rayon, une vache Angus ouvrait de grands yeux humides. L'image \nétait si frappante qu'on avait peine à dissocier la bête du morceau de viande qu'on \ntenait à la main."
+                "text": "Sur l'affiche du rayon, une vache Angus ouvrait de grands yeux humides. On ne \nvoyait qu'elle, au point d'avoir du mal à séparer la bête du morceau de viande qu'on \ntenait à la main."
             }
         ],
         "atts": {
@@ -1714,7 +1714,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette publicité, faite pour vanter une race à viande, devint l'ultime rempart entre \nTaki Shiina et la barquette."
+                "text": "Cette affiche devait juste faire la promotion d'une race de bœuf. Elle devint la \ndernière ligne de défense entre Taki Shiina et la barquette."
             }
         ],
         "atts": {
@@ -1898,7 +1898,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pas très fière, elle s'était interposée entre Tomori et le rayon du bœuf. Dans son dos, \nelle le sentait, la vache dessinée sur l'affiche lui reprochait des yeux son favoritisme."
+                "text": "Pas très fière, elle s'était plantée entre Tomori et le rayon du bœuf. Dans son dos, elle \nsentait le regard de la vache dessinée sur l'affiche, qui lui reprochait son favoritisme."
             }
         ],
         "atts": {
@@ -1944,7 +1944,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était la réponse qu'on redoute le plus quand on pose ce genre de question. Dans le \nmême temps, Tomori prit une petite corbeille de coquillages dont Taki ne \nconnaissait pas le nom."
+                "text": "C'était la réponse qu'on redoute le plus quand on pose ce genre de question. Tout en \nparlant, Tomori avait pris une petite corbeille de coquillages dont Taki ne \nconnaissait pas le nom."
             }
         ],
         "atts": {
@@ -2105,7 +2105,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les coquillages dégoulinaient encore. Taki aida Tomori à ouvrir un sac en plastique \nqui, dans un grand cliquetis, se fit d'un coup bien plus lourd entre ses mains. Elle en \néprouva pourtant un soulagement et un vide qu'elle n'aurait pas su expliquer."
+                "text": "Les coquillages dégoulinaient encore. Taki aida Tomori en tenant le sac en plastique ouvert. Il y \neut un grand cliquetis, et le sac devint d'un coup beaucoup plus lourd dans ses mains. Elle se \nsentit pourtant à la fois soulagée et vide, sans pouvoir l'expliquer."
             }
         ],
         "atts": {
@@ -2113,7 +2113,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -2197,7 +2197,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette petite marmite n'était que la partie émergée de l'iceberg. Sous la surface se \ntenait tapie la vie en solitaire à laquelle Tomori s'était habituée et qui, d'un seul \nchoc, envoya par le fond le paquebot chargé de toute cette sollicitude."
+                "text": "Cette petite marmite n'était que la partie émergée de l'iceberg. Sous l'eau se cachait \ntoute la vie en solitaire à laquelle Tomori s'était habituée. Et le paquebot de Taki, \nchargé de toute son inquiétude, venait de couler au premier choc."
             }
         ],
         "atts": {
@@ -2220,7 +2220,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "De l'histoire qui tourmentait Tomori, Taki n'avait que de vagues échos : un conte, \navec une cigale. Où est-ce que ça coinçait ? Et par quel bout essayer de l'aider ?"
+                "text": "L'histoire qui donnait tant de mal à Tomori, Taki en avait à peine entendu parler : \nun conte, avec une cigale. Où est-ce que ça coinçait ? Et par où commencer pour \nessayer de l'aider ?"
             }
         ],
         "atts": {
@@ -2243,7 +2243,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tant de questions dont les réponses, à mesure que la distance se creusait, devenaient \nillisibles ; et dans ce flou entre elles deux, il ne restait qu'une impression de tristesse."
+                "text": "Elles s'étaient éloignées l'une de l'autre et, de si loin, Taki ne voyait plus la réponse à \nbeaucoup de questions. Dans ce flou, il ne restait qu'une impression de tristesse."
             }
         ],
         "atts": {
@@ -2266,7 +2266,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ce ne fut qu'un instant. Tout était allé trop vite : l'âge adulte pour elles, le compte à \nrebours au-dessus de sa tête, on aurait dit que ça datait d'hier. La tristesse qui allait avec \nn'avait pas encore pris forme que le vent de la course l'emportait déjà loin derrière."
+                "text": "Mais ça ne dura qu'un instant. Tout était allé trop vite : leur passage à l'âge adulte, ce compte \nà rebours au-dessus de sa tête, on aurait dit que c'était hier. La tristesse qui allait avec n'eut \npas le temps de prendre forme : le vent l'emportait déjà loin derrière."
             }
         ],
         "atts": {
@@ -2289,7 +2289,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Soulever le panier lui coûta encore plus qu'avant, jusqu'à ce que Tomori vienne la \nsoulager de quelques sacs. Taki vérifia une dernière fois ce qu'elles allaient acheter."
+                "text": "Le panier pesait plus lourd que tout à l'heure. Tomori vint prendre quelques sacs, et \nc'était déjà un peu mieux. Taki vérifia une dernière fois ce qu'elles allaient acheter."
             }
         ],
         "atts": {

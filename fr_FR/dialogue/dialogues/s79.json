@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori fouilla dans une pile de feuilles bien rangée et en tira bientôt une, qu'elle \ntendit à Taki, qui l'avait suivie."
+                "text": "Tomori fouilla dans une pile de feuilles bien rangée et en sortit vite une, qu'elle \ntendit à Taki, juste derrière elle."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Presque rien, là-dessus, ne méritait le nom d'histoire. C'étaient surtout des mots : des \nmots seuls, des mots reliés entre eux, des mots noyés sous l'encre, des mots encerclés \nd'un trait, encore et encore..."
+                "text": "Il n'y avait presque rien, là-dessus, qu'on puisse appeler une histoire. C'étaient surtout \ndes mots : des mots seuls, des mots reliés entre eux, des mots noyés sous l'encre, des \nmots entourés d'un trait, encore et encore..."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Rêve, ailes de cigale, neige, motif, rostre, canicule, serviette, terre durcie...)"
+                "text": "(Rêve, ailes de cigale, neige, motivation, trompe, canicule, serviette, terre durcie...)"
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le mot renaissait et, avec lui, une foule de questions surgirent dans la tête \nde Taki Shiina."
+                "text": "Avec ce mot revenu à la vie, des tas de questions surgirent dans la tête de Taki Shiina."
             }
         ],
         "atts": {
@@ -257,7 +257,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale se réveilla dans son trou d'arbre et cria à la ronde : « Il y a quelqu'un ?! » \n« Ohé ? » Mais personne ne répondit. À l'entrée du trou, le vent était bien plus froid \nque lorsqu'elle s'était endormie."
+                "text": "La cigale se réveilla dans son trou d'arbre et cria tout autour d'elle : « Il y a \nquelqu'un ?! » « Ohé ? » Mais personne ne répondit. À l'entrée du trou, le vent était \nbien plus froid qu'au moment où elle s'était endormie."
             }
         ],
         "atts": {
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce cœur réglé comme une horloge, Taki le sentit enfin s'arrêter net, l'espace d'un \ninstant. Son visage devait l'avoir trahie."
+                "text": "Le cœur de Taki, réglé comme une horloge, finit par avoir un raté : l'espace d'un \ninstant, il s'arrêta net. Et ça devait se voir sur son visage."
             }
         ],
         "atts": {
@@ -694,7 +694,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Commençons par ce qui a rendu la cigale curieuse de l'hiver. Il était une \nfois une cigale..."
+                "text": "On va commencer par ce qui a rendu la cigale curieuse de l'hiver. Il était une \nfois une cigale..."
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand elle sortit de terre et entonna la première chanson de sa vie, aucune compagne \nne reprit son refrain ni ne lui donna la réplique. Autour d'elle, tout se taisait."
+                "text": "Quand elle sortit de terre et chanta la première chanson de sa vie, personne ne reprit \nle refrain avec elle, personne ne lui répondit. Autour d'elle, tout était silencieux."
             }
         ],
         "atts": {
@@ -763,7 +763,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle ne s'en inquiéta pas longtemps : elle voyait enfin le monde au-dessus de la terre, \net son petit abdomen débordait d'une joie brûlante. Toute cette ardeur qui ne savait \noù aller, il fallait bien qu'elle la chante."
+                "text": "Elle ne s'en inquiéta pas longtemps : elle voyait enfin le monde au-dessus de la terre, \net son petit abdomen débordait d'une joie brûlante. Toute cette joie qui ne savait pas \noù aller, il fallait bien qu'elle la chante."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale se mit en route du côté de la voix, car elle voulait faire connaissance."
+                "text": "La cigale partit à la recherche de cette voix, pour faire connaissance."
             }
         ],
         "atts": {
@@ -901,7 +901,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ce qu'il préférait raconter, c'étaient les choses qui n'étaient pas encore arrivées et qui \nallaient arriver : la pluie qui tomberait dans quelques heures, ou bien l'automne et l'hiver, qui \nviendraient dans longtemps, longtemps. Les saisons étaient son sujet favori."
+                "text": "Mais ce qu'il préférait raconter, c'étaient les choses qui n'étaient pas encore arrivées \net qui allaient arriver : la pluie qui tomberait dans quelques heures, puis l'automne et \nl'hiver, qui viendraient dans longtemps, longtemps. Les saisons étaient son sujet favori."
             }
         ],
         "atts": {
@@ -909,7 +909,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -970,7 +970,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale ne savait pas mâcher comme font les sauterelles : elle ne vivait, ou presque, \nque de la sève des arbres. Le goût du carton, elle n'en avait donc aucune idée. Mais \nles choses toutes sèches, elle n'aimait pas ça non plus."
+                "text": "La cigale ne savait pas mâcher comme les sauterelles : elle se nourrissait presque \nuniquement de la sève des arbres. Le goût du carton, elle n'en avait donc aucune idée. \nMais les choses toutes sèches, elle n'aimait pas ça non plus."
             }
         ],
         "atts": {
@@ -1055,7 +1055,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans le peuple des cigales, les plus vieilles notaient sur les arbres, avant de perdre leurs forces, \ncomment commençait l'automne. Et chaque année, parmi les éclaireuses qui pointaient la tête \nhors de terre avant toutes les autres, il y en avait pour attraper le printemps par la queue."
+                "text": "Dans le peuple des cigales, les plus vieilles notaient sur les arbres, avant de perdre leurs forces, \ncomment commençait l'automne. Et chaque année, quelques éclaireuses, sorties de terre avant \ntout le monde, attrapaient encore le printemps par le bout de la queue."
             }
         ],
         "atts": {
@@ -1308,7 +1308,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le grillon vit bien que tant de savoir la dépassait. Il agita ses antennes, pas peu fier."
+                "text": "Le grillon voyait bien que tout ce savoir la dépassait. Il agita ses \nantennes, pas peu fier."
             }
         ],
         "atts": {
@@ -1584,7 +1584,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle apprit que la neige était bonne. « Année neigeuse, année fructueuse », disait le \ngrillon, qui ne tarissait pas d'éloges sur les années fructueuses. Et puisque la neige \nvenait les annoncer, elle devait être aussi bonne qu'elles."
+                "text": "Elle apprit que la neige était une bonne chose. « Année de neige, année de blé », \ndisait le grillon, qui pouvait parler des bonnes récoltes pendant des heures. Et puisque \nc'était la neige qui les annonçait, elle devait être aussi bonne qu'elles."
             }
         ],
         "atts": {
@@ -1952,7 +1952,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle pourrait peut-être hiberner. Elle n'avait jamais essayé de s'endormir en été, et craignait un \npeu de se réveiller en cours de route. Mais depuis quelque temps, elle dormait de plus en plus. \nSouvent, partie pour une petite sieste, elle ne rouvrait les yeux qu'au milieu de la nuit."
+                "text": "Elle pourrait peut-être hiberner. Elle n'avait jamais essayé de s'endormir en été, et craignait un \npeu de se réveiller en cours de route. Mais ces temps-ci, elle dormait de plus en plus : souvent, \nelle se couchait pour une petite sieste et se réveillait en pleine nuit."
             }
         ],
         "atts": {
@@ -2182,7 +2182,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce fut un rêve noir et profond, comme si elle était retournée sous la terre. Elle y \navait passé autrefois des jours et des jours, sans pouvoir les compter, dans le noir et \nl'humidité, tout cela pour la chanson qu'elle chanterait une fois dehors."
+                "text": "Ce fut un rêve noir et profond, comme si elle était retournée sous la terre. Elle y \navait passé autrefois des jours et des jours, sans pouvoir les compter, dans le noir et \nl'humidité, tout ça pour la chanson qu'elle chanterait une fois dehors."
             }
         ],
         "atts": {
@@ -2228,7 +2228,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La question finit par tomber, elle aussi, dans ce rêve noir comme un puits. Les doutes \ny tombèrent, les mélodies y tombèrent, les pensées y tombèrent, et la cigale \nelle-même manqua d'y tomber."
+                "text": "La question finit par tomber, elle aussi, dans ce rêve noir comme un puits. Les doutes \ny tombèrent, les mélodies y tombèrent, les pensées y tombèrent, et la cigale \nelle-même faillit y tomber."
             }
         ],
         "atts": {
@@ -2251,7 +2251,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle dormait d'un sommeil si lourd qu'un instant, elle crut même ne plus jamais se \nréveiller. Mais elle avait encore la neige à voir !"
+                "text": "Elle dormait si profondément qu'à un moment, elle crut même qu'elle ne se \nréveillerait plus jamais. Mais elle avait encore la neige à voir !"
             }
         ],
         "atts": {
@@ -2343,7 +2343,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "D'abord, la cigale en oublia même d'être contente. Quel prodige ! Le monde d'avant \ns'était partagé en deux : l'un flottait à la surface, blanc et paisible ; l'autre se cachait \ntout au fond, mystérieux et familier."
+                "text": "D'abord, la cigale en oublia même d'être contente. C'était magique ! Le monde d'avant \ns'était partagé en deux : l'un flottait à la surface, blanc et paisible ; l'autre se cachait \ntout au fond, mystérieux et familier."
             }
         ],
         "atts": {
@@ -2389,7 +2389,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand il a neigé, les chemins ne sont pas commodes. La cigale mit bien longtemps à \ntrouver le trou d'arbre qu'indiquait la petite feuille."
+                "text": "Quand il a neigé, ce n'est pas facile d'avancer. La cigale mit très longtemps à trouver \nle trou d'arbre indiqué sur la petite feuille."
             }
         ],
         "atts": {
@@ -2435,7 +2435,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki était tout entière dans le conte, mais arrivée là, Tomori ne dit plus rien. Le front \ndans les mains, elle réfléchissait, les yeux au sol."
+                "text": "Taki était complètement prise par le conte, mais arrivée là, Tomori s'arrêta. Le front \ndans les mains, les yeux fixés sur le sol, elle réfléchissait."
             }
         ],
         "atts": {
@@ -2458,7 +2458,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle cherchait encore, apparemment, comment agencer la suite. Taki, elle, avait déjà \nune fin, dans les grandes lignes."
+                "text": "Apparemment, elle cherchait encore comment organiser la suite. Taki, elle, avait déjà \nune idée de la fin."
             }
         ],
         "atts": {
@@ -2550,7 +2550,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Peut-être qu'il hiberne, lui aussi ? se dit la cigale. C'est bien dommage de \nmanquer cette neige. »"
+                "text": "« Peut-être qu'il hiberne, lui aussi ? se dit la cigale. C'est bien dommage de \nrater cette neige. »"
             }
         ],
         "atts": {
@@ -2688,7 +2688,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un texte trahit ce que son auteur a vécu, et l'humeur où il était en l'écrivant. Sans \ns'en apercevoir, Taki avait teint l'histoire de ses propres couleurs."
+                "text": "Un texte révèle toujours ce que son auteur a vécu, et dans quel état il était en \nl'écrivant. Sans s'en rendre compte, Taki avait donné à l'histoire ses propres couleurs."
             }
         ],
         "atts": {
@@ -2711,7 +2711,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle poursuivit malgré tout."
+                "text": "Elle continua quand même."
             }
         ],
         "atts": {
@@ -2757,7 +2757,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La neige tombait de plus en plus dru. Elle allait boucher tout à fait l'entrée du trou \nquand la cigale, dans le peu de lumière qui restait, posa sur la feuille sèche sa \ntoute dernière note."
+                "text": "La neige tombait de plus en plus fort. Elle allait complètement boucher l'entrée du \ntrou quand la cigale, dans le peu de lumière qui restait, posa sur la feuille sèche sa \ntoute dernière note."
             }
         ],
         "atts": {
@@ -2895,7 +2895,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki avait conclu d'un ton un peu abattu. En coupant court, elle espérait rendre la fin \nmoins pessimiste."
+                "text": "Taki avait conclu d'un ton un peu abattu. En s'arrêtant net, elle espérait rendre la fin \nmoins pessimiste."
             }
         ],
         "atts": {
@@ -2918,7 +2918,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori hocha la tête, songeuse, puis, chose rare, fit non."
+                "text": "Tomori hocha la tête, pensive, puis, chose rare, elle fit non."
             }
         ],
         "atts": {
@@ -3309,7 +3309,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori sourit, un peu gênée."
+                "text": "Tomori eut un petit sourire gêné."
             }
         ],
         "atts": {
@@ -3332,7 +3332,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand j'ai ajouté le grillon, au départ, je voulais écrire une histoire qui dise que la \nvie est courte, et qui apprenne aux enfants à profiter des beaux jours."
+                "text": "Au départ, quand j'ai ajouté le grillon, je voulais écrire une histoire pour dire que la \nvie est courte, et pour apprendre aux enfants à profiter des beaux jours."
             }
         ],
         "atts": {
@@ -3447,7 +3447,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori tenait son stylo à deux mains, le regard aussi doux que lorsqu'elle contemplait \nsa collection de galets."
+                "text": "Tomori tenait son stylo à deux mains, avec le même regard doux que devant sa \ncollection de galets."
             }
         ],
         "atts": {
@@ -3516,7 +3516,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais là, ça devient ton histoire, Taki... Si je la donne à l'éditeur, il faudra peut-être \nque je partage les droits avec toi, moitié-moitié."
+                "text": "Mais là, ça devient ton histoire... Si je la donne à l'éditeur, il faudra peut-être que je \npartage les droits avec toi, moitié-moitié."
             }
         ],
         "atts": {
@@ -3608,7 +3608,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Merci, Taki."
+                "text": "Taki. Merci."
             }
         ],
         "atts": {
