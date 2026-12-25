@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le vacarme forcené de la batterie se cognait aux murs de la pièce."
+                "text": "Le vacarme furieux de la batterie cognait contre les murs de la pièce."
             }
         ],
         "atts": {
@@ -73,14 +73,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cymbales, toms, caisse claire, grosse caisse : des voix censées marcher en bon ordre jaillissaient \nn'importe comment, aussitôt happées par les panneaux isolants tout autour. Autant lancer son poing \nde toutes ses forces dans du coton. Elle pouvait bien enrager, fulminer, se déchaîner : tout était vain."
+                "text": "Cymbales, toms, caisse claire, grosse caisse : au lieu de jouer ensemble, tout partait n'importe \ncomment, et les panneaux isolants avalaient le moindre son. Autant donner de grands coups de \npoing dans du coton. Sa révolte, sa colère, sa violence : tout ça pour rien."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 32,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais à cette heure, ladite professeure jetait chaque muscle de son corps à l'assaut de \ncette solide forteresse de musique."
+                "text": "Mais cette nuit-là, la professeure en question attaquait cette solide forteresse de \nmusique avec tous les muscles de son corps."
             }
         ],
         "atts": {
@@ -142,15 +142,15 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Même dans le noir, Taki sentait sa vue se troubler. Ses oreilles bourdonnaient tant qu'elle ne s'entendait \nplus haleter. Ni ses poumons convulsés de douleur ni sa gorge râpée par l'air froid ne faisaient taire son \ncœur placide. Tenace comme un fantôme, il continuait de l'informer, à travers ses os :"
+                "text": "Même dans le noir, Taki sentait sa vue se brouiller. Ses oreilles bourdonnaient si fort \nqu'elle ne s'entendait plus haleter. Ses poumons se tordaient, l'air froid lui râpait la \ngorge. Mais son cœur, parfaitement calme, la hantait et lui répétait à travers ses os :"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 31,
-                    "letterSpacing": 0
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À ce rythme-là, aucun cœur n'aurait pu soutenir un tel effort. Mais le sien semblait \nenfermé dans une autre dimension : elle avait beau se consumer jusqu'à l'hystérie, il \nbattait à l'écart, indifférent, à vitesse constante."
+                "text": "À 90 battements par minute, aucun cœur n'aurait pu suivre un effort pareil. Mais le \nsien semblait enfermé dans une autre dimension : elle avait beau se déchaîner jusqu'à \nl'épuisement, il battait dans son coin, indifférent, toujours à la même vitesse."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Comme s'il se moquait de la voir se donner tant de mal pour rien."
+                "text": "Comme s'il se moquait d'elle et de tout ce mal qu'elle se donnait pour rien."
             }
         ],
         "atts": {
@@ -418,7 +418,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Du rouge goutta sur la peau de tambour qu'elle venait à peine de changer. Un, deux, \ntrois. On aurait dit un visage en larmes."
+                "text": "Des gouttes rouge sang tombèrent sur la peau du tambour, qu'elle venait à peine de \nchanger. Une, deux, trois. On aurait dit un visage en larmes."
             }
         ],
         "atts": {
@@ -556,7 +556,7 @@
         "spans": [
             {
                 "html": "style='color:#ff0000'",
-                "text": "Ça faisait longtemps que tu en avais envie, non ?"
+                "text": "Tu avais envie de faire ça depuis longtemps, non ?"
             }
         ],
         "atts": {

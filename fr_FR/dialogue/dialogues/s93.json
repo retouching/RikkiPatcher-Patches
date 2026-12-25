@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La guitariste sortit, claqua la porte vitrée dans un grincement et s'avança, le cajón \npour tout bagage."
+                "text": "La guitariste sortit, claqua la porte vitrée dans un grincement et rejoignit Taki, avec \nle cajón pour seul bagage."
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il a l'air de te plaire, ce tambour. C'est pour toi."
+                "text": "Il a l'air de te plaire, ce cajón. C'est pour toi."
             }
         ],
         "atts": {
@@ -257,7 +257,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'envie de râler que Taki refoulait depuis un bon moment finit par exploser."
+                "text": "Taki se retenait de râler depuis un bon moment. Cette fois, elle explosa."
             }
         ],
         "atts": {
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pourquoi t'es pas allée la chercher, tout simplement, pour nous faire entrer par là ? \nPourquoi se faufiler par-derrière, dans la crasse et dans le noir..."
+                "text": "Pourquoi t'es pas allée la chercher, tout simplement, pour nous faire entrer par là ? \nPourquoi passer en douce par-derrière, dans la crasse et dans le noir..."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Aaah... Voilà pourquoi tes vêtements étaient toujours pleins de poussière, \ndans le temps..."
+                "text": "Aaah... C'est pour ça que t'avais toujours des vêtements pleins de \npoussière, à l'époque..."
             }
         ],
         "atts": {
@@ -418,7 +418,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki grinçait des dents en silence. Sans y prêter attention, Raana lui reprit sa housse \ncomme si de rien n'était, en sortit sa chère guitare et s'assit sans façon contre la \nbarrière, devant l'enseigne du parking."
+                "text": "Taki serrait les dents en silence. Sans y faire attention, Raana lui reprit sa housse \ncomme si de rien n'était, sortit sa chère guitare et s'assit sans faire de manières \ncontre la barrière, devant l'enseigne du parking."
             }
         ],
         "atts": {
@@ -441,7 +441,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mine détendue, gestes désinvoltes, et une guitare si usée que le bois brut affleurait par larges \nplaques sur la caisse : rien de tout cela n'inspirait confiance. Pourtant, la seconde d'après, des \nnotes s'envolaient de ses mains, limpides et fluides comme l'eau d'un ruisseau."
+                "text": "Un air détendu, des gestes nonchalants, une guitare à la caisse si usée que le bois brut \napparaissait par grandes plaques : ça n'inspirait pas vraiment confiance. Mais une seconde plus \ntard, des notes s'envolaient sous ses doigts, claires et fluides comme un ruisseau."
             }
         ],
         "atts": {
@@ -487,7 +487,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La guitariste s'absorbait dans ce récital que rien n'avait annoncé, et la batteuse \nelle-même dut bien s'arracher à sa mauvaise humeur."
+                "text": "La guitariste était plongée dans son concert surprise, et même la batteuse fut bien \nobligée d'oublier sa mauvaise humeur."
             }
         ],
         "atts": {
@@ -510,7 +510,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les yeux fixés sur la silhouette devant l'enseigne, les sourcils un peu froncés, Taki \nétait tout entière prise par ce son cristallin."
+                "text": "Taki fixait la fille devant l'enseigne, les sourcils un peu froncés, complètement \ncaptivée par ce son cristallin."
             }
         ],
         "atts": {
@@ -533,14 +533,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana jouait divinement, nul ne le contestait. Mais pour donner toute sa mesure, il lui fallait \nl'arrangement taillé pour elle, et cela avait toujours été le travail de Taki. En choisissant de suivre \ndes études en bonne et due forme, Raana avait dû accepter une épreuve : composer elle-même."
+                "text": "Raana jouait divinement bien, personne ne dirait le contraire. Mais pour briller, il lui fallait un \narrangement sur mesure, et ça, c'était le travail de Taki depuis toujours. En se lançant dans de \nvraies études, Raana avait dû accepter une épreuve : composer elle-même."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 33,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {
@@ -556,7 +556,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'année précédente, Taki avait entendu un morceau composé par Raana : une guitare \narrogante plaquée sur des percussions sorties d'une banque de sons gratuite. Le tout \njurait atrocement."
+                "text": "L'année d'avant, Taki avait écouté un morceau composé par Raana : une guitare \narrogante plaquée sur des percussions tirées d'une banque de sons gratuite. Ça ne \ncollait pas, mais alors pas du tout."
             }
         ],
         "atts": {
@@ -602,7 +602,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Plus rien de flamboyant : quelques accords assez élémentaires, tendres, doux, on \naurait même pu dire... pleins de retenue."
+                "text": "Plus rien de spectaculaire : quelques accords assez simples, tendres, doux. On aurait \nmême pu dire... tout en retenue."
             }
         ],
         "atts": {
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La dernière note bondit des cordes et s'en alla flotter, légère, vers le soleil couchant. \nMais les sourcils de Taki s'étaient froncés davantage, et son visage disait sa surprise."
+                "text": "La dernière note bondit hors des cordes et partit flotter, légère, vers le soleil \ncouchant. Mais Taki fronçait encore plus les sourcils, et elle avait l'air plutôt surprise."
             }
         ],
         "atts": {
@@ -786,7 +786,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un léger parfum d'adieu imprégnait cette mélodie qui ressemblait si peu à Raana."
+                "text": "Dans cette mélodie qui ressemblait si peu à Raana, il y avait comme un léger \nparfum d'adieu."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si Taki, simple auditrice, le percevait sans peine, comment cette fille au flair de chat \nne l'aurait-elle pas su mieux que personne ?"
+                "text": "Même Taki, qui ne faisait qu'écouter, le sentait sans mal. Alors cette fille au flair de \nchat le savait forcément mieux que personne."
             }
         ],
         "atts": {
@@ -832,7 +832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une fois ce morceau fini, l'histoire le serait aussi, sans doute."
+                "text": "Une fois ce morceau terminé, l'histoire serait finie aussi, sans doute."
             }
         ],
         "atts": {
@@ -901,15 +901,15 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les yeux de la jeune fille flambaient. Taki, un peu affolée par cette brûlure, n'osa plus les affronter \net regarda la pointe de ses chaussures. Elle se cramponnait au cajón que Raana venait de lui \nfourrer dans les mains ; ses ongles écrasés contre le bois lui rentraient presque dans la chair."
+                "text": "Raana la fixait avec des yeux brûlants. Un peu paniquée, Taki n'osa plus la regarder \nen face et baissa la tête vers ses chaussures. Elle serrait le cajón que Raana venait de \nlui donner, si fort que ses ongles, contre le bois, lui rentraient presque dans la chair."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 33,
-                    "letterSpacing": 0
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -1177,7 +1177,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais la million et unième fois, si le chat noir pouvait revivre une million \net unième fois..."
+                "text": "Mais s'il y avait une fois de plus... Si le chat noir pouvait revivre un \nmillion et une fois..."
             }
         ],
         "atts": {
@@ -1200,7 +1200,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... alors, que le petit chat du parking ne s'en aille pas tout de suite, s'il te plaît."
+                "text": "... alors, petit chat du parking, s'il te plaît, ne pars pas tout de suite."
             }
         ],
         "atts": {
@@ -1315,7 +1315,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je ferai en sorte qu'il y ait ici assez de place pour celle que tu seras à ce moment-là."
+                "text": "Ici, je ferai assez de place pour celle que tu seras à ce moment-là."
             }
         ],
         "atts": {
@@ -1430,7 +1430,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'étaient des paroles sans le moindre fondement. Pourtant, en les prononçant, elle ne \nse sentit pas en faute."
+                "text": "Rien ne lui permettait de dire ça. Pourtant, en le disant, elle n'eut pas \nl'impression de mentir."
             }
         ],
         "atts": {
@@ -1453,7 +1453,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Comme si elle était certaine que cet avenir viendrait pour de bon."
+                "text": "Comme si elle était certaine que cet avenir allait vraiment arriver."
             }
         ],
         "atts": {
@@ -1832,7 +1832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était, à l'origine, un morceau d'adieu. Rien que des accords de guitare solitaires, qui \nflottaient dans l'air."
+                "text": "Au départ, c'était un morceau d'adieu. Rien que des accords de guitare, tout seuls, qui \nflottaient dans l'air."
             }
         ],
         "atts": {
@@ -1855,7 +1855,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais à présent, ce n'en était plus un."
+                "text": "Mais maintenant, ce n'en était plus un."
             }
         ],
         "atts": {

@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Lui envoyer une photo de mon bilan de santé, qu'elle dit... C'est vraiment nécessaire ?"
+                "text": "Elle veut que je lui envoie mon bilan de santé en photo... C'est vraiment nécessaire ?"
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ce compte à rebours qui a démarré il y a quinze jours... Allez savoir ce que c'était. \nEn tout cas, il n'en reste plus trace.)"
+                "text": "(Ce compte à rebours qui a démarré il y a quinze jours... Je ne sais toujours pas ce \nque c'était. En tout cas, il a complètement disparu.)"
             }
         ],
         "atts": {
@@ -763,7 +763,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Des deux, c'est toi qui m'as l'air pressée, mademoiselle Taki Shiina."
+                "text": "De nous deux, c'est toi qui m'as l'air la plus pressée, mademoiselle Taki Shiina."
             }
         ],
         "atts": {
@@ -1315,7 +1315,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ah là là... Si Hina apprenait que, jusqu'ici, tu ne la considérais pas comme une amie, \nelle en aurait, du chagrin."
+                "text": "Ah là là... Si Hina apprenait que, jusqu'ici, tu ne la considérais pas comme une amie, \nelle aurait tellement de peine."
             }
         ],
         "atts": {
@@ -1361,7 +1361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ta première fois en renfort à la batterie, et dans un tout nouveau groupe formé par \ndes cadettes. Tes impressions ?"
+                "text": "Ta première fois en renfort à la batterie, et dans un tout nouveau groupe de filles \nplus jeunes que toi. Tes impressions ?"
             }
         ],
         "atts": {
@@ -1384,7 +1384,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur scène, la chanteuse est un peu coincée, et la guitariste solo presse encore plus \nqu'Anon après trois mois de guitare..."
+                "text": "Sur scène, la chanteuse est un peu coincée, et la guitariste solo presse le tempo \nencore plus qu'Anon après trois mois de guitare..."
             }
         ],
         "atts": {
@@ -1430,7 +1430,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Mais quand j'ai vu leur expression, je me suis dit que ce groupe-là s'en sortirait, \nsans problème."
+                "text": "... Mais quand j'ai vu leurs visages, je me suis dit que ce groupe-là s'en sortirait, \nsans problème."
             }
         ],
         "atts": {
@@ -1683,7 +1683,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je n'avais pas envisagé qu'une personne qui attend la fin du travail pour parler du \ncachet puisse, en réalité, y attacher autant d'importance."
+                "text": "Je n'avais pas prévu qu'on puisse attendre la fin du travail pour parler du cachet, et \npourtant y tenir autant."
             }
         ],
         "atts": {
@@ -1760,7 +1760,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et maintenant, que comptes-tu faire ?"
+                "text": "Et maintenant, qu'est-ce que tu as prévu ?"
             }
         ],
         "atts": {
@@ -2013,7 +2013,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il était rare qu'elle déballe un colis au pied de la boîte aux lettres, dévorée \nd'impatience. Cette fois, à peine eut-elle déchiré un coin du papier kraft, marqué \n« Épreuve », que son intuition se confirma."
+                "text": "D'habitude, elle n'était pas du genre à se jeter sur ses colis devant la boîte aux \nlettres. Mais cette fois, elle n'avait déchiré qu'un coin du papier kraft, marqué \n« Tirage d'essai », et elle savait déjà qu'elle avait deviné juste :"
             }
         ],
         "atts": {
@@ -2174,15 +2174,15 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori disait vrai. Le téléphone coincé contre l'épaule, Taki ouvrit le livre par la fin et parcourut \nla dernière page : après la neige, le monde bourgeonnait de nouveau, la cigale découvrait le \nprintemps hors de la terre ; l'été venu, les cigales de l'année sortaient du sol à leur tour, et puis..."
+                "text": "Tomori avait raison. Le téléphone coincé contre l'épaule, Taki ouvrit le livre par la fin \net survola la dernière page : après la neige, tout bourgeonnait de nouveau, la cigale \nvoyait le printemps à l'air libre. En été, de nouvelles cigales sortaient du sol, et puis..."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 33,
-                    "letterSpacing": 0
+                    "fontSize": 34,
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -2335,7 +2335,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout au début ? Elle fit défiler les pages à rebours dans un froissement : le début de \nl'histoire, qu'elle avait déjà entendu une fois ; plus haut, la table des chapitres ; puis \nles mentions de l'éditeur ; et enfin..."
+                "text": "Tout au début ? Elle remonta les pages dans un froissement de papier : le début de \nl'histoire, qu'elle avait déjà entendu une fois, avant ça le sommaire, puis les mentions \nde l'éditeur, et enfin..."
             }
         ],
         "atts": {
@@ -2684,7 +2684,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'est un événement... D'habitude, je le vois même jamais, et c'est maintenant qu'il \ndonne signe de vie."
+                "text": "C'est un événement... D'habitude, j'en vois jamais la couleur, et c'est maintenant qu'il \ndonne signe de vie."
             }
         ],
         "atts": {
@@ -3397,7 +3397,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'autoradio s'alluma en même temps que le moteur. Un certain morceau, primé allez \nsavoir pourquoi, en était à ses dernières mesures."
+                "text": "L'autoradio s'alluma en même temps que le moteur, sur la fin d'un morceau qui avait \ngagné un prix, personne ne savait trop pourquoi."
             }
         ],
         "atts": {
@@ -3535,7 +3535,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La dernière note s'éteignit, et le morceau suivant prit le relais : encore une mélodie \nqui avait tourmenté Taki des jours et des nuits durant."
+                "text": "La dernière note s'éteignit, et le morceau suivant prit le relais : encore une mélodie \nsur laquelle Taki s'était arraché les cheveux pendant des jours et des nuits."
             }
         ],
         "atts": {
