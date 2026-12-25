@@ -22,3 +22,5 @@
 ---
 
 ## Copy -> Complete
+
+`copy/game` replaces the game's `index.html`: same page, plus one line that loads `fr.js`. This script translates the menu labels RikkiPatcher cannot reach. Verifying the game files in Steam restores the original page.
