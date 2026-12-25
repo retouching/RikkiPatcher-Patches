@@ -2,7 +2,7 @@
     "fullscreen": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 19,
+        "size": 18,
         "x": 46,
         "y": -58,
         "width": 94,
@@ -12,7 +12,7 @@
     "skip_seen_dialogues": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 19,
+        "size": 18,
         "x": 186,
         "y": -58,
         "width": 230,
@@ -22,7 +22,7 @@
     "reverse_mouse_wheel": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 19,
+        "size": 18,
         "x": 470,
         "y": -58,
         "width": 204,
@@ -32,7 +32,7 @@
     "bgm_volume": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 27,
+        "size": 24,
         "x": -18,
         "y": 4,
         "width": 211,
@@ -42,7 +42,7 @@
     "se_volume": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 27,
+        "size": 24,
         "x": -18,
         "y": 84,
         "width": 211,
@@ -52,7 +52,7 @@
     "sfx_volume": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 27,
+        "size": 24,
         "x": -18,
         "y": 165,
         "width": 211,
@@ -62,7 +62,7 @@
     "voice_volume": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 27,
+        "size": 24,
         "x": -18,
         "y": 244,
         "width": 211,
@@ -72,7 +72,7 @@
     "controls": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 24,
+        "size": 20,
         "x": -90,
         "y": 0,
         "width": 140,
@@ -102,7 +102,7 @@
     "text_speed": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 24,
+        "size": 20,
         "x": 3,
         "y": 28,
         "width": 252,
@@ -112,12 +112,12 @@
     "auto_play_dialogue_speed": {
         "font": "fr-dia",
         "color": "#ffffff",
-        "size": 24,
+        "size": 20,
         "x": 3,
         "y": 81,
         "width": 252,
         "show": true,
-        "text": "Vitesse en lecture auto"
+        "text": "Vitesse lecture auto"
     },
     "text_speed_preview": {
         "font": "fr-dia",
@@ -143,7 +143,7 @@
         "line_1": {
             "font": "fr-dia",
             "color": "#ffffff",
-            "size": 28,
+            "size": 26,
             "x": 10,
             "y": 100,
             "width": 1180,
@@ -153,7 +153,7 @@
         "line_2": {
             "font": "fr-dia",
             "color": "#ffffff",
-            "size": 28,
+            "size": 26,
             "x": 10,
             "y": 160,
             "width": 1180,
@@ -163,17 +163,17 @@
         "line_3": {
             "font": "fr-dia",
             "color": "#ffffff",
-            "size": 28,
+            "size": 26,
             "x": 10,
             "y": 220,
             "width": 1180,
             "show": true,
-            "text": "Ctrl/R/U : avance rapide      T/I : lecture auto (activer/couper)      H/C : retour à l'écran titre"
+            "text": "Ctrl/R/U : avance rapide      T/I : lecture auto      H/C : retour à l'écran titre"
         },
         "line_4": {
             "font": "fr-dia",
             "color": "#ffffff",
-            "size": 28,
+            "size": 26,
             "x": 10,
             "y": 280,
             "width": 1180,
@@ -183,7 +183,7 @@
         "line_5": {
             "font": "fr-dia",
             "color": "#ffffff",
-            "size": 28,
+            "size": 26,
             "x": 10,
             "y": 340,
             "width": 1180,
@@ -193,7 +193,7 @@
         "line_6": {
             "font": "fr-dia",
             "color": "#ffffff",
-            "size": 28,
+            "size": 26,
             "x": 12,
             "y": 400,
             "width": 1180,

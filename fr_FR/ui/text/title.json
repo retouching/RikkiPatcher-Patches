@@ -15,17 +15,17 @@
             "color": "#ffffff",
             "size": 22,
             "x": 0,
-            "y": 97,
+            "y": 86,
             "width": 600,
             "show": true,
-            "text": "Chapitres et épilogue accessibles depuis « Nouvelle partie »"
+            "text": "Chapitres et épilogue dans « Nouvelle partie »"
         },
         "line_2": {
             "font": "fr-dia",
             "color": "#ffffff",
-            "size": 20,
+            "size": 18,
             "x": 0,
-            "y": 147,
+            "y": 136,
             "width": 600,
             "show": true,
             "text": "Note : si vous commencez par un chapitre ultérieur,\nvos choix du chapitre 1 ne seront pas pris en compte"
