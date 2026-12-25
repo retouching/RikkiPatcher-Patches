@@ -4,7 +4,7 @@
 ---
 
 ### NOTE
-#### Translated from the Chinese original with AI, using ko_KR and en_US as references. Not yet play-tested in the game.
+#### Translated from the Chinese original with AI, using ko_KR and en_US as references, then proofread in full with AI against the original. Play-testing is still in progress.
 
 
 ---
