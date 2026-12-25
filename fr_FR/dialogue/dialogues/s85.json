@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki s'avança dans l'entrée comme un automate, et s'aperçut alors qu'elle avait même \noublié de fermer la porte à clé."
+                "text": "Taki avança dans l'entrée comme un automate. C'est là qu'elle s'en rendit compte : \nelle avait même oublié de fermer la porte à clé derrière elle."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Umiri avait tendu la main et retenait la porte. Au clair de lune, son visage trahissait \nune tristesse indicible."
+                "text": "Umiri avait tendu la main et retenait la porte. À la lumière de la lune, son visage \nétait d'une tristesse impossible à décrire."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Jamais elles n'entraient d'elles-mêmes sur le territoire l'une de l'autre. Mais, cette \nfois, quelqu'un avait enfreint la règle."
+                "text": "Elles n'entraient jamais d'elles-mêmes sur le territoire de l'autre. Mais cette fois, \nquelqu'un venait d'enfreindre la règle."
             }
         ],
         "atts": {
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle n'alluma pas tout de suite. Adossée au battant glacé, elle resta dans l'entrée, \nimmobile, en silence."
+                "text": "Elle n'alluma pas tout de suite. Elle resta là, dans l'entrée, immobile et silencieuse, le \ndos contre la porte glacée."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle savait qu'Umiri s'appuyait de l'autre côté. Dix centimètres à peine séparaient son \ncœur de son amie. Elles étaient plus proches encore que sur la moto."
+                "text": "Elle savait qu'Umiri était adossée de l'autre côté. Il y avait à peine dix centimètres \nentre son cœur et son amie, encore moins que sur la moto."
             }
         ],
         "atts": {
@@ -349,7 +349,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais c'était bien assez loin pour cacher ce secret, peut-être percé à jour \ndepuis longtemps."
+                "text": "Mais c'était bien assez loin pour cacher son secret, même si Umiri l'avait peut-être \ndeviné depuis longtemps."
             }
         ],
         "atts": {
@@ -372,7 +372,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(... Pardon, Umiri.)"
+                "text": "(... Désolée, Umiri.)"
             }
         ],
         "atts": {
