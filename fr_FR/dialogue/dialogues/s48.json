@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Grosse caisse, caisse claire, grosse caisse, caisse claire. Encore et encore, sur un tempo \nrégulier. Le cours était fini, mais la petite, toujours assise à la batterie, s'en donnait à \ncœur joie, sans avoir l'air de se rendre compte qu'il était temps de rentrer."
+                "text": "Grosse caisse, caisse claire, grosse caisse, caisse claire. Encore et encore, sur un tempo régulier. \nLe cours était fini, mais la petite, toujours assise à la batterie, s'en \ndonnait à cœur joie, sans avoir l'air de se rendre compte qu'il était temps de rentrer."
             }
         ],
         "atts": {
@@ -12,7 +12,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La professeure s'était adossée au mur, un peu à l'écart, l'air distrait. Seule sa semelle, \nqui battait la mesure, trahissait qu'elle écoutait encore."
+                "text": "La professeure s'était adossée au mur, un peu à l'écart, l'air distrait. \nSeule sa semelle, qui battait la mesure, trahissait qu'elle écoutait encore."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une version ultra-simplifiée de « Billie Jean ». Ce n'était pas l'exercice qu'elle avait \ndonné, mais pour une débutante qui s'amuse après le cours, il n'y avait rien à redire. \nTaki n'était pas obligée de sortir les crocs pour tout et n'importe quoi."
+                "text": "Une version ultra-simplifiée de « Billie Jean ». Ce n'était pas \nl'exercice qu'elle avait donné, mais pour une débutante qui s'amuse après le cours, \nil n'y avait rien à redire. Taki n'était pas obligée de sortir les crocs pour tout et n'importe quoi."
             }
         ],
         "atts": {
@@ -58,7 +58,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ça fait une demi-heure que le cours est fini. Et toujours personne pour venir \nchercher Hina ?)"
+                "text": "(Ça fait une demi-heure que le cours est fini. \nEt toujours personne pour venir chercher Hina ?)"
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La professeure jeta un coup d'œil à son élève et sortit son téléphone. Ce genre de \nsituation était visiblement monnaie courante : même elle, simple professeure de \nmusique après l'école, avait les parents dans ses contacts."
+                "text": "La professeure jeta un coup d'œil à son élève et sortit son téléphone. \nCe genre de situation était visiblement monnaie courante : \nmême elle, simple professeure de musique après l'école, avait les parents dans ses contacts."
             }
         ],
         "atts": {
@@ -104,7 +104,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La musique résonnait, bien seule, dans la grande salle vide, et le rythme \ncommençait à flotter."
+                "text": "La musique résonnait, bien seule, dans la grande salle vide, \net le rythme commençait à flotter."
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Il se fait tard... Autant l'emmener s'asseoir au fast-food d'en bas, et envoyer un \nmessage à ses parents.)"
+                "text": "(Il se fait tard... Autant l'emmener s'asseoir au fast-food d'en bas, \net envoyer un message à ses parents.)"
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette fois, le rythme s'écroula pour de bon. La petite ne savait pas encore bien cacher \nce dont elle avait envie : que papa et maman viennent la chercher, par exemple. Ou \nque sa professeure, si sévère, lui fasse un compliment."
+                "text": "Cette fois, le rythme s'écroula pour de bon. La petite ne savait pas \nencore bien cacher ce dont elle avait envie : que papa et maman \nviennent la chercher, par exemple. Ou que sa professeure, si sévère, lui fasse un compliment."
             }
         ],
         "atts": {
@@ -196,7 +196,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La professeure, le nez sur son écran, pianotait toujours. Le regard brûlant posé sur \nelle n'allait pas tarder à mettre le feu à sa manche."
+                "text": "La professeure, le nez sur son écran, pianotait toujours. \nLe regard brûlant posé sur elle n'allait pas tarder à mettre le feu à sa manche."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(... Tant que j'y suis, je préviens aussi Soyo : j'aurai sans doute une \ndemi-heure de retard.)"
+                "text": "(... Tant que j'y suis, je préviens aussi Soyo : \nj'aurai sans doute une demi-heure de retard.)"
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu as bien travaillé, continue comme ça. On s'arrête là pour aujourd'hui. Viens, je \ndescends avec toi."
+                "text": "Tu as bien travaillé, continue comme ça. \nOn s'arrête là pour aujourd'hui. Viens, je descends avec toi."
             }
         ],
         "atts": {

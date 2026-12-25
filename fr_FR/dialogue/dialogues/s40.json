@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Face au bureau, une longue étagère en bois brut : à gauche, des livres de musique, sur \nl'arrangement entre autres ; à droite, des boissons énergisantes et des gelées coupe-faim. La \ncorbeille et les coins du bureau débordaient de canettes et de sachets vides."
+                "text": "Face au bureau, une longue étagère en bois brut : à gauche, des livres de musique, \nsur l'arrangement entre autres ; à droite, des boissons énergisantes et des gelées coupe-faim. \nLa corbeille et les coins du bureau débordaient de canettes et de sachets vides."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En hiver, plus besoin de surveiller les dates de péremption : Taki avait fait exprès \nd'entasser ses provisions sur cette étagère, à portée de main. Elle gagnait du temps, et \nelle ne risquait pas d'être coupée en pleine inspiration."
+                "text": "En hiver, plus besoin de surveiller les dates de péremption : \nTaki avait fait exprès d'entasser ses provisions sur cette étagère, à portée de main. \nElle gagnait du temps, et elle ne risquait pas d'être coupée en pleine inspiration."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(En revoyant les filles, je tenais pourtant quelque chose, non ? Il suffit de mettre tout \nça en chanson...)"
+                "text": "(En revoyant les filles, je tenais pourtant quelque chose, non ? \nIl suffit de mettre tout ça en chanson...)"
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Son ventre vide laissa échapper un gargouillis embarrassant, et Taki se rendit \ncompte d'un coup que le soir tombait : elle n'avait pas décollé de son ordinateur \ndepuis le matin."
+                "text": "Son ventre vide laissa échapper un gargouillis embarrassant, \net Taki se rendit compte d'un coup que le soir tombait : \nelle n'avait pas décollé de son ordinateur depuis le matin."
             }
         ],
         "atts": {
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il restait de quoi manger au frigo, mais ni un plat instantané ni sa propre cuisine ne \nviendraient à bout de cette faim-là."
+                "text": "Il restait de quoi manger au frigo, mais ni un plat instantané \nni sa propre cuisine ne viendraient à bout de cette faim-là."
             }
         ],
         "atts": {
@@ -372,7 +372,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Le trajet va me prendre pas mal de temps, mais je suis décidée, non... ? Même si c'est \nla fin, je dois faire comme si c'était un jour ordinaire.)"
+                "text": "(Le trajet va me prendre pas mal de temps, mais je suis décidée, \nnon... ? Même si c'est la fin, je dois faire comme si c'était un jour ordinaire.)"
             }
         ],
         "atts": {

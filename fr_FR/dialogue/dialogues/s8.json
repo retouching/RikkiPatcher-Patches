@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se sentait toujours aussi faible. Quand elle remua, sa peau collait de partout : elle \navait dû transpirer à grosses gouttes."
+                "text": "Elle se sentait toujours aussi faible. Quand elle remua, \nsa peau collait de partout : elle avait dû transpirer à grosses gouttes."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le ciel était très sombre. Dehors, il devait tomber des cordes, mais bizarrement, on \nn'entendait rien."
+                "text": "Le ciel était très sombre. Dehors, il devait tomber des cordes, \nmais bizarrement, on n'entendait rien."
             }
         ],
         "atts": {
@@ -372,7 +372,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ça ne dura pas bien longtemps : elle sentit quelque chose de froid sous son nez. \nDevant elle, sur le plancher, quelques points ronds étaient apparus, d'un rouge qui \nfaisait mal aux yeux."
+                "text": "Mais ça ne dura pas bien longtemps : elle sentit quelque chose \nde froid sous son nez. Devant elle, sur le plancher, \nquelques points ronds étaient apparus, d'un rouge qui faisait mal aux yeux."
             }
         ],
         "atts": {
@@ -464,7 +464,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dilué, le sang se déployait dans l'eau comme de la soie, puis disparaissait, aspiré par \nle trou noir du lavabo."
+                "text": "Dilué, le sang se déployait dans l'eau comme de la soie, \npuis disparaissait, aspiré par le trou noir du lavabo."
             }
         ],
         "atts": {
@@ -533,7 +533,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je n'ai plus le temps... Je n'ai plus de temps à perdre à dormir et à être malade...)"
+                "text": "(Je n'ai plus le temps... Je n'ai plus de temps à perdre à dormir \net à être malade...)"
             }
         ],
         "atts": {
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sans savoir pourquoi, elle se sentait poussée par une urgence terrible, comme si \nquelque chose la poursuivait, ou comme si elle allait basculer dans le vide. Impossible \nde tenir en place, impossible de se calmer."
+                "text": "Sans savoir pourquoi, elle se sentait poussée par une urgence \nterrible, comme si quelque chose la poursuivait, ou comme si elle allait basculer dans le vide. \nImpossible de tenir en place, impossible de se calmer."
             }
         ],
         "atts": {
@@ -587,7 +587,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -602,7 +602,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(J'ai l'impression... d'avoir rêvé de quelque chose, tout à l'heure... C'était quoi... ?)"
+                "text": "(J'ai l'impression... d'avoir rêvé de quelque chose, tout à l'heure... \nC'était quoi... ?)"
             }
         ],
         "atts": {
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki chercha de toutes ses forces à se souvenir de ces heures où elle était \nrestée évanouie."
+                "text": "Taki chercha de toutes ses forces à se souvenir de ces heures \noù elle était restée évanouie."
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le miroir de la salle de bains ne servait plus depuis longtemps : il était couvert de \npoussière et de calcaire. Taki crut y voir une ligne de texte, un peu floue."
+                "text": "Le miroir de la salle de bains ne servait plus depuis longtemps : \nil était couvert de poussière et de calcaire. \nTaki crut y voir une ligne de texte, un peu floue."
             }
         ],
         "atts": {
@@ -763,7 +763,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit de l'eau dans le creux de sa main, la jeta sur le miroir et frotta deux fois, \nn'importe comment. Le verre crissa à lui faire mal aux oreilles."
+                "text": "Elle prit de l'eau dans le creux de sa main, la jeta sur le miroir \net frotta deux fois, n'importe comment. Le verre crissa à lui faire mal aux oreilles."
             }
         ],
         "atts": {

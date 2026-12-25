@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'hiver était parti, le printemps commençait à peine. En haut des arbres, quelques \nrares fleurs, de vraies casse-cou, étaient déjà sorties. À Tokyo, la saison des cerisiers \napprochait : la vie repartait pour un tour."
+                "text": "L'hiver était parti, le printemps commençait à peine. \nEn haut des arbres, quelques rares fleurs, de vraies casse-cou, \nétaient déjà sorties. À Tokyo, la saison des cerisiers approchait : la vie repartait pour un tour."
             }
         ],
         "atts": {
@@ -12,7 +12,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki mit l'enfant à l'abri derrière elle, s'avança à grands pas et ouvrit la \nporte la première."
+                "text": "Taki mit l'enfant à l'abri derrière elle, s'avança à grands pas \net ouvrit la porte la première."
             }
         ],
         "atts": {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina était une professeure pleine d'autorité : sa toute petite élève se \ndépêcha d'obéir."
+                "text": "Taki Shiina était une professeure pleine d'autorité : \nsa toute petite élève se dépêcha d'obéir."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ces petites mains tout juste sorties d'usine étaient encore un peu maladroites. La \nfermeture éclair poussa un gémissement rauque et pénible : la propriétaire du \nmanteau n'était pas encore prête à s'occuper d'elle-même."
+                "text": "Mais ces petites mains tout juste sorties d'usine étaient encore un peu maladroites. \nLa fermeture éclair poussa un gémissement rauque et pénible : \nla propriétaire du manteau n'était pas encore prête à s'occuper d'elle-même."
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En réalité, côté vie pratique, Taki Shiina n'était pas beaucoup plus débrouillarde que \nson élève. Mais les adultes ont un privilège : ils ont le droit de mourir de froid plutôt \nque de perdre la face."
+                "text": "En réalité, côté vie pratique, Taki Shiina n'était pas beaucoup \nplus débrouillarde que son élève. Mais les adultes ont un privilège : \nils ont le droit de mourir de froid plutôt que de perdre la face."
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les mains dans les poches, la professeure pleine d'autorité poussa l'épaisse porte \nvitrée d'un coup d'épaule."
+                "text": "Les mains dans les poches, la professeure pleine d'autorité poussa \nl'épaisse porte vitrée d'un coup d'épaule."
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. Il était 17 h 30 passées, \net même les lueurs du soleil couchant avaient disparu. Au-dessus de Taki, le ciel était \nd'un bleu de crayon de couleur ; plus loin, d'un bleu d'encre. C'était l'heure de rentrer."
+                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. Il était \n17 h 30 passées, et même les lueurs du soleil couchant avaient disparu. Au-dessus de Taki, le \nciel était d'un bleu de crayon de couleur ; plus loin, d'un bleu d'encre. C'était l'heure de rentrer."
             }
         ],
         "atts": {
@@ -219,7 +219,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Soyo prit tout naturellement la main de l'enfant et, l'air de rien, laissa glisser son \nregard sur le cou nu de Taki. L'adulte pleine d'autorité eut soudain froid dans le dos, \ncomme une élève que la maîtresse surprend sans ses devoirs."
+                "text": "Soyo prit tout naturellement la main de l'enfant et, l'air \nde rien, laissa glisser son regard sur le cou nu de Taki. L'adulte pleine d'autorité eut \nsoudain froid dans le dos, comme une élève que la maîtresse surprend sans ses devoirs."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas fini son travail et \nm'a demandé de venir chercher la petite..."
+                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas \nfini son travail et m'a demandé de venir chercher la petite..."
             }
         ],
         "atts": {
@@ -372,7 +372,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Je ne pensais pas que sa professeure, c'était justement toi, Taki. Tant mieux. J'étais \nen retard, et je m'inquiétais un peu pour elle."
+                "text": "... Je ne pensais pas que sa professeure, c'était justement toi, Taki. \nTant mieux. J'étais en retard, et je m'inquiétais un peu pour elle."
             }
         ],
         "atts": {
@@ -418,7 +418,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. Madame Yamada \naurait dû m'envoyer un message."
+                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. \nMadame Yamada aurait dû m'envoyer un message."
             }
         ],
         "atts": {
@@ -441,7 +441,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Heureusement que je te connais. Sinon, pas question de laisser une inconnue repartir \nseule avec une enfant."
+                "text": "Heureusement que je te connais. Sinon, pas question \nde laisser une inconnue repartir seule avec une enfant."
             }
         ],
         "atts": {
@@ -487,7 +487,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le printemps, tout jeune, n'avait pas encore échappé aux griffes de l'hiver : dès que \nTaki ouvrit la porte de l'école de musique, un vent glacé s'engouffra à l'intérieur."
+                "text": "Le printemps, tout jeune, n'avait pas encore échappé aux griffes \nde l'hiver : dès que Taki ouvrit la porte de l'école de musique, \nun vent glacé s'engouffra à l'intérieur."
             }
         ],
         "atts": {
@@ -510,7 +510,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle la referma aussitôt. L'adulte toujours pressée se souvint enfin de l'écharpe qu'elle \navait prise le matin et qui était restée dans son sac. Vite, elle s'accroupit pour la \nmettre autour du cou de la petite Hina."
+                "text": "Elle la referma aussitôt. L'adulte toujours pressée se souvint enfin \nde l'écharpe qu'elle avait prise le matin et qui était restée \ndans son sac. Vite, elle s'accroupit pour la mettre autour du cou de la petite Hina."
             }
         ],
         "atts": {
@@ -533,7 +533,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand on est une louve solitaire et qu'on vit seule depuis des années, on manque \nsérieusement d'entraînement pour nouer l'écharpe des autres. La laine épaisse finit en \nun nœud affreux autour du cou de la petite. Au moins, ça coupait le vent."
+                "text": "Quand on est une louve solitaire et qu'on vit seule depuis des années, \non manque sérieusement d'entraînement pour nouer l'écharpe des autres. La laine épaisse finit \nen un nœud affreux autour du cou de la petite. Au moins, ça coupait le vent."
             }
         ],
         "atts": {
@@ -541,7 +541,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina n'avait ni un goût catastrophique ni un culot en béton armé. Faute de ces \ndeux belles qualités, il ne lui restait plus qu'à se frotter le bout du nez, vexée, et à \nrouvrir la porte sans un mot. Elle savait bien qu'elle était en tort."
+                "text": "Taki Shiina n'avait ni un goût catastrophique ni un culot en béton \narmé. Faute de ces deux belles qualités, il ne lui restait plus qu'à se frotter le bout du nez, \nvexée, et à rouvrir la porte sans un mot. Elle savait bien qu'elle était en tort."
             }
         ],
         "atts": {
@@ -587,7 +587,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -602,7 +602,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. Il était 17 h 30 passées, \net même les lueurs du soleil couchant avaient disparu. Au-dessus de Taki, le ciel était \nd'un bleu de crayon de couleur ; plus loin, d'un bleu d'encre. C'était l'heure de rentrer."
+                "text": "De l'autre côté de la rue brillait une lumière jaune et chaude. Il était \n17 h 30 passées, et même les lueurs du soleil couchant avaient disparu. Au-dessus de Taki, le \nciel était d'un bleu de crayon de couleur ; plus loin, d'un bleu d'encre. C'était l'heure de rentrer."
             }
         ],
         "atts": {
@@ -610,7 +610,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -694,7 +694,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Soyo prit tout naturellement la main de l'enfant et, l'air de rien, laissa glisser son regard sur \nl'écharpe entortillée n'importe comment autour du petit cou. Taki eut soudain froid dans le \ndos, comme une élève dont la maîtresse découvre le bricolage raté."
+                "text": "Soyo prit tout naturellement la main de l'enfant et, l'air de rien, \nlaissa glisser son regard sur l'écharpe entortillée n'importe comment autour du petit cou. Taki \neut soudain froid dans le dos, comme une élève dont la maîtresse découvre le bricolage raté."
             }
         ],
         "atts": {
@@ -717,7 +717,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas fini son travail et \nm'a demandé de venir chercher la petite..."
+                "text": "Madame Yamada, la maman de Hina, est une collègue. Elle n'a pas \nfini son travail et m'a demandé de venir chercher la petite..."
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je ne pensais pas que sa professeure, c'était justement toi, Taki. Tant mieux. J'étais en \nretard, et je m'inquiétais un peu pour elle."
+                "text": "Je ne pensais pas que sa professeure, c'était justement toi, Taki. \nTant mieux. J'étais en retard, et je m'inquiétais un peu pour elle."
             }
         ],
         "atts": {
@@ -763,7 +763,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. Madame Yamada \naurait dû m'envoyer un message."
+                "text": "Quand on fait chercher sa fille par quelqu'un d'autre, on prévient. \nMadame Yamada aurait dû m'envoyer un message."
             }
         ],
         "atts": {
@@ -786,7 +786,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Heureusement que je te connais. Sinon, pas question de laisser une inconnue repartir \nseule avec une enfant."
+                "text": "Heureusement que je te connais. Sinon, pas question \nde laisser une inconnue repartir seule avec une enfant."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki resserra son col. Le printemps était glacial, la nuit tombait et, devant elle, son \nélève donnait la main à la bassiste. Taki n'avait pas revu Soyo depuis des jours, depuis \nla répétition ratée, et n'était pas encore prête à la voir en dehors du groupe."
+                "text": "Taki resserra son col. Le printemps était glacial, la nuit tombait et, \ndevant elle, son élève donnait la main à la bassiste. Taki n'avait pas revu Soyo depuis des jours, \ndepuis la répétition ratée, et n'était pas encore prête à la voir en dehors du groupe."
             }
         ],
         "atts": {
@@ -817,7 +817,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -855,7 +855,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Madame Yamada était encore au bureau à faire des heures supplémentaires, et Soyo \nNagasaki, qu'elle avait envoyée à sa place, était elle aussi arrivée en retard : \nvisiblement, elles avaient du travail par-dessus la tête."
+                "text": "Madame Yamada était encore au bureau à faire des heures \nsupplémentaires, et Soyo Nagasaki, qu'elle avait envoyée à sa place, \nétait elle aussi arrivée en retard : visiblement, elles avaient du travail par-dessus la tête."
             }
         ],
         "atts": {
@@ -863,7 +863,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -878,7 +878,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On ne pouvait pas demander à une amie épuisée de lancer la conversation, en plus de tout le \nreste. Mais sans personne pour faire le clown entre elles, Taki Shiina et Soyo Nagasaki ne se \nposaient jamais de questions l'une à l'autre sur leur vie, à part sur leur santé."
+                "text": "On ne pouvait pas demander à une amie épuisée de lancer la conversation, \nen plus de tout le reste. Mais sans personne pour faire le clown entre elles, Taki Shiina et Soyo \nNagasaki ne se posaient jamais de questions l'une à l'autre sur leur vie, à part sur leur santé."
             }
         ],
         "atts": {
@@ -970,7 +970,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une Toyota Century familière était garée un peu plus loin. La cadre supérieure s'y \ndirigea, l'enfant par la main, et Taki n'eut plus droit qu'à son dos."
+                "text": "Une Toyota Century familière était garée un peu plus loin. \nLa cadre supérieure s'y dirigea, l'enfant par la main, \net Taki n'eut plus droit qu'à son dos."
             }
         ],
         "atts": {
@@ -1039,7 +1039,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Après tout un après-midi de cours, la petite Hina dormait comme une souche à \nl'arrière depuis un bon moment, et les adultes avaient baissé la voix."
+                "text": "Après tout un après-midi de cours, la petite Hina dormait \ncomme une souche à l'arrière depuis un bon moment, \net les adultes avaient baissé la voix."
             }
         ],
         "atts": {
@@ -1062,7 +1062,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'autoradio passait une playlist chargée par Soyo en personne. Il fallait bien \nl'admettre : dans presque tous les domaines, cette fille avait un goût infaillible. \nMusique comprise."
+                "text": "L'autoradio passait une playlist chargée par Soyo en personne. \nIl fallait bien l'admettre : dans presque tous les domaines, \ncette fille avait un goût infaillible. Musique comprise."
             }
         ],
         "atts": {
@@ -1085,7 +1085,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Interrompue par un minuscule ronflement, la conversation leur ressortit par l'autre \noreille, comme la musique. Ni l'une ni l'autre ne se rappelait ce qu'elles étaient en \ntrain de dire : ça ne devait pas être passionnant."
+                "text": "Interrompue par un minuscule ronflement, la conversation \nleur ressortit par l'autre oreille, comme la musique. Ni l'une ni \nl'autre ne se rappelait ce qu'elles étaient en train de dire : ça ne devait pas être passionnant."
             }
         ],
         "atts": {
@@ -1093,7 +1093,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1181,7 +1181,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les mots de la bassiste étaient aussi silencieux que l'instrument qu'elle n'avait pas \nemporté : ils se noyèrent dans la musique. La batteuse n'entendit pas bien."
+                "text": "Les mots de la bassiste étaient aussi silencieux que l'instrument \nqu'elle n'avait pas emporté : ils se noyèrent dans la musique. \nLa batteuse n'entendit pas bien."
             }
         ],
         "atts": {

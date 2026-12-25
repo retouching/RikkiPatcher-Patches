@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Une force irremplaçable, qui touche les gens... Comment on fait passer ça dans \nune chanson ?)"
+                "text": "(Une force irremplaçable, qui touche les gens... \nComment on fait passer ça dans une chanson ?)"
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Remuer les gens en surface, sur le moment, ça ne suffira pas. Ce qu'il me faut, c'est \nune vraie force. Celle que je n'arrivais pas à trouver en moi quand j'étais abonnée \naux déceptions.)"
+                "text": "(Remuer les gens en surface, sur le moment, ça ne suffira pas. \nCe qu'il me faut, c'est une vraie force. Celle que je n'arrivais pas \nà trouver en moi quand j'étais abonnée aux déceptions.)"
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Regarder le monde de plus près ? Avec des yeux pleins d'amour ? Découvrir la beauté \ncachée du quotidien... J'avais lu ça dans un truc de développement personnel. Ça \nmarche, ces machins-là ?)"
+                "text": "(Regarder le monde de plus près ? Avec des yeux pleins d'amour ? \nDécouvrir la beauté cachée du quotidien... \nJ'avais lu ça dans un truc de développement personnel. Ça marche, ces machins-là ?)"
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Les lampadaires, eux, sont déjà allumés. Je regarde les lumières, alors ? \nMouais, pas mal.)"
+                "text": "(Les lampadaires, eux, sont déjà allumés. \nJe regarde les lumières, alors ? Mouais, pas mal.)"
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Les maisons ? L'enseigne de cette boutique s'écaille. Ce café-là a mis un tapis-puzzle \navec des chatons. Ah, pas de pandas...)"
+                "text": "(Les maisons ? L'enseigne de cette boutique s'écaille. Ce café-là a mis \nun tapis-puzzle avec des chatons. Ah, pas de pandas...)"
             }
         ],
         "atts": {
@@ -556,7 +556,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un rugissement de moteur monta d'un coup jusqu'à la limite du supportable et lui \ndéchira les tympans."
+                "text": "Un rugissement de moteur monta d'un coup \njusqu'à la limite du supportable et lui déchira les tympans."
             }
         ],
         "atts": {
@@ -694,7 +694,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle attendait le choc, mais rien ne vint. Le vent qu'elle venait de prendre en pleine \nfigure était retombé, le bruit avait disparu."
+                "text": "Elle attendait le choc, mais rien ne vint. \nLe vent qu'elle venait de prendre en pleine figure était retombé, le bruit avait disparu."
             }
         ],
         "atts": {
@@ -717,7 +717,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki plaqua la main sur sa poitrine, où son cœur tambourinait, et constata qu'elle \nétait encore en vie."
+                "text": "Taki plaqua la main sur sa poitrine, où son cœur tambourinait, \net constata qu'elle était encore en vie."
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Aussitôt, une colère immense la submergea : contre tout ce qui lui arrivait ces \nderniers temps, et contre ce fou du guidon qui fonçait tête baissée dans une ruelle."
+                "text": "Aussitôt, une colère immense la submergea : \ncontre tout ce qui lui arrivait ces derniers temps, \net contre ce fou du guidon qui fonçait tête baissée dans une ruelle."
             }
         ],
         "atts": {
@@ -878,7 +878,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(... Alors c'est bien ça ? Tant que le compte à rebours n'est pas terminé, je \nne meurs pas ?)"
+                "text": "(... Alors c'est bien ça ? Tant que le compte \nà rebours n'est pas terminé, je ne meurs pas ?)"
             }
         ],
         "atts": {
@@ -993,7 +993,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Umiri releva ses lunettes de soleil. Dessous, ses yeux étaient calmes, verts comme un \nlac. Elle portait un blouson en cuir noir, un crop top beige, un jean noir troué aux \ngenoux et, autour du cou, un bandana coupe-vent tout noir."
+                "text": "Umiri releva ses lunettes de soleil. Dessous, ses yeux étaient calmes, \nverts comme un lac. Elle portait un blouson en cuir noir, un crop top \nbeige, un jean noir troué aux genoux et, autour du cou, un bandana coupe-vent tout noir."
             }
         ],
         "atts": {
@@ -1001,7 +1001,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1016,7 +1016,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki n'avait jamais trouvé Umiri très grande. Pourtant, aux commandes de cette \nCFMOTO 450SR, une grosse moto de 168 kg avec une selle à 795 mm du sol, elle avait \nl'air parfaitement à sa place."
+                "text": "Taki n'avait jamais trouvé Umiri très grande. \nPourtant, aux commandes de cette CFMOTO 450SR, une grosse moto \nde 168 kg avec une selle à 795 mm du sol, elle avait l'air parfaitement à sa place."
             }
         ],
         "atts": {
@@ -1039,7 +1039,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En réalité, pour poser un pied par terre, elle avait dû glisser franchement sur un \ncôté de la selle. Mais elle dégageait une telle assurance qu'elle semblait toujours \nmaîtriser la situation."
+                "text": "En réalité, pour poser un pied par terre, elle avait dû glisser \nfranchement sur un côté de la selle. Mais elle dégageait une telle \nassurance qu'elle semblait toujours maîtriser la situation."
             }
         ],
         "atts": {
@@ -1131,7 +1131,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu roules comme une sauvage ! Tu feras quoi, le jour où tu renverseras \nvraiment quelqu'un ?!"
+                "text": "Tu roules comme une sauvage ! Tu feras quoi, \nle jour où tu renverseras vraiment quelqu'un ?!"
             }
         ],
         "atts": {
@@ -1154,7 +1154,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je ralentis à l'approche des croisements. Et là, j'avais fait des appels de phares \npour prévenir."
+                "text": "Je ralentis à l'approche des croisements. Et là, \nj'avais fait des appels de phares pour prévenir."
             }
         ],
         "atts": {
@@ -1338,7 +1338,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(... Ah oui, et le chat ? Avec un boucan pareil, Umiri aurait dû lui faire peur, à lui \naussi, et il aurait détalé par ici. Vu la distance...)"
+                "text": "(... Ah oui, et le chat ? Avec un boucan pareil, \nUmiri aurait dû lui faire peur, à lui aussi, et il aurait détalé par ici. Vu la distance...)"
             }
         ],
         "atts": {
@@ -1361,7 +1361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Sauf qu'avant d'entrer dans la ruelle, sans même parler de phares, je n'ai pas entendu \nle moindre moteur... Bizarre.)"
+                "text": "(Sauf qu'avant d'entrer dans la ruelle, sans même parler de phares, \nje n'ai pas entendu le moindre moteur... Bizarre.)"
             }
         ],
         "atts": {
@@ -1522,7 +1522,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu as donc ignoré mes phares et mon moteur parce que tu courais après un chat noir ?"
+                "text": "Tu as donc ignoré mes phares et mon moteur parce que tu courais \naprès un chat noir ?"
             }
         ],
         "atts": {
@@ -1798,7 +1798,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Le chat entre, Umiri apparaît. On dirait qu'il s'est transformé en elle. En plus, ils ont \nle même pelage noir.)"
+                "text": "(Le chat entre, Umiri apparaît. On dirait qu'il s'est transformé \nen elle. En plus, ils ont le même pelage noir.)"
             }
         ],
         "atts": {
@@ -2028,7 +2028,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Par contre, le vieux patron est tombé malade il y a quelques jours, et il a fermé. Il n'a \npeut-être pas encore rouvert, je te préviens."
+                "text": "Par contre, le vieux patron est tombé malade il y a quelques jours, \net il a fermé. Il n'a peut-être pas encore rouvert, je te préviens."
             }
         ],
         "atts": {
@@ -2120,7 +2120,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki le prit et l'enfila. Elle jeta un dernier coup d'œil à la ruelle vide : pas de chat \nnoir, juste un support de climatiseur qui dépassait du mur."
+                "text": "Taki le prit et l'enfila. Elle jeta un dernier coup d'œil à la ruelle vide : \npas de chat noir, juste un support de climatiseur qui dépassait du mur."
             }
         ],
         "atts": {
@@ -2143,7 +2143,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Umiri s'avança sur la selle pour lui faire de la place. Taki prit appui sur son épaule et \nenfourcha la moto d'un mouvement léger."
+                "text": "Umiri s'avança sur la selle pour lui faire de la place. Taki prit appui \nsur son épaule et enfourcha la moto d'un mouvement léger."
             }
         ],
         "atts": {
@@ -2166,7 +2166,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Après un instant d'hésitation, elle laissa une main sur l'épaule d'Umiri et cala l'autre \nsur le rebord de la selle."
+                "text": "Après un instant d'hésitation, elle laissa une main \nsur l'épaule d'Umiri et cala l'autre sur le rebord de la selle."
             }
         ],
         "atts": {
@@ -2465,7 +2465,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le moteur rugit, gaz à fond, et l'accélération fut si brutale que Taki, par réflexe, \ns'agrippa à la taille d'Umiri."
+                "text": "Le moteur rugit, gaz à fond, et l'accélération fut si brutale que Taki, \npar réflexe, s'agrippa à la taille d'Umiri."
             }
         ],
         "atts": {
@@ -2488,7 +2488,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La moto prit de la vitesse. Le vent faisait voler les longs cheveux de Taki. \nHeureusement, le casque les retenait à peu près, assez pour qu'ils ne lui reviennent \npas dans les yeux."
+                "text": "La moto prit de la vitesse. Le vent faisait voler les longs cheveux \nde Taki. Heureusement, le casque les retenait à peu près, \nassez pour qu'ils ne lui reviennent pas dans les yeux."
             }
         ],
         "atts": {
@@ -2511,7 +2511,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il n'y avait presque personne sur la route. La moto roulait juste sous la limite \nautorisée et, de chaque côté, le paysage défilait à toute allure."
+                "text": "Il n'y avait presque personne sur la route. La moto roulait juste \nsous la limite autorisée et, de chaque côté, le paysage défilait à toute allure."
             }
         ],
         "atts": {

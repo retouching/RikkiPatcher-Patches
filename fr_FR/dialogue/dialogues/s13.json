@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La nuit était tombée. La rue était toujours déserte, l'air humide et glacé. Avec tout ce \nqui était allé de travers dans la journée, on n'avait qu'une envie : retrouver son \nrefuge au plus vite."
+                "text": "La nuit était tombée. La rue était toujours déserte, l'air humide \net glacé. Avec tout ce qui était allé de travers dans la journée, \non n'avait qu'une envie : retrouver son refuge au plus vite."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pour Taki, ce refuge tenait dans un tout petit coin : un bureau, une chaise et un \nécran, au fond d'une chambre sombre aux rideaux fermés."
+                "text": "Pour Taki, ce refuge tenait dans un tout petit coin : \nun bureau, une chaise et un écran, au fond d'une chambre sombre aux rideaux fermés."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La supérette donnait sur une rue toute droite qui allait d'est en ouest. Dans un sens \ncomme dans l'autre, on arrivait à la maison que Taki louait, mais la distance, le décor \net ce qu'on croisait en chemin n'avaient rien à voir."
+                "text": "La supérette donnait sur une rue toute droite qui allait d'est en ouest. \nDans un sens comme dans l'autre, on arrivait à la maison \nque Taki louait, mais la distance, le décor et ce qu'on croisait en chemin n'avaient rien à voir."
             }
         ],
         "atts": {
@@ -58,7 +58,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -81,7 +81,7 @@
             },
             {
                 "html": "style='color:#FfFffF'",
-                "text": ". À cause du relief, \nc'était un peu plus long que par l'ouest."
+                "text": ". \nÀ cause du relief, c'était un peu plus long que par l'ouest."
             }
         ],
         "atts": {
@@ -104,7 +104,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il y avait plein de boutiques, mais depuis son déménagement, Taki était bien trop \noccupée pour flâner. Elle ne prenait cette rue que par sécurité, quand elle rentrait \ntard, et toujours en vitesse : elle ne savait pas trop quels magasins on y trouvait."
+                "text": "Il y avait plein de boutiques, mais depuis son déménagement, \nTaki était bien trop occupée pour flâner. Elle ne prenait cette rue que par sécurité, quand \nelle rentrait tard, et toujours en vitesse : elle ne savait pas trop quels magasins on y trouvait."
             }
         ],
         "atts": {
@@ -112,7 +112,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -127,7 +127,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Vers l'ouest, c'était plus court, mais il fallait passer par un chantier et un "
+                "text": "Vers l'ouest, c'était plus court, mais il fallait passer par un chantier \net un "
             },
             {
                 "html": "style='color:#3aeb7a'",
@@ -135,7 +135,7 @@
             },
             {
                 "html": "style='color:#FfFffF'",
-                "text": " \npresque à l'abandon, où il n'y avait plus personne dès la tombée de la nuit. Pas \nvraiment le chemin idéal quand on rentre seule dans le noir."
+                "text": " presque à l'abandon, où il n'y avait plus personne dès \nla tombée de la nuit. Pas vraiment le chemin idéal quand on rentre seule dans le noir."
             }
         ],
         "atts": {
@@ -158,7 +158,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(D'habitude, je prends la rue marchande, il y a du monde. Mais là, je suis déjà \ncrevée... Je passe par où ?)"
+                "text": "(D'habitude, je prends la rue marchande, il y a du monde. \nMais là, je suis déjà crevée... Je passe par où ?)"
             }
         ],
         "atts": {
@@ -181,7 +181,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki avait l'impression d'entendre encore, dans sa tête, le cri de cet étrange chat noir, \net son angoisse grandissait."
+                "text": "Taki avait l'impression d'entendre encore, dans sa tête, \nle cri de cet étrange chat noir, et son angoisse grandissait."
             }
         ],
         "atts": {
@@ -227,7 +227,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Il est un peu tard... Mais je suis vraiment fatiguée, aujourd'hui, et avec ce gros sac de \nbières à porter... Allez, je prends le raccourci.)"
+                "text": "(Il est un peu tard... Mais je suis vraiment fatiguée, aujourd'hui, \net avec ce gros sac de bières à porter... Allez, je prends le raccourci.)"
             }
         ],
         "atts": {

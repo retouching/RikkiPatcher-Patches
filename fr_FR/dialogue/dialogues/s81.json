@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Celui de Tomori n'était pas encore fini, mais Taki sentait déjà plus ou moins ce \nqu'il voulait dire."
+                "text": "Celui de Tomori n'était pas encore fini, \nmais Taki sentait déjà plus ou moins ce qu'il voulait dire."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Quand la cigale a compris que sa vie touchait à sa fin, elle a mis toute son énergie à \npréparer ce qu'il fallait pour que son vœu se réalise.)"
+                "text": "(Quand la cigale a compris que sa vie touchait à sa fin, \nelle a mis toute son énergie à préparer ce qu'il fallait \npour que son vœu se réalise.)"
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Et moi, c'est quoi, mon vœu ? Le morceau que j'ai sous les yeux, ou... ?)"
+                "text": "(Et moi, c'est quoi, mon vœu ? Le morceau \nque j'ai sous les yeux, ou... ?)"
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle s'étira. Pour une fois, elle se sentait en pleine forme. Une nuit sans rêves : elle \navait retrouvé le sommeil heureux de son enfance, quand on venait de lui lire un \nconte. Dans le miroir, même ses cernes avaient l'air un peu moins marqués."
+                "text": "Elle s'étira. Pour une fois, elle se sentait en pleine forme. Une nuit sans rêves : \nelle avait retrouvé le sommeil heureux de son enfance, quand on venait de lui lire un conte. \nDans le miroir, même ses cernes avaient l'air un peu moins marqués."
             }
         ],
         "atts": {
@@ -150,7 +150,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Quand le compte à rebours arrivera à zéro... mon cœur battra sans doute zéro fois \npar seconde. »"
+                "text": "« Quand le compte à rebours arrivera à zéro... \nmon cœur battra sans doute zéro fois par seconde. »"
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle alluma son téléphone. Les messages de forum que Tomori lui avait transférés en \npleine nuit, sur des « comptes à rebours de la mort », étaient toujours là, dans leur \nconversation, et lui rappelaient cruellement :"
+                "text": "Elle alluma son téléphone. Les messages de forum que Tomori \nlui avait transférés en pleine nuit, sur des « comptes à rebours \nde la mort », étaient toujours là, dans leur conversation, et lui rappelaient cruellement :"
             }
         ],
         "atts": {
@@ -242,7 +242,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais tout le mal que ça faisait à Tomori, et cette promesse plus longue que \n« toute la vie »..."
+                "text": "Mais tout le mal que ça faisait à Tomori, \net cette promesse plus longue que « toute la vie »..."
             }
         ],
         "atts": {
@@ -349,7 +349,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle ouvrit l'un des messages, mais son regard refusait de se fixer sur l'écran."
+                "text": "Elle ouvrit l'un des messages, mais son regard refusait \nde se fixer sur l'écran."
             }
         ],
         "atts": {
@@ -395,7 +395,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Devant le miroir, où la réalité tenait à peine debout, elle commença à organiser sa journée, la \ntête dans le brouillard. Même au plus mal, il fallait continuer : contrairement à ce qu'elle avait \nraconté, la deadline n'avait pas vraiment reculé d'un jour."
+                "text": "Devant le miroir, où la réalité tenait à peine debout, elle commença \nà organiser sa journée, la tête dans le brouillard. Même au plus mal, il fallait continuer : \ncontrairement à ce qu'elle avait raconté, la deadline n'avait pas vraiment reculé d'un jour."
             }
         ],
         "atts": {

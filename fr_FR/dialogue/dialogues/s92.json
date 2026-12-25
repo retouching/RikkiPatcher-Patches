@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La poussière flottait dans une lumière trop faible. Taki plissa les yeux et fit le tour de \nla pièce du regard."
+                "text": "La poussière flottait dans une lumière trop faible. \nTaki plissa les yeux et fit le tour de la pièce du regard."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une loge tout ce qu'il y a de plus classique. Contre le mur, il restait même une partie \ndu matériel de scène : sous les housses de velours noir couvertes de poussière, on \ndevinait chaque instrument à sa forme."
+                "text": "Une loge tout ce qu'il y a de plus classique. Contre le mur, \nil restait même une partie du matériel de scène : sous les housses \nde velours noir couvertes de poussière, on devinait chaque instrument à sa forme."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ses yeux s'étaient à peu près habitués à la pénombre. Taki allait rejoindre Raana \nquand, en une fraction de seconde, une fine silhouette noire glissa devant elle et la \nprit complètement de court."
+                "text": "Ses yeux s'étaient à peu près habitués à la pénombre. \nTaki allait rejoindre Raana quand, en une fraction de seconde, \nune fine silhouette noire glissa devant elle et la prit complètement de court."
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "D'instinct, Taki se jeta en arrière et tituba sur quelques pas. Heureusement, au dernier \nmoment, sa main trouva derrière elle un appui qui lui cala solidement le bas du dos. \nL'accident fut évité de justesse."
+                "text": "D'instinct, Taki se jeta en arrière et tituba sur quelques pas. \nHeureusement, au dernier moment, sa main trouva derrière \nelle un appui qui lui cala solidement le bas du dos. L'accident fut évité de justesse."
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Malheureusement, elle venait à peine de retrouver l'équilibre quand l'« édifice » qui \nl'avait sauvée s'écroula à grand bruit et souleva dans la pièce sombre une poussière \nencore plus fine et plus dense."
+                "text": "Malheureusement, elle venait à peine de retrouver l'équilibre \nquand l'« édifice » qui l'avait sauvée s'écroula à grand bruit et souleva \ndans la pièce sombre une poussière encore plus fine et plus dense."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La jeune fille, qui adorait jouer les animaux nocturnes, s'était contentée d'observer les \nréactions de la batteuse. Elle attendit la fin de ce bruyant spectacle pour se décider \nenfin à appuyer sur l'interrupteur."
+                "text": "La jeune fille, qui adorait jouer les animaux nocturnes, \ns'était contentée d'observer les réactions de la batteuse. \nElle attendit la fin de ce bruyant spectacle pour se décider enfin à appuyer sur l'interrupteur."
             }
         ],
         "atts": {
@@ -242,7 +242,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -418,7 +418,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki examina de la tête aux pieds la jeune fille plantée devant elle avec \nson air innocent."
+                "text": "Taki examina de la tête aux pieds la jeune fille plantée devant \nelle avec son air innocent."
             }
         ],
         "atts": {
@@ -510,7 +510,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Aucun rapport avec la question : Raana montrait du doigt les livres éparpillés par \nterre, derrière Taki."
+                "text": "Aucun rapport avec la question : \nRaana montrait du doigt les livres éparpillés par terre, derrière Taki."
             }
         ],
         "atts": {
@@ -556,7 +556,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était sans doute l'un de ses rares progrès, en toutes ces années : elle comprenait \nenfin les phrases que Raana Kaname avait toujours la flemme de finir."
+                "text": "C'était sans doute l'un de ses rares progrès, en toutes ces années : \nelle comprenait enfin les phrases que Raana Kaname avait toujours la flemme de finir."
             }
         ],
         "atts": {
@@ -602,7 +602,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Kof, kof, toute cette poussière... C'est quoi, tout ça ? Partition, « Rock : l'anthologie \nanniversaire », « Jazz : morceaux choisis », partition, partition, « Virtuose de la \nguitare en cent jours », partition, livre d'images..."
+                "text": "Kof, kof, toute cette poussière... C'est quoi, tout ça ? Partition, \n« Rock : l'anthologie anniversaire », « Jazz : morceaux choisis », \npartition, partition, « Virtuose de la guitare en cent jours », partition, livre d'images..."
             }
         ],
         "atts": {
@@ -648,7 +648,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un petit livre tout mince, qui n'avait rien à faire dans ce tas de papier contaminé par \nle virus de la musique."
+                "text": "Un petit livre tout mince, qui n'avait rien à faire \ndans ce tas de papier contaminé par le virus de la musique."
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un classique national, un des tout premiers livres qu'on lit aux enfants. Presque tous \nconnaissent l'histoire par cœur."
+                "text": "Un classique national, un des tout premiers livres qu'on lit \naux enfants. Presque tous connaissent l'histoire par cœur."
             }
         ],
         "atts": {
@@ -763,7 +763,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Des passages qu'elle avait oubliés au fil des années, sans s'en rendre compte, lui \nrevinrent d'un coup. Taki resta un bon moment à fixer le titre, la tête ailleurs, sans \nremarquer que quelqu'un s'approchait d'elle à pas de velours."
+                "text": "Des passages qu'elle avait oubliés au fil des années, \nsans s'en rendre compte, lui revinrent d'un coup. Taki resta un bon moment à fixer le titre, \nla tête ailleurs, sans remarquer que quelqu'un s'approchait d'elle à pas de velours."
             }
         ],
         "atts": {
@@ -771,7 +771,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un petit cri de surprise, et l'un de ses genoux s'écrasa sur le plancher avec un \n« boum » sourd."
+                "text": "Un petit cri de surprise, et l'un de ses genoux s'écrasa sur le plancher \navec un « boum » sourd."
             }
         ],
         "atts": {
@@ -832,7 +832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana n'avait plus rien de la gamine maigrichonne d'avant : l'adolescence lui avait \nréussi. Bien accrochée au cou d'une esclave de bureau dont les forces, pour diverses \nraisons, baissaient doucement, elle pesait de presque tout son poids sur son dos."
+                "text": "Raana n'avait plus rien de la gamine maigrichonne d'avant : \nl'adolescence lui avait réussi. Bien accrochée au cou d'une esclave de bureau dont les forces, \npour diverses raisons, baissaient doucement, elle pesait de presque tout son poids sur son dos."
             }
         ],
         "atts": {
@@ -840,7 +840,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -855,7 +855,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Malgré un mal de chien au genou, Taki tendit d'abord les mains en arrière, par réflexe, pour \nretenir celle qui lui grimpait dessus. Une fois l'équilibre assuré, elle serra les dents et cria ce \nsurnom qu'elle ne lui lançait plus depuis des années, depuis le lycée :"
+                "text": "Malgré un mal de chien au genou, Taki tendit d'abord les mains en arrière, par réflexe, pour \nretenir celle qui lui grimpait dessus. Une fois l'équilibre assuré, elle \nserra les dents et cria ce surnom qu'elle ne lui lançait plus depuis des années, depuis le lycée :"
             }
         ],
         "atts": {
@@ -993,7 +993,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un long doigt pâle passa par-dessus l'épaule de Taki et se planta en plein sur la \ncouverture, encore grise de poussière malgré le coup de manche. La batteuse baissa de \nnouveau les yeux sur le livre."
+                "text": "Un long doigt pâle passa par-dessus l'épaule de Taki et se planta \nen plein sur la couverture, encore grise de poussière malgré le coup \nde manche. La batteuse baissa de nouveau les yeux sur le livre."
             }
         ],
         "atts": {
@@ -1108,7 +1108,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Devant la porte de la salle de concert, Taki s'était vite décidée. Cette fois, elle ne \nrépondit pas tout de suite."
+                "text": "Devant la porte de la salle de concert, Taki s'était vite décidée. \nCette fois, elle ne répondit pas tout de suite."
             }
         ],
         "atts": {
@@ -1131,7 +1131,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un court temps de silence. La batteuse voyait la poussière monter et retomber. Elle entendait \nla guitariste respirer, sentait son souffle chaud et humide dans son cou. Sa douleur au genou \navait comme disparu. Côté rythme, son cœur n'en faisait toujours qu'à sa tête."
+                "text": "Un court temps de silence. La batteuse voyait la poussière monter et retomber. \nElle entendait la guitariste respirer, sentait son souffle chaud et humide dans son cou. Sa \ndouleur au genou avait comme disparu. Côté rythme, son cœur n'en faisait toujours qu'à sa tête."
             }
         ],
         "atts": {
@@ -1154,7 +1154,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans cette pièce pas si petite, mais bien fermée, Taki laissa échapper un soupir \nà peine audible."
+                "text": "Dans cette pièce pas si petite, mais bien fermée, \nTaki laissa échapper un soupir à peine audible."
             }
         ],
         "atts": {
@@ -1315,7 +1315,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cet endroit, Taki l'avait espionné de loin un nombre incalculable de fois, à travers la \nporte en verre couverte d'affichettes et la grande baie vitrée en bonne partie cachée \npar l'enseigne du parking automatique."
+                "text": "Cet endroit, Taki l'avait espionné de loin un nombre incalculable \nde fois, à travers la porte en verre couverte d'affichettes \net la grande baie vitrée en bonne partie cachée par l'enseigne du parking automatique."
             }
         ],
         "atts": {
@@ -1338,7 +1338,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et maintenant, elle était à l'intérieur, avec Raana, et regardait dehors. Vu d'ici, le \nparking au soleil couchant avait l'air complètement différent."
+                "text": "Et maintenant, elle était à l'intérieur, avec Raana, \net regardait dehors. Vu d'ici, le parking au soleil couchant avait l'air complètement différent."
             }
         ],
         "atts": {
@@ -1346,7 +1346,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1361,7 +1361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La même lumière dorée qui recouvrait le béton du parking s'étalait aussi \nsous leurs pieds."
+                "text": "La même lumière dorée qui recouvrait le béton du parking s'étalait \naussi sous leurs pieds."
             }
         ],
         "atts": {
@@ -1384,7 +1384,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Par-dessus un fossé de dix ans, le soleil d'aujourd'hui tombait en plein sur un passé \ncouvert de poussière."
+                "text": "Par-dessus un fossé de dix ans, le soleil d'aujourd'hui tombait \nen plein sur un passé couvert de poussière."
             }
         ],
         "atts": {
@@ -1453,7 +1453,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sans attendre de réponse, Raana prit Taki par les épaules, la poussa de force jusqu'au \ncomptoir d'accueil, près de l'entrée, et la fit pivoter."
+                "text": "Sans attendre de réponse, Raana prit Taki par les épaules, \nla poussa de force jusqu'au comptoir d'accueil, près de l'entrée, et la fit pivoter."
             }
         ],
         "atts": {
@@ -1499,7 +1499,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki vit enfin la porte de la salle où avaient lieu les concerts. Elle était fermée, et on \nla distinguait à peine, dans son coin sombre près du couloir : le mur du guichet, qui \ndépassait, arrêtait presque tout le soleil."
+                "text": "Taki vit enfin la porte de la salle où avaient lieu les concerts. \nElle était fermée, et on la distinguait à peine, dans son coin sombre \nprès du couloir : le mur du guichet, qui dépassait, arrêtait presque tout le soleil."
             }
         ],
         "atts": {
@@ -1522,7 +1522,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une idée traversa l'esprit de Taki et, pour une fois, elle fut assez rapide pour \nl'attraper au vol. Un peu étonnée, elle se retourna vers Raana."
+                "text": "Une idée traversa l'esprit de Taki et, pour une fois, elle fut \nassez rapide pour l'attraper au vol. Un peu étonnée, elle se retourna vers Raana."
             }
         ],
         "atts": {
@@ -1637,7 +1637,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki repensa malgré elle à la vieille patronne, toujours en pleine forme, qui \ndébarquait encore de temps en temps dans d'autres salles pour regarder les concerts, \nles sourcils froncés."
+                "text": "Taki repensa malgré elle à la vieille patronne, \ntoujours en pleine forme, qui débarquait encore de temps en temps \ndans d'autres salles pour regarder les concerts, les sourcils froncés."
             }
         ],
         "atts": {
@@ -1660,7 +1660,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Même Ririko l'avait dit un jour, en douce : « La seule personne au monde capable de \nfaire une tête plus sévère que Taki, c'est sans doute la Patronne. »"
+                "text": "Même Ririko l'avait dit un jour, en douce : « La seule personne \nau monde capable de faire une tête plus sévère que Taki, \nc'est sans doute la Patronne. »"
             }
         ],
         "atts": {
@@ -1683,7 +1683,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il faut être honnête : les rares fois où Taki avait croisé la vieille dame, elle ne lui \navait presque jamais vu un air un peu doux. Même devant Raana, elle restait la \ngrande figure du milieu avant d'être une grand-mère."
+                "text": "Il faut être honnête : les rares fois où Taki avait croisé la vieille \ndame, elle ne lui avait presque jamais vu un air un peu doux. Même \ndevant Raana, elle restait la grande figure du milieu avant d'être une grand-mère."
             }
         ],
         "atts": {
@@ -1706,7 +1706,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki se demandait même parfois si le côté « zéro mot, zéro émotion, zéro expression » \nde Raana ne venait pas aussi de là : elle avait été élevée, depuis toute petite, par une \ngrand-mère pareille."
+                "text": "Taki se demandait même parfois si le côté « zéro mot, \nzéro émotion, zéro expression » de Raana ne venait pas aussi de là : \nelle avait été élevée, depuis toute petite, par une grand-mère pareille."
             }
         ],
         "atts": {
@@ -1729,7 +1729,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le souvenir aurait dû déborder de tendresse. Mais avec le ton et l'expression de \nRaana, n'importe qui aurait trouvé ce récit un peu plat. Même maintenant, Taki avait \ndu mal à imaginer cette scène entre ces deux-là, la grand-mère et la petite-fille."
+                "text": "Le souvenir aurait dû déborder de tendresse. Mais avec le ton et \nl'expression de Raana, n'importe qui aurait trouvé ce récit un peu plat. Même maintenant, Taki \navait du mal à imaginer cette scène entre ces deux-là, la grand-mère et la petite-fille."
             }
         ],
         "atts": {
@@ -1737,7 +1737,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1752,7 +1752,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cela dit, une madame Tsuzuki qui lit des livres d'images à Raana Kaname, et pas \n« Mon premier solfège », ça n'avait vraiment rien d'extraordinaire à côté de ce qui \narrivait à Taki ces derniers temps."
+                "text": "Cela dit, une madame Tsuzuki qui lit des livres d'images \nà Raana Kaname, et pas « Mon premier solfège », \nça n'avait vraiment rien d'extraordinaire à côté de ce qui arrivait à Taki ces derniers temps."
             }
         ],
         "atts": {
@@ -1760,7 +1760,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1844,7 +1844,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais à côté d'elle, la guitariste était à bout de patience. Elle se laissa tomber sur Taki \nde tout son long, et la batteuse, déséquilibrée, s'écroula dans le canapé moelleux."
+                "text": "Mais à côté d'elle, la guitariste était à bout de patience. \nElle se laissa tomber sur Taki de tout son long, et la batteuse, \ndéséquilibrée, s'écroula dans le canapé moelleux."
             }
         ],
         "atts": {
@@ -1913,7 +1913,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki se dépêcha d'attraper par la peau du cou le chat qui comptait faire son nid sur \nelle et le poussa sur le côté. Mais le canapé, trop mou, s'enfonçait au milieu, et la \ngravité les colla l'une contre l'autre, bien serrées."
+                "text": "Taki se dépêcha d'attraper par la peau du cou le chat qui comptait \nfaire son nid sur elle et le poussa sur le côté. Mais le canapé, trop \nmou, s'enfonçait au milieu, et la gravité les colla l'une contre l'autre, bien serrées."
             }
         ],
         "atts": {
@@ -1982,7 +1982,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki n'avait pas encore l'âge de raconter des histoires aux plus jeunes. Après une \nlongue hésitation, elle se rabattit sur un souvenir très lointain et imita la voix que \nprenait sa sœur pour lui lire des livres, quand elle était toute petite."
+                "text": "Taki n'avait pas encore l'âge de raconter des histoires \naux plus jeunes. Après une longue hésitation, elle se rabattit sur un souvenir très lointain \net imita la voix que prenait sa sœur pour lui lire des livres, quand elle était toute petite."
             }
         ],
         "atts": {
@@ -1990,7 +1990,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -2197,7 +2197,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki tourna la page à grand bruit, secoua le livre et toussa deux fois, histoire de \nrappeler à son public laquelle des deux était censée lire."
+                "text": "Taki tourna la page à grand bruit, secoua le livre et toussa deux fois, \nhistoire de rappeler à son public laquelle des deux était censée lire."
             }
         ],
         "atts": {
@@ -2243,7 +2243,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raté : cette fois, c'était encore pire. Elle avait à peine sorti une syllabe que la tête \ncalée contre son épaule récitait déjà toute la phrase."
+                "text": "Raté : cette fois, c'était encore pire. Elle avait à peine \nsorti une syllabe que la tête calée contre son épaule récitait déjà toute la phrase."
             }
         ],
         "atts": {
@@ -2335,7 +2335,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette histoire, depuis qu'on est petites, elle nous sort par les oreilles ! Tu veux que je \nla rende intéressante comment, au juste ? Avec de la musique en direct ?"
+                "text": "Cette histoire, depuis qu'on est petites, elle nous sort \npar les oreilles ! Tu veux que je la rende intéressante comment, \nau juste ? Avec de la musique en direct ?"
             }
         ],
         "atts": {
@@ -2496,7 +2496,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Chiche ! Faut pas me sous-estimer : l'autre jour, quand Tomori écrivait l'histoire de \nson nouveau livre d'images, j'ai donné un coup de main, moi aussi !"
+                "text": "Chiche ! Faut pas me sous-estimer : l'autre jour, \nquand Tomori écrivait l'histoire de son nouveau livre d'images, \nj'ai donné un coup de main, moi aussi !"
             }
         ],
         "atts": {
@@ -2588,7 +2588,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les yeux fixés sur la page, Taki resta un long moment la tête vide. À force, elle \ncommençait à voir les lettres en double. C'est là qu'elle repensa au chat noir qui, \ndepuis des jours, apparaissait et disparaissait autour d'elle."
+                "text": "Les yeux fixés sur la page, Taki resta un long moment la tête vide. \nÀ force, elle commençait à voir les lettres en double. C'est là \nqu'elle repensa au chat noir qui, depuis des jours, apparaissait et disparaissait autour d'elle."
             }
         ],
         "atts": {
@@ -2596,7 +2596,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -2611,7 +2611,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Petit à petit, les lettres superposées se mirent à ressembler à des chats noirs entassés les uns \nsur les autres. Chacun prenait une pose différente, et tous gigotaient sans arrêt devant elle. Elle \ncroyait même entendre des « miaou », tout bas, au creux de son oreille."
+                "text": "Petit à petit, les lettres superposées se mirent à ressembler à des chats noirs entassés les uns \nsur les autres. Chacun prenait une pose différente, et tous gigotaient sans arrêt devant elle. \nElle croyait même entendre des « miaou », tout bas, au creux de son oreille."
             }
         ],
         "atts": {
@@ -2726,7 +2726,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Chaque fois, il est mort sans trop savoir où il en était, sans avoir trouvé le \nsens de la vie."
+                "text": "Chaque fois, il est mort sans trop savoir où il en était, \nsans avoir trouvé le sens de la vie."
             }
         ],
         "atts": {
@@ -2841,7 +2841,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un jour, le chat aperçut de nouveau la Mort. C'était bien elle, il en était certain : il \nétait déjà mort un million de fois."
+                "text": "Un jour, le chat aperçut de nouveau la Mort. C'était bien elle, \nil en était certain : il était déjà mort un million de fois."
             }
         ],
         "atts": {
@@ -2910,7 +2910,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La Mort des chats n'avait ni faux ni cape. À part son poil, si luisant qu'il attirait l'œil, \nrien ne la distinguait de n'importe quel chat noir du monde."
+                "text": "La Mort des chats n'avait ni faux ni cape. À part son poil, si luisant \nqu'il attirait l'œil, rien ne la distinguait de n'importe quel chat noir du monde."
             }
         ],
         "atts": {
@@ -2979,7 +2979,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Et alors ? dit le chat qui était mort un million de fois. Je suis déjà mort un \nmillion de fois. »"
+                "text": "« Et alors ? dit le chat qui était mort un million de fois. \nJe suis déjà mort un million de fois. »"
             }
         ],
         "atts": {
@@ -3140,7 +3140,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat se faisait beaucoup de souci : il avait encore tant de choses à finir, tant de \nbuts à atteindre. Et il n'avait toujours pas trouvé le sens de la vie."
+                "text": "Le chat se faisait beaucoup de souci : il avait encore tant de choses \nà finir, tant de buts à atteindre. Et il n'avait toujours pas trouvé le sens de la vie."
             }
         ],
         "atts": {
@@ -3278,7 +3278,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Alors il choisit de ne plus se faire de souci pour lui-même et de regarder de nouveau \nle monde autour de lui."
+                "text": "Alors il choisit de ne plus se faire de souci pour lui-même \net de regarder de nouveau le monde autour de lui."
             }
         ],
         "atts": {
@@ -3370,7 +3370,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur ce point, la conteuse n'avait pour l'instant aucun élément de réponse."
+                "text": "Sur ce point, la conteuse n'avait pour l'instant \naucun élément de réponse."
             }
         ],
         "atts": {
@@ -3393,7 +3393,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À court d'idées, Taki se tourna vers Raana, embêtée, et la trouva complètement \ncaptivée par l'histoire : elle lui serrait le bras sans vouloir le lâcher, les yeux brillants \nd'une impatience à vous clouer sur place."
+                "text": "À court d'idées, Taki se tourna vers Raana, embêtée, et la trouva \ncomplètement captivée par l'histoire : elle lui serrait le bras \nsans vouloir le lâcher, les yeux brillants d'une impatience à vous clouer sur place."
             }
         ],
         "atts": {
@@ -3462,7 +3462,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat blanc vivait dans un parking. Il n'avait rien à faire de ses journées, à part \nbâiller au soleil."
+                "text": "Le chat blanc vivait dans un parking. \nIl n'avait rien à faire de ses journées, à part bâiller au soleil."
             }
         ],
         "atts": {
@@ -3485,7 +3485,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand il vit ce chat noir aux moustaches et aux oreilles en berne, le chat blanc lui \ndonna la moitié de son parking, et ils se prélassèrent ensemble au soleil tout chaud."
+                "text": "Quand il vit ce chat noir aux moustaches et aux oreilles en berne, \nle chat blanc lui donna la moitié de son parking, \net ils se prélassèrent ensemble au soleil tout chaud."
             }
         ],
         "atts": {
@@ -3554,7 +3554,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki leva la tête et regarda dehors, à travers la vitre. Le ciel était maintenant tout \norange. Moelleux comme le jaune d'un œuf mollet, le soleil avait encore baissé \ndepuis leur arrivée."
+                "text": "Taki leva la tête et regarda dehors, à travers la vitre. \nLe ciel était maintenant tout orange. Moelleux comme le jaune \nd'un œuf mollet, le soleil avait encore baissé depuis leur arrivée."
             }
         ],
         "atts": {
@@ -3577,7 +3577,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle comprit soudain à quel point Raana avait bien choisi l'endroit : à cette heure-là, \nplus de la moitié du hall était déjà plongée dans l'ombre, mais ici, on était encore sur \nle territoire du soleil couchant."
+                "text": "Elle comprit soudain à quel point Raana avait bien choisi l'endroit : \nà cette heure-là, plus de la moitié du hall était déjà plongée \ndans l'ombre, mais ici, on était encore sur le territoire du soleil couchant."
             }
         ],
         "atts": {
@@ -3623,7 +3623,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un peu comme le chat noir, qui était mort un million de fois, le chat blanc, lui, avait \nerré un million de fois."
+                "text": "Un peu comme le chat noir, qui était mort un million de fois, \nle chat blanc, lui, avait erré un million de fois."
             }
         ],
         "atts": {
@@ -3784,7 +3784,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais le chat blanc répondit qu'ici, il y avait un chien, une renarde, et une petite fille \nqui venait chanter tous les jours."
+                "text": "Mais le chat blanc répondit qu'ici, il y avait un chien, une renarde, \net une petite fille qui venait chanter tous les jours."
             }
         ],
         "atts": {
@@ -3807,7 +3807,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Autour de moi, tout le monde fait la même chose chaque jour. Ce n'est pas ça, \nune maison ? »"
+                "text": "« Autour de moi, tout le monde fait la même chose chaque jour. \nCe n'est pas ça, une maison ? »"
             }
         ],
         "atts": {
@@ -3830,7 +3830,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat noir réfléchit. À ce compte-là, des deux, c'était plutôt lui qui n'avait \npas de maison."
+                "text": "Le chat noir réfléchit. À ce compte-là, des deux, \nc'était plutôt lui qui n'avait pas de maison."
             }
         ],
         "atts": {
@@ -3922,7 +3922,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat noir se dit que le sens de la vie, c'était peut-être d'avoir une maison. Et que \npeut-être... mourir comme ça, ce ne serait pas si mal."
+                "text": "Le chat noir se dit que le sens de la vie, c'était peut-être \nd'avoir une maison. Et que peut-être... mourir comme ça, ce ne serait pas si mal."
             }
         ],
         "atts": {
@@ -4014,7 +4014,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La Mort des chats annonça au chat noir qu'elle viendrait bientôt lui prendre la vie. \nEt le malheur qu'elle apportait avec elle retomba aussi sur le parking, qu'on \nmenaça de démolir."
+                "text": "La Mort des chats annonça au chat noir \nqu'elle viendrait bientôt lui prendre la vie. Et le malheur \nqu'elle apportait avec elle retomba aussi sur le parking, qu'on menaça de démolir."
             }
         ],
         "atts": {
@@ -4037,7 +4037,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat noir ne voulait pas qu'on s'inquiète pour lui. Il décida d'attendre que tout le \nmonde soit parti, puis de mourir en cachette."
+                "text": "Le chat noir ne voulait pas qu'on s'inquiète pour lui. \nIl décida d'attendre que tout le monde soit parti, puis de mourir en cachette."
             }
         ],
         "atts": {
@@ -4060,7 +4060,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Peu à peu, le petit chien, la petite renarde et la petite fille se mirent à partir plus tôt \net à rentrer plus tard : tous trois cherchaient un nouvel abri pour tout le monde."
+                "text": "Peu à peu, le petit chien, la petite renarde \net la petite fille se mirent à partir plus tôt et à rentrer plus tard : \ntous trois cherchaient un nouvel abri pour tout le monde."
             }
         ],
         "atts": {
@@ -4106,7 +4106,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il avait erré trop longtemps. Maintenant qu'il avait enfin trouvé une maison, il ne \nvoulait plus errer."
+                "text": "Il avait erré trop longtemps. Maintenant qu'il avait enfin trouvé \nune maison, il ne voulait plus errer."
             }
         ],
         "atts": {
@@ -4129,7 +4129,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Alors le chat blanc sema la pagaille : il effrayait les ouvriers avec ses farces, il jouait \nles blessés et les malades pour apitoyer les passants."
+                "text": "Alors le chat blanc sema la pagaille : il effrayait les ouvriers \navec ses farces, il jouait les blessés et les malades pour apitoyer les passants."
             }
         ],
         "atts": {
@@ -4198,7 +4198,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Puis des gens découvrirent ce chat blanc : il avait un don, et il était malin. Une \nassociation de protection des animaux voulait l'aider, et on ne comptait plus ceux qui \nattendaient de l'adopter."
+                "text": "Puis des gens découvrirent ce chat blanc : il avait un don, \net il était malin. Une association de protection des animaux voulait \nl'aider, et on ne comptait plus ceux qui attendaient de l'adopter."
             }
         ],
         "atts": {
@@ -4221,7 +4221,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Va, dit le chat noir. Tu peux avoir une nouvelle maison, maintenant. »"
+                "text": "« Va, dit le chat noir. Tu peux avoir une nouvelle \nmaison, maintenant. »"
             }
         ],
         "atts": {
@@ -4336,7 +4336,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ses yeux n'étaient pas de la même couleur, mais ils étaient maintenant aussi humides \nl'un que l'autre."
+                "text": "Ses yeux n'étaient pas de la même couleur, \nmais ils étaient maintenant aussi humides l'un que l'autre."
             }
         ],
         "atts": {
@@ -4497,7 +4497,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana, ton mémoire, ton devoir de composition... c'est vraiment que t'y arrives pas ?"
+                "text": "Raana, ton mémoire, ton devoir de composition... \nc'est vraiment que t'y arrives pas ?"
             }
         ],
         "atts": {
@@ -4589,7 +4589,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une seconde plus tôt, elle était encore collée à Taki. Et la voilà déjà sous le comptoir \nd'accueil, le corps presque entier dans le placard, en train de chercher quelque chose."
+                "text": "Une seconde plus tôt, elle était encore collée à Taki. Et la voilà déjà \nsous le comptoir d'accueil, le corps presque entier dans le placard, \nen train de chercher quelque chose."
             }
         ],
         "atts": {
@@ -4612,7 +4612,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki posa le livre d'images sur le canapé, se leva et regarda, amusée, la guitariste solo \nde leur groupe."
+                "text": "Taki posa le livre d'images sur le canapé, se leva et regarda, amusée, \nla guitariste solo de leur groupe."
             }
         ],
         "atts": {
@@ -4635,7 +4635,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Celle qu'elle avait traitée de chat errant pendant des années faisait le dos rond, \ncomme un vrai chat, et fouillait dans ses trésors cachés."
+                "text": "Celle qu'elle avait traitée de chat errant pendant des années faisait \nle dos rond, comme un vrai chat, et fouillait dans ses trésors cachés."
             }
         ],
         "atts": {
@@ -4658,7 +4658,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une pile de partitions de guitare. Une grosse boîte de médiators au logo de SPACE, comme \nceux de Raana. Un petit sapin de Noël vert, long comme l'avant-bras, aux clochettes toutes \ndécolorées. Taki soupçonnait Raana de l'avoir gardé juste pour sa couleur matcha."
+                "text": "Une pile de partitions de guitare. Une grosse boîte de médiators au logo de SPACE, comme \nceux de Raana. Un petit sapin de Noël vert, long comme l'avant-bras, aux clochettes \ntoutes décolorées. Taki soupçonnait Raana de l'avoir gardé juste pour sa couleur matcha."
             }
         ],
         "atts": {
@@ -4704,7 +4704,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ce qui valait le plus cher, c'étaient sans doute les billets d'entrée et les affiches. Taki y \nrepéra plein d'autographes de musiciennes dont les groupes étaient devenus des piliers du \nmétier. Apparemment, elles avaient toutes donné pas mal de petits concerts ici."
+                "text": "Mais ce qui valait le plus cher, c'étaient sans doute les billets d'entrée et les affiches. Taki \ny repéra plein d'autographes de musiciennes dont les groupes étaient devenus des piliers \ndu métier. Apparemment, elles avaient toutes donné pas mal de petits concerts ici."
             }
         ],
         "atts": {
@@ -4727,7 +4727,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Malheureusement, c'était visiblement le cadet des soucis de leur propriétaire : et hop, \nle grand classeur où ils étaient rangés vola tout entier hors du placard."
+                "text": "Malheureusement, c'était visiblement le cadet des soucis de leur propriétaire : \net hop, le grand classeur où ils étaient rangés vola tout entier hors du placard."
             }
         ],
         "atts": {
@@ -4750,7 +4750,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout en révisant dans sa tête le prix du « trésor du méchant chat », Taki toqua \nsur le comptoir."
+                "text": "Tout en révisant dans sa tête le prix du « trésor du méchant chat », \nTaki toqua sur le comptoir."
             }
         ],
         "atts": {
@@ -4773,7 +4773,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au bout d'un moment, Raana trouva enfin ce qu'elle voulait. Elle traîna hors de l'accueil un sac \nde jute un peu trop grand pour elle, le posa dans l'angle du mur, à côté du guichet, là où il y \navait encore du soleil, puis s'accroupit tout de suite pour l'ouvrir."
+                "text": "Au bout d'un moment, Raana trouva enfin ce qu'elle voulait. Elle \ntraîna hors de l'accueil un sac de jute un peu trop grand pour elle, le posa dans l'angle du mur, \nà côté du guichet, là où il y avait encore du soleil, puis s'accroupit tout de suite pour l'ouvrir."
             }
         ],
         "atts": {
@@ -4888,7 +4888,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana poussa derrière elle une boîte pas très grande, qui glissa sur le sol \njusqu'aux pieds de Taki."
+                "text": "Raana poussa derrière elle une boîte pas très grande, \nqui glissa sur le sol jusqu'aux pieds de Taki."
             }
         ],
         "atts": {
@@ -4980,7 +4980,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki n'avait plus la tête à discuter. Elle retourna la petite caisse, plate comme une boîte à \npizza, attrapa une serviette de concert dans le tas de « trésors » et, très concentrée, \ndépoussiéra le vieil instrument avant de lui faire passer une visite médicale."
+                "text": "Taki n'avait plus la tête à discuter. Elle retourna la petite caisse, \nplate comme une boîte à pizza, attrapa une serviette de concert dans le tas de « trésors » \net, très concentrée, dépoussiéra le vieil instrument avant de lui faire passer une visite médicale."
             }
         ],
         "atts": {
@@ -5003,7 +5003,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le bois n'a pas moisi, la caisse est encore solide, les cordes n'ont rien... Même le \nvernis est superbe. Un peu d'usure dessus et aux coins, c'est tout..."
+                "text": "Le bois n'a pas moisi, la caisse est encore solide, \nles cordes n'ont rien... Même le vernis est superbe. \nUn peu d'usure dessus et aux coins, c'est tout..."
             }
         ],
         "atts": {
@@ -5026,7 +5026,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mmh, mmh, mmh, et il sonne bien, en plus. Un petit réglage, et il est de nouveau bon \npour le service."
+                "text": "Mmh, mmh, mmh, et il sonne bien, en plus. Un petit réglage, \net il est de nouveau bon pour le service."
             }
         ],
         "atts": {
@@ -5072,7 +5072,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Des gens laissaient leurs instruments ici. Quand Mamie a décidé de fermer SPACE, y \nen a pas mal que personne est venu récupérer."
+                "text": "Des gens laissaient leurs instruments ici. Quand Mamie a décidé \nde fermer SPACE, y en a pas mal que personne est venu récupérer."
             }
         ],
         "atts": {
@@ -5095,7 +5095,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pour une musicienne, l'instrument, c'est le plus important. Quand elle a un groupe, les \nconcerts aussi, c'est le plus important."
+                "text": "Pour une musicienne, l'instrument, c'est le plus important. \nQuand elle a un groupe, les concerts aussi, c'est le plus important."
             }
         ],
         "atts": {
@@ -5141,7 +5141,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Alors je me dis que les propriétaires de ces instruments, eux aussi, ils voyaient \npeut-être SPACE comme leur dernier foyer."
+                "text": "Alors je me dis que les propriétaires de ces instruments, eux aussi, \nils voyaient peut-être SPACE comme leur dernier foyer."
             }
         ],
         "atts": {
@@ -5187,7 +5187,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La batteuse n'avait pas connu SPACE à sa grande époque, mais tous ceux qui avaient \nun jour voulu rejoindre ou monter un groupe connaissaient forcément la légende."
+                "text": "La batteuse n'avait pas connu SPACE à sa grande époque, \nmais tous ceux qui avaient un jour voulu rejoindre \nou monter un groupe connaissaient forcément la légende."
             }
         ],
         "atts": {
@@ -5279,7 +5279,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si t'arrivais à sortir autant de mots d'un coup pour ton mémoire, t'aurais plus aucun \nsouci à te faire pour la longueur."
+                "text": "Si t'arrivais à sortir autant de mots d'un coup pour ton mémoire, \nt'aurais plus aucun souci à te faire pour la longueur."
             }
         ],
         "atts": {

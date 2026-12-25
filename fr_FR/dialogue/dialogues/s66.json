@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur la table de chevet, il y avait le cadeau que Taki avait failli oublier. Elle sortit la \nboîte du sac en papier. À l'intérieur, un casque de monitoring, de la marque qu'elle \nutilisait toujours."
+                "text": "Sur la table de chevet, il y avait le cadeau \nque Taki avait failli oublier. Elle sortit la boîte du sac en papier. \nÀ l'intérieur, un casque de monitoring, de la marque qu'elle utilisait toujours."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle hésita un instant, remit le casque dans sa boîte et la rangea \nprécieusement dans le tiroir."
+                "text": "Elle hésita un instant, remit le casque dans sa boîte \net la rangea précieusement dans le tiroir."
             }
         ],
         "atts": {

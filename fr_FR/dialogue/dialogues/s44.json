@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Loin de Tokyo et de son agitation, la route silencieuse donnait une impression de \nsolitude qui faisait du bien."
+                "text": "Loin de Tokyo et de son agitation, la route silencieuse donnait \nune impression de solitude qui faisait du bien."
             }
         ],
         "atts": {
@@ -349,7 +349,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Non, vraiment, sans ce froid, sans cette petite douleur qui me rentre dans le corps, \nça n'irait pas.)"
+                "text": "(Non, vraiment, sans ce froid, sans cette petite douleur qui me rentre \ndans le corps, ça n'irait pas.)"
             }
         ],
         "atts": {
@@ -510,7 +510,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La moto lancée à pleine vitesse, la conductrice et ses cheveux qui volaient derrière \nelle, le ciel de plus en plus sombre mais toujours aussi immense, et ce vent solitaire \ndont les rafales rugissantes composaient une berceuse."
+                "text": "La moto lancée à pleine vitesse, la conductrice et ses cheveux qui \nvolaient derrière elle, le ciel de plus en plus sombre mais toujours \naussi immense, et ce vent solitaire dont les rafales rugissantes composaient une berceuse."
             }
         ],
         "atts": {
@@ -518,7 +518,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Je m'en doutais un peu. On roule depuis un bon moment, quand même."
+                "text": "... Je m'en doutais un peu. \nOn roule depuis un bon moment, quand même."
             }
         ],
         "atts": {
@@ -763,7 +763,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si je te le dis directement, ça risque de gâcher un moment rare, parce que c'est une \nréponse très banale."
+                "text": "Si je te le dis directement, ça risque de gâcher un moment rare, \nparce que c'est une réponse très banale."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Et tu crois, Umiri, que je vais râler « quel intérêt d'aller là-bas ? » quand je \nverrai la réponse ?"
+                "text": "... Et tu crois, Umiri, que je vais râler « quel intérêt d'aller là-bas ? » \nquand je verrai la réponse ?"
             }
         ],
         "atts": {

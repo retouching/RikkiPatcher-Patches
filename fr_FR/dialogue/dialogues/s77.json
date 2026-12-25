@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand elle ouvrit la porte de la salle de bains, elle retrouva une sensation qu'elle connaissait \ntrop bien : cet écart de température anormal. On se serait cru dans une serre fermée depuis \nlongtemps, et cette chaleur étouffante n'arrangeait pas son malaise."
+                "text": "Quand elle ouvrit la porte de la salle de bains, elle retrouva une sensation qu'elle connaissait \ntrop bien : cet écart de température anormal. On se serait cru dans \nune serre fermée depuis longtemps, et cette chaleur étouffante n'arrangeait pas son malaise."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle ne se voyait pas atteindre la poignée de la fenêtre d'aération : les deux premiers \ngestes lui avaient déjà pris presque toutes ses forces."
+                "text": "Elle ne se voyait pas atteindre la poignée de la fenêtre d'aération : \nles deux premiers gestes lui avaient déjà pris presque toutes ses forces."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ses jambes tremblaient comme des feuilles et la portaient à peine. Elle n'eut pas \nd'autre choix que de s'affaler à moitié sur le lave-linge, près de la porte."
+                "text": "Ses jambes tremblaient comme des feuilles et la portaient à peine. \nElle n'eut pas d'autre choix que de s'affaler à moitié sur le lave-linge, près de la porte."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle était tellement désespérée qu'elle avait presque envie de rire. La dernière fois, \nelle était restée évanouie jusque tard dans la nuit. Et cette fois ? Tomori mettrait \ncombien de temps à démonter la porte et à trouver Taki par terre, inconsciente ?"
+                "text": "Elle était tellement désespérée qu'elle avait presque envie de rire. \nLa dernière fois, elle était restée évanouie jusque tard dans la nuit. Et cette fois ? Tomori \nmettrait combien de temps à démonter la porte et à trouver Taki par terre, inconsciente ?"
             }
         ],
         "atts": {
@@ -150,7 +150,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans sa tête, le dernier fil encore tendu cassa. Taki Shiina regarda une dernière \nfois le temps affiché dans le miroir, puis glissa par terre. Son dos cogna le sol avec \nun bruit sourd."
+                "text": "Dans sa tête, le dernier fil encore tendu cassa. \nTaki Shiina regarda une dernière fois le temps affiché dans le miroir, \npuis glissa par terre. Son dos cogna le sol avec un bruit sourd."
             }
         ],
         "atts": {
@@ -257,7 +257,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais Taki n'était plus aussi calme que dans le premier rêve, où elle regardait toute sa \nvie se jeter lentement dans la mer."
+                "text": "Mais Taki n'était plus aussi calme que dans le premier rêve, \noù elle regardait toute sa vie se jeter lentement dans la mer."
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ses pensées affolées couraient dans tous les sens sans trouver la sortie. À force de \ntourner en rond, son angoisse remuait l'océan entier."
+                "text": "Ses pensées affolées couraient dans tous les sens \nsans trouver la sortie. À force de tourner en rond, son angoisse remuait l'océan entier."
             }
         ],
         "atts": {
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un tourbillon se forma, fait de panique et de colère. Plus l'attente durait, plus il se \ncomprimait et se resserrait, toujours plus étroit, toujours plus profond."
+                "text": "Un tourbillon se forma, fait de panique et de colère. \nPlus l'attente durait, plus il se comprimait et se resserrait, \ntoujours plus étroit, toujours plus profond."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On aurait dit une plaie, comme si quelqu'un avait transpercé la mer avec une pointe. \nEt le tourbillon rétrécit encore, jusqu'à devenir un cercle parfait."
+                "text": "On aurait dit une plaie, comme si quelqu'un avait transpercé la mer \navec une pointe. Et le tourbillon rétrécit encore, jusqu'à devenir un cercle parfait."
             }
         ],
         "atts": {
@@ -443,7 +443,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La gemme couleur d'ambre disparut avec le tourbillon. Taki, qui voyait tout depuis le \nciel, tomba à l'eau, et cette humidité sur sa peau lui mit les nerfs à vif."
+                "text": "La gemme couleur d'ambre disparut avec le tourbillon. \nTaki, qui voyait tout depuis le ciel, tomba à l'eau, \net cette humidité sur sa peau lui mit les nerfs à vif."
             }
         ],
         "atts": {
@@ -466,7 +466,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les images, les émotions : dans ce rêve, tout était plus net que dans le précédent. Et \nla raison sautait aux yeux."
+                "text": "Les images, les émotions : dans ce rêve, tout était plus net \nque dans le précédent. Et la raison sautait aux yeux."
             }
         ],
         "atts": {
@@ -512,7 +512,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Résignée, elle hurla. Sa gorge vibrait, mais aucun son n'en sortait. À la place, la sirène \nd'un énorme paquebot retentit dans son dos, comme si sa trachée, entre ses poumons \net ses cordes vocales, était elle-même une sirène pleine de vapeur."
+                "text": "Résignée, elle hurla. Sa gorge vibrait, mais aucun son n'en sortait. \nÀ la place, la sirène d'un énorme paquebot retentit dans son dos, comme si sa trachée, \nentre ses poumons et ses cordes vocales, était elle-même une sirène pleine de vapeur."
             }
         ],
         "atts": {
@@ -535,7 +535,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Son cri s'arrêta en même temps que ce bruit à rendre sourd. Au milieu de l'eau, elle \nse retourna : l'ombre énorme du paquebot remplissait tout son champ de vision et, à \nl'avant, une tache semblait un peu plus noire que le reste."
+                "text": "Son cri s'arrêta en même temps que ce bruit à rendre sourd. Au milieu de l'eau, \nelle se retourna : l'ombre énorme du paquebot remplissait \ntout son champ de vision et, à l'avant, une tache semblait un peu plus noire que le reste."
             }
         ],
         "atts": {
@@ -543,7 +543,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -604,7 +604,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le paquebot démarra. Son grondement se mélangeait au gargouillis de l'eau dans les \noreilles de Taki, et les vagues la plaquèrent sous la surface. Elle sombrait, revenait à \nelle, sombrait encore, quand elle heurta quelque chose de dur."
+                "text": "Le paquebot démarra. Son grondement se mélangeait au gargouillis \nde l'eau dans les oreilles de Taki, et les vagues la plaquèrent sous la surface. \nElle sombrait, revenait à elle, sombrait encore, quand elle heurta quelque chose de dur."
             }
         ],
         "atts": {
@@ -673,7 +673,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se redressa avec difficulté et s'obligea à fixer ces chiffres qu'elle aurait voulu ne \nplus jamais voir : les minutes avaient baissé de 3."
+                "text": "Elle se redressa avec difficulté et s'obligea à fixer ces chiffres \nqu'elle aurait voulu ne plus jamais voir : les minutes avaient baissé de 3."
             }
         ],
         "atts": {
@@ -719,7 +719,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle tourna la tête. Dans un silence irréel, la porte de la salle de bains tremblait de \ntoute sa carcasse, et la poignée ronde, verrouillée, tournait péniblement. Quelqu'un \nessayait d'ouvrir."
+                "text": "Elle tourna la tête. Dans un silence irréel, \nla porte de la salle de bains tremblait de toute sa carcasse, \net la poignée ronde, verrouillée, tournait péniblement. Quelqu'un essayait d'ouvrir."
             }
         ],
         "atts": {
@@ -742,7 +742,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce fut comme une décharge électrique. Elle comprit ce qu'étaient, dans son rêve, ce \ncercle parfait à la surface de la mer et cette touche d'ambre au fond du petit trou."
+                "text": "Ce fut comme une décharge électrique. Elle comprit ce qu'étaient, \ndans son rêve, ce cercle parfait à la surface de la mer \net cette touche d'ambre au fond du petit trou."
             }
         ],
         "atts": {
@@ -811,7 +811,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Presque tout de suite, elle se rendit compte que la situation était grave. Tomori avait \nremarqué qu'il venait de se passer quelque chose, sans savoir quoi. Et Taki avait \nencore dans les oreilles les vagues de sa noyade : ça bourdonnait, elle n'entendait rien."
+                "text": "Presque tout de suite, elle se rendit compte que la situation était grave. Tomori avait remarqué \nqu'il venait de se passer quelque chose, sans savoir quoi. Et Taki \navait encore dans les oreilles les vagues de sa noyade : ça bourdonnait, elle n'entendait rien."
             }
         ],
         "atts": {
@@ -819,7 +819,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -857,7 +857,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ces maudits évanouissements n'arrêtaient pas de la pousser en avant. Le premier \nl'avait mise au pied du mur, avec dix jours devant elle et pas un de plus, et l'avait \nforcée à bouger, à essayer de faire quelque chose."
+                "text": "Ces maudits évanouissements n'arrêtaient pas de la pousser en avant. \nLe premier l'avait mise au pied du mur, avec dix jours devant \nelle et pas un de plus, et l'avait forcée à bouger, à essayer de faire quelque chose."
             }
         ],
         "atts": {
@@ -880,7 +880,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et voilà qu'elle se retrouvait encore poussée au bord du vide, obligée de donner \nl'explication qu'elle avait décidé de garder pour elle."
+                "text": "Et voilà qu'elle se retrouvait encore poussée au bord du vide, \nobligée de donner l'explication qu'elle avait décidé de garder pour elle."
             }
         ],
         "atts": {
@@ -903,7 +903,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Comment je fais pour le cacher à Tomori ? Je ne vais même pas entendre ce qu'elle \nme demande...)"
+                "text": "(Comment je fais pour le cacher à Tomori ? \nJe ne vais même pas entendre ce qu'elle me demande...)"
             }
         ],
         "atts": {
@@ -949,7 +949,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le visage de Tomori, au bord des larmes, lui apparut. Taki Shiina eut un violent \npincement au cœur."
+                "text": "Le visage de Tomori, au bord des larmes, lui apparut. \nTaki Shiina eut un violent pincement au cœur."
             }
         ],
         "atts": {
@@ -995,7 +995,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La porte trembla encore. La voix de Tomori lui parvint vaguement : elle devinait \nl'intonation, mais ne distinguait pas un seul mot."
+                "text": "La porte trembla encore. La voix de Tomori lui parvint vaguement : \nelle devinait l'intonation, mais ne distinguait pas un seul mot."
             }
         ],
         "atts": {
@@ -1018,7 +1018,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je ne peux pas attendre que mes oreilles se remettent complètement. Plus je traîne, \nplus Tomori va s'affoler.)"
+                "text": "(Je ne peux pas attendre que mes oreilles se remettent complètement. \nPlus je traîne, plus Tomori va s'affoler.)"
             }
         ],
         "atts": {
@@ -1279,7 +1279,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, impossible d'avoir une \nconversation normale avec Tomori.)"
+                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, \nimpossible d'avoir une conversation normale avec Tomori.)"
             }
         ],
         "atts": {
@@ -1325,7 +1325,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle poussa un profond soupir et déverrouilla la porte. Le visage qui apparut devant \nTomori était défait, épuisé par la tension."
+                "text": "Elle poussa un profond soupir et déverrouilla la porte. \nLe visage qui apparut devant Tomori était défait, épuisé par la tension."
             }
         ],
         "atts": {
@@ -1371,7 +1371,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Même si ma mort est déjà écrite... mes derniers jours ne doivent pas tuer \nTomori à petit feu.)"
+                "text": "(Même si ma mort est déjà écrite... \nmes derniers jours ne doivent pas tuer Tomori à petit feu.)"
             }
         ],
         "atts": {
@@ -1394,7 +1394,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Il faut trouver un moyen de le cacher. Comment faire, comment faire ?)"
+                "text": "(Il faut trouver un moyen de le cacher. Comment faire, \ncomment faire ?)"
             }
         ],
         "atts": {
@@ -1540,7 +1540,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, impossible d'avoir une \nconversation normale avec Tomori.)"
+                "text": "(On dirait que j'entends un peu mieux, mais dans cet état, \nimpossible d'avoir une conversation normale avec Tomori.)"
             }
         ],
         "atts": {
@@ -1609,7 +1609,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'angoisse lui desséchait la gorge, et le goût du mijoté lui restait sur la langue. Elle avait une \nenvie folle de se rincer la bouche au robinet, mais le bruit de l'eau aurait attiré un peu plus \nl'attention de Tomori. Elle se contenta de se lécher à nouveau les lèvres."
+                "text": "L'angoisse lui desséchait la gorge, et le goût du mijoté lui restait sur la langue. \nElle avait une envie folle de se rincer la bouche au robinet, mais le bruit de l'eau aurait \nattiré un peu plus l'attention de Tomori. Elle se contenta de se lécher à nouveau les lèvres."
             }
         ],
         "atts": {
@@ -1678,7 +1678,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit une profonde inspiration, déverrouilla la porte et se força à parler d'autre \nchose, malgré l'inquiétude qu'elle lisait dans les yeux de Tomori."
+                "text": "Elle prit une profonde inspiration, déverrouilla la porte et se força \nà parler d'autre chose, malgré l'inquiétude qu'elle lisait dans les yeux de Tomori."
             }
         ],
         "atts": {

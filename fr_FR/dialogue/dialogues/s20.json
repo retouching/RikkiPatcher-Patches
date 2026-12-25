@@ -61,7 +61,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Côté inspiration, on dirait que je tiens de nouveau quelque chose... mais \nça ne suffit pas..."
+                "text": "Côté inspiration, on dirait que je tiens de nouveau quelque chose... \nmais ça ne suffit pas..."
             }
         ],
         "atts": {
@@ -107,7 +107,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(À part le cœur, rien à signaler... Moi qui m'attendais à être épuisée, à manquer \nd'air, rien du tout.)"
+                "text": "(À part le cœur, rien à signaler... Moi qui m'attendais à être épuisée, \nà manquer d'air, rien du tout.)"
             }
         ],
         "atts": {
@@ -130,7 +130,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(... Et si, une fois le compte à rebours à zéro, je continuais à vivre, mais sans \nbattements de cœur ?)"
+                "text": "(... Et si, une fois le compte à rebours à zéro, je continuais à vivre, \nmais sans battements de cœur ?)"
             }
         ],
         "atts": {
@@ -153,7 +153,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Alors plus question de mettre les pieds à l'hôpital de toute ma vie. Si on m'enferme \npour m'étudier, comment je fais pour le groupe ?)"
+                "text": "(Alors plus question de mettre les pieds à l'hôpital de toute ma vie. \nSi on m'enferme pour m'étudier, comment je fais pour le groupe ?)"
             }
         ],
         "atts": {
@@ -199,7 +199,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un battement toutes les six secondes, à peine perceptible : plus rien ne la \ndistinguait d'une poupée."
+                "text": "Un battement toutes les six secondes, à peine perceptible : \nplus rien ne la distinguait d'une poupée."
             }
         ],
         "atts": {
@@ -268,7 +268,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki réfléchissait au programme de la journée quand, soudain, son bureau se mit à \nvibrer avec un bruit sourd, comme un avertissement."
+                "text": "Taki réfléchissait au programme de la journée quand, soudain, \nson bureau se mit à vibrer avec un bruit sourd, comme un avertissement."
             }
         ],
         "atts": {
@@ -291,11 +291,11 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Si tu es libre, on se voit ce soir ? Tu n'as qu'à me rejoindre directement après ton \ntravail. Depuis la dernière fois, tout le monde s'inquiète pour toi. "
+                "text": "« Si tu es libre, on se voit ce soir ? Tu n'as qu'à me rejoindre directement après ton travail. \nDepuis la dernière fois, tout le monde s'inquiète pour toi. \n"
             },
             {
                 "html": "style='color:#ff0000'",
-                "text": "D'ici quelques jours, \nje vais peut-être devoir partir pour Hokkaido."
+                "text": "D'ici quelques jours, je vais peut-être devoir partir pour Hokkaido."
             },
             {
                 "html": "style='color:#FfFffF'",
@@ -307,7 +307,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -345,7 +345,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un rendez-vous... dans un moment pareil. Taki Shiina se frotta le visage. Elle avait \nles joues raides, peut-être parce qu'elle venait de se réveiller, peut-être pour une \ntout autre raison."
+                "text": "Un rendez-vous... dans un moment pareil. \nTaki Shiina se frotta le visage. Elle avait les joues raides, \npeut-être parce qu'elle venait de se réveiller, peut-être pour une tout autre raison."
             }
         ],
         "atts": {
@@ -368,7 +368,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle savait qu'elle jouait très mal la comédie. Se renseigner l'air de rien sur un danger \nqui avait tout d'un délire, sans éveiller les soupçons, ce n'était pas dans ses cordes. \nOn la prenait pour qui ? Anon Chihaya ? Soyo Nagasaki ?"
+                "text": "Elle savait qu'elle jouait très mal la comédie. \nSe renseigner l'air de rien sur un danger qui avait tout d'un délire, sans éveiller les soupçons, \nce n'était pas dans ses cordes. On la prenait pour qui ? Anon Chihaya ? Soyo Nagasaki ?"
             }
         ],
         "atts": {
@@ -376,7 +376,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -391,7 +391,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce qui laissait Taki Shiina sans défense, c'était l'affection brûlante des autres et leurs \nquestions pleines de douceur. Pour ne pas être percée à jour, le mieux était encore de \nse replier sur son territoire."
+                "text": "Ce qui laissait Taki Shiina sans défense, c'était l'affection brûlante \ndes autres et leurs questions pleines de douceur. \nPour ne pas être percée à jour, le mieux était encore de se replier sur son territoire."
             }
         ],
         "atts": {
@@ -414,7 +414,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cela dit, ce qui se cachait là-dessous, même elle, Taki Shiina, n'en était pas sûre \nà cent pour cent. Elle avait beau être la réponse en personne, elle n'avait \nqu'une hypothèse."
+                "text": "Cela dit, ce qui se cachait là-dessous, même elle, Taki Shiina, \nn'en était pas sûre à cent pour cent. Elle avait beau être la réponse \nen personne, elle n'avait qu'une hypothèse."
             }
         ],
         "atts": {
@@ -460,7 +460,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina reposa son téléphone sur le bureau, écran vers le bas, exactement là où il \nétait au départ."
+                "text": "Taki Shiina reposa son téléphone sur le bureau, écran vers le bas, \nexactement là où il était au départ."
             }
         ],
         "atts": {
@@ -483,7 +483,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(« Inutile de répondre », qu'elle dit... Mais qui accepte un rendez-vous sans \ndire un mot ?)"
+                "text": "(« Inutile de répondre », qu'elle dit... \nMais qui accepte un rendez-vous sans dire un mot ?)"
             }
         ],
         "atts": {
@@ -552,7 +552,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Depuis que chacune avait déménagé de son côté, le RiNG, où elles allaient si souvent à \nl'époque du lycée, commençait à faire loin."
+                "text": "Depuis que chacune avait déménagé de son côté, \nle RiNG, où elles allaient si souvent à l'époque du lycée, commençait à faire loin."
             }
         ],
         "atts": {
@@ -575,7 +575,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au fil des ans, elles avaient gagné des fans et joué dans des salles de plus en plus \ngrandes. Et sans que Taki s'en rende compte, l'endroit de ses tout premiers souvenirs \navec MyGO!!!!! s'était retrouvé rangé dans un petit coin de sa mémoire."
+                "text": "Au fil des ans, elles avaient gagné des fans et joué dans des salles de plus en plus grandes. \nEt sans que Taki s'en rende compte, l'endroit de ses tout premiers \nsouvenirs avec MyGO!!!!! s'était retrouvé rangé dans un petit coin de sa mémoire."
             }
         ],
         "atts": {
@@ -583,7 +583,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -621,7 +621,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki sortit du garage la moto qu'elle n'avait pas touchée depuis longtemps, vérifia \nqu'il restait assez d'essence, l'enfourcha avec aisance et fila vers la ville."
+                "text": "Taki sortit du garage la moto qu'elle n'avait pas touchée \ndepuis longtemps, vérifia qu'il restait assez d'essence, \nl'enfourcha avec aisance et fila vers la ville."
             }
         ],
         "atts": {
@@ -667,7 +667,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki n'arrivait pas à se défaire de l'idée qu'il lui restait quelque chose de très \nimportant à faire..."
+                "text": "Taki n'arrivait pas à se défaire de l'idée qu'il lui restait quelque chose \nde très important à faire..."
             }
         ],
         "atts": {
@@ -690,7 +690,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une chose... Si elle ne la faisait pas maintenant, c'était certain, elle le regretterait \ntoute sa vie. Non, elle le regretterait jusque dans la tombe..."
+                "text": "Une chose... Si elle ne la faisait pas maintenant, c'était certain, \nelle le regretterait toute sa vie. Non, elle le regretterait jusque dans la tombe..."
             }
         ],
         "atts": {
@@ -759,7 +759,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ouf, ouf, ouf, c'était moins une ! Le billet que j'avais réservé trois mois à l'avance est \narrivé la semaine dernière, et ça m'était presque sorti de la tête !"
+                "text": "Ouf, ouf, ouf, c'était moins une ! Le billet que j'avais réservé \ntrois mois à l'avance est arrivé la semaine dernière, et ça m'était presque sorti de la tête !"
             }
         ],
         "atts": {
@@ -767,7 +767,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -851,7 +851,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle regarda par la fenêtre. Sur la vitre, le compte à rebours apparaissait et \ndisparaissait dans la lumière du matin. Jamais une deadline ne lui avait paru \naussi concrète."
+                "text": "Elle regarda par la fenêtre. Sur la vitre, le compte \nà rebours apparaissait et disparaissait dans la lumière du matin. \nJamais une deadline ne lui avait paru aussi concrète."
             }
         ],
         "atts": {
@@ -897,7 +897,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans la poubelle, un sachet aplati de gelée énergétique lui répondit sans un mot : \nquand elle était débordée, les repas étaient bien les premiers à passer à la trappe. La \ngelée collait bout à bout l'après-midi et la nuit, et rien ne coupait l'inspiration."
+                "text": "Dans la poubelle, un sachet aplati de gelée énergétique lui répondit sans un mot : \nquand elle était débordée, les repas étaient bien les premiers à passer \nà la trappe. La gelée collait bout à bout l'après-midi et la nuit, et rien ne coupait l'inspiration."
             }
         ],
         "atts": {
@@ -905,7 +905,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -966,7 +966,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Enfin bref, direction le supermarché. J'achète tout en une fois, et de quoi cuisiner un \npeu, tant que j'y suis."
+                "text": "Enfin bref, direction le supermarché. J'achète tout en une fois, \net de quoi cuisiner un peu, tant que j'y suis."
             }
         ],
         "atts": {
@@ -989,7 +989,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La liste était plus longue qu'elle ne l'aurait cru, et sa moto ne porterait jamais une \nsemaine de courses en un seul voyage. Elle vérifia une dernière fois qu'elle n'avait \nrien oublié, descendit et prit un taxi jusqu'au supermarché."
+                "text": "La liste était plus longue qu'elle ne l'aurait cru, et sa moto ne porterait jamais \nune semaine de courses en un seul voyage. Elle vérifia une dernière \nfois qu'elle n'avait rien oublié, descendit et prit un taxi jusqu'au supermarché."
             }
         ],
         "atts": {
@@ -1012,7 +1012,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un sachet aplati de gelée énergétique traînait, tout seul, en haut de la poubelle. \nC'était le dernier."
+                "text": "Un sachet aplati de gelée énergétique traînait, tout seul, \nen haut de la poubelle. C'était le dernier."
             }
         ],
         "atts": {
@@ -1035,7 +1035,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ces derniers jours, elle était si occupée que même les plats préparés de supérette se \nfaisaient rares. Et avec ses nuits à composer, toujours plus longues, les sachets de \ngelée partaient encore plus vite. Le frigo, lui, était vide depuis longtemps."
+                "text": "Ces derniers jours, elle était si occupée que même les plats préparés \nde supérette se faisaient rares. Et avec ses nuits à composer, toujours plus longues, \nles sachets de gelée partaient encore plus vite. Le frigo, lui, était vide depuis longtemps."
             }
         ],
         "atts": {
@@ -1043,7 +1043,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1081,7 +1081,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Allez, au supermarché. J'en profite pour acheter de quoi cuisiner ce qui me fait envie, \net je me prépare un dernier repas."
+                "text": "Allez, au supermarché. J'en profite pour acheter de quoi cuisiner \nce qui me fait envie, et je me prépare un dernier repas."
             }
         ],
         "atts": {
@@ -1104,7 +1104,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La liste était plus longue qu'elle ne l'aurait cru. Le compte à rebours n'affichait plus \nque [@v100], mais il valait mieux en acheter trop que pas assez."
+                "text": "La liste était plus longue qu'elle ne l'aurait cru. Le compte \nà rebours n'affichait plus que [@v100], mais il valait mieux en acheter trop que pas assez."
             }
         ],
         "atts": {
@@ -1127,7 +1127,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sa moto ne porterait jamais tout ça en un seul voyage. Elle vérifia une dernière fois \nqu'elle n'avait rien oublié, descendit et prit un taxi jusqu'au supermarché."
+                "text": "Sa moto ne porterait jamais tout ça en un seul voyage. \nElle vérifia une dernière fois qu'elle n'avait rien oublié, \ndescendit et prit un taxi jusqu'au supermarché."
             }
         ],
         "atts": {
@@ -1150,7 +1150,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Puisque je sors ce soir de toute façon, autant ne pas rester enfermée ici toute la \njournée. Et puis il faut que je voie, avec l'école de musique, à qui confier la suite de \nmes cours. Je ne peux pas demander des congés éternellement."
+                "text": "Puisque je sors ce soir de toute façon, autant ne pas rester enfermée ici toute la journée. \nEt puis il faut que je voie, avec l'école de musique, à qui confier la suite de mes cours. \nJe ne peux pas demander des congés éternellement."
             }
         ],
         "atts": {
@@ -1158,7 +1158,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1173,7 +1173,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La dernière fois, je n'avais pas dit à Hina que je vérifierais ses exercices au \nprochain cours ?"
+                "text": "La dernière fois, je n'avais pas dit à Hina \nque je vérifierais ses exercices au prochain cours ?"
             }
         ],
         "atts": {
@@ -1196,7 +1196,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je dis aux gosses de travailler sérieusement, et moi, je prends des congés sans le \nmoindre scrupule. J'ai l'air de quoi ?"
+                "text": "Je dis aux gosses de travailler sérieusement, et moi, \nje prends des congés sans le moindre scrupule. J'ai l'air de quoi ?"
             }
         ],
         "atts": {
@@ -1242,7 +1242,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pendant ces quelques jours passés avec les autres, Taki avait croisé l'inspiration \nplus d'une fois."
+                "text": "Pendant ces quelques jours passés avec les autres, \nTaki avait croisé l'inspiration plus d'une fois."
             }
         ],
         "atts": {
@@ -1265,7 +1265,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Des notes précieuses, qui n'apparaissent jamais aux gens seuls. Il restait à les démêler \npour en faire une mélodie."
+                "text": "Des notes précieuses, qui n'apparaissent jamais aux gens seuls. \nIl restait à les démêler pour en faire une mélodie."
             }
         ],
         "atts": {
@@ -1357,7 +1357,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une seconde d'inattention, et son doigt avait déjà appuyé sur le bouton d'appel. Taki \nen eut le souffle coupé."
+                "text": "Une seconde d'inattention, et son doigt avait déjà appuyé \nsur le bouton d'appel. Taki en eut le souffle coupé."
             }
         ],
         "atts": {
@@ -1541,7 +1541,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki raccrocha, soupira et se mit à tout préparer pour la visite de sa sœur."
+                "text": "Taki raccrocha, soupira et se mit à tout préparer \npour la visite de sa sœur."
             }
         ],
         "atts": {
@@ -1564,7 +1564,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Au fait, est-ce que ma sœur est libre, aujourd'hui ? Si je ne l'appelle pas maintenant, \non n'aura peut-être plus jamais l'occasion de se voir...)"
+                "text": "(Au fait, est-ce que ma sœur est libre, aujourd'hui ? \nSi je ne l'appelle pas maintenant, \non n'aura peut-être plus jamais l'occasion de se voir...)"
             }
         ],
         "atts": {
@@ -1702,7 +1702,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki raccrocha, soupira et se mit à tout préparer pour la visite de sa sœur."
+                "text": "Taki raccrocha, soupira et se mit à tout préparer \npour la visite de sa sœur."
             }
         ],
         "atts": {
@@ -1817,7 +1817,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une fois ce passage écrit, il faut que je m'arrête 20 minutes. J'en profiterai pour \nfaire le ménage."
+                "text": "Une fois ce passage écrit, il faut que je m'arrête 20 minutes. \nJ'en profiterai pour faire le ménage."
             }
         ],
         "atts": {
@@ -1886,7 +1886,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Non. Une nuit blanche, c'est tirer sur la corde, et le lendemain, je n'avance plus."
+                "text": "Non. Une nuit blanche, c'est tirer sur la corde, et le lendemain, \nje n'avance plus."
             }
         ],
         "atts": {
@@ -1955,7 +1955,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Non, il ne faut pas trop charger l'arrangement, ici. Raana improvise n'importe où, \nn'importe quand : il faut lui laisser de la place."
+                "text": "Non, il ne faut pas trop charger l'arrangement, ici. \nRaana improvise n'importe où, n'importe quand : il faut lui laisser de la place."
             }
         ],
         "atts": {
@@ -2162,7 +2162,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au petit matin, alors que les gens pressés dormaient encore et que les voitures \nn'avaient pas commencé à faire du bruit,"
+                "text": "Au petit matin, alors que les gens pressés dormaient encore \net que les voitures n'avaient pas commencé à faire du bruit,"
             }
         ],
         "atts": {
@@ -2185,7 +2185,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "juste avant de jouer la première note sur son clavier, elle entendit des cris \nd'hirondelles. Ça faisait des années qu'elle n'en avait pas vu."
+                "text": "juste avant de jouer la première note sur son clavier, \nelle entendit des cris d'hirondelles. Ça faisait des années qu'elle n'en avait pas vu."
             }
         ],
         "atts": {

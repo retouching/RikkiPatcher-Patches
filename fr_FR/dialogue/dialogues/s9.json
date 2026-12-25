@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La nuit gagnait du terrain de tous les côtés. L'obscurité rampait à travers la rue et \navalait peu à peu, sur le sol, les ombres emmêlées des corbeaux."
+                "text": "La nuit gagnait du terrain de tous les côtés. L'obscurité rampait \nà travers la rue et avalait peu à peu, sur le sol, les ombres emmêlées des corbeaux."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pour un jour de semaine ordinaire, c'était un peu trop calme, à cette heure-là : toute \nl'animation de la journée semblait déjà envolée."
+                "text": "Pour un jour de semaine ordinaire, \nc'était un peu trop calme, à cette heure-là : \ntoute l'animation de la journée semblait déjà envolée."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il n'y avait qu'une passante dans la rue. Elle tournait le dos aux dernières \nlueurs du jour, la tête basse, perdue dans ses pensées. À ses pieds, son ombre \ns'étirait, interminable."
+                "text": "Il n'y avait qu'une passante dans la rue. Elle tournait le dos \naux dernières lueurs du jour, la tête basse, perdue dans ses pensées. \nÀ ses pieds, son ombre s'étirait, interminable."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et les gosses d'aujourd'hui, alors... Tu hausses à peine le ton, ils pleurent toutes les \nlarmes de leur corps, et au moindre truc, ils vont se plaindre. Pff ! Ils veulent \napprendre la musique sérieusement, oui ou non ?!"
+                "text": "Et les gosses d'aujourd'hui, alors... Tu hausses à peine le ton, \nils pleurent toutes les larmes de leur corps, et au moindre truc, ils vont se plaindre. \nPff ! Ils veulent apprendre la musique sérieusement, oui ou non ?!"
             }
         ],
         "atts": {
@@ -257,7 +257,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Le patron étant souffrant, l'établissement sera fermé quelques jours. »"
+                "text": "« Le patron étant souffrant, l'établissement sera fermé \nquelques jours. »"
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Le vieux patron, je ne l'ai jamais vu attraper un rhume. Un increvable qui se vante \nd'être ouvert toute l'année, et même lui... J'espère qu'il se remettra vite.)"
+                "text": "(Le vieux patron, je ne l'ai jamais vu attraper un rhume. \nUn increvable qui se vante d'être ouvert toute l'année, et même lui... \nJ'espère qu'il se remettra vite.)"
             }
         ],
         "atts": {
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Avec ce détour, il faisait presque nuit quand Taki reprit le chemin de chez elle. En ce \ndébut de printemps, les soirées étaient encore froides, et elle resserra son col."
+                "text": "Avec ce détour, il faisait presque nuit \nquand Taki reprit le chemin de chez elle. En ce début de printemps, \nles soirées étaient encore froides, et elle resserra son col."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle passait devant une ruelle sombre et étroite quand elle entendit quelque chose \nremuer, sur le côté. Elle suivit le bruit : un chat noir au poil brillant, la tête dans une \npetite montagne de boîtes de conserve vides, fouillait tant qu'il pouvait."
+                "text": "Elle passait devant une ruelle sombre et étroite quand elle entendit quelque chose remuer, \nsur le côté. Elle suivit le bruit : un chat noir au poil brillant, \nla tête dans une petite montagne de boîtes de conserve vides, fouillait tant qu'il pouvait."
             }
         ],
         "atts": {
@@ -334,7 +334,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -349,7 +349,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Comme par télépathie, à l'instant où le regard de Taki se posa sur lui, il tourna la \ntête et la fixa droit dans les yeux."
+                "text": "Comme par télépathie, à l'instant où le regard de Taki se posa sur lui, \nil tourna la tête et la fixa droit dans les yeux."
             }
         ],
         "atts": {
@@ -441,7 +441,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Non, avec un poil aussi brillant, et un collier en plus... Il doit être à quelqu'un. Mais \nalors, pourquoi il...)"
+                "text": "(Non, avec un poil aussi brillant, et un collier en plus... \nIl doit être à quelqu'un. Mais alors, pourquoi il...)"
             }
         ],
         "atts": {
@@ -487,7 +487,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il s'était aplati contre le sol, tous les poils hérissés, les pupilles réduites à deux fentes \npar la terreur. On aurait dit qu'il venait de voir quelque chose d'épouvantable."
+                "text": "Il s'était aplati contre le sol, tous les poils hérissés, \nles pupilles réduites à deux fentes par la terreur. \nOn aurait dit qu'il venait de voir quelque chose d'épouvantable."
             }
         ],
         "atts": {
@@ -533,7 +533,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce miaulement, c'était presque un hurlement de douleur. Effrayée, Taki se retourna \nd'un bond, mais derrière elle, il n'y avait rien."
+                "text": "Ce miaulement, c'était presque un hurlement de douleur. \nEffrayée, Taki se retourna d'un bond, mais derrière elle, il n'y avait rien."
             }
         ],
         "atts": {
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle n'y comprenait toujours rien. Mais une fois ses sueurs froides passées, toute la \nfatigue du travail lui tomba dessus."
+                "text": "Elle n'y comprenait toujours rien. \nMais une fois ses sueurs froides passées, toute la fatigue du travail lui tomba dessus."
             }
         ],
         "atts": {
@@ -648,7 +648,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il s'était passé trop de choses ce jour-là, et aucune, à ses yeux, n'avait le moindre \nsens. Elle repartit vers chez elle en traînant les pieds."
+                "text": "Il s'était passé trop de choses ce jour-là, et aucune, à ses yeux, \nn'avait le moindre sens. Elle repartit vers chez elle en traînant les pieds."
             }
         ],
         "atts": {

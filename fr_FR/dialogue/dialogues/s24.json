@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ça fait une éternité que j'ai fini mes études... Alors pourquoi, rien qu'à ce bruit, j'ai \nencore failli crier « Bienvenue ! » ?"
+                "text": "Ça fait une éternité que j'ai fini mes études... Alors pourquoi, \nrien qu'à ce bruit, j'ai encore failli crier « Bienvenue ! » ?"
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout ce que Taki avait sous les yeux lui était familier, et pourtant, elle se sentait en \nterrain inconnu."
+                "text": "Tout ce que Taki avait sous les yeux lui était familier, et pourtant, \nelle se sentait en terrain inconnu."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ils ont refait la salle, c'est peut-être pour ça... J'ai l'impression que quelque chose \nn'est plus pareil.)"
+                "text": "(Ils ont refait la salle, c'est peut-être pour ça... \nJ'ai l'impression que quelque chose n'est plus pareil.)"
             }
         ],
         "atts": {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le RiNG, ce café qui avait soutenu Taki pendant presque la moitié de ses années \nd'études, était toujours en pleine forme après tout ce temps. On ne pouvait pas en \ndire autant de leur groupe, qui risquait de se séparer pour de bon d'un jour à l'autre."
+                "text": "Le RiNG, ce café qui avait soutenu Taki pendant presque la moitié de ses années d'études, \nétait toujours en pleine forme après tout ce temps. On ne pouvait \npas en dire autant de leur groupe, qui risquait de se séparer pour de bon d'un jour à l'autre."
             }
         ],
         "atts": {
@@ -127,7 +127,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je me souviens d'une époque où les affaires marchaient mal : Ririko n'arrêtait pas de \ncrier qu'on allait mettre la clé sous la porte...)"
+                "text": "(Je me souviens d'une époque où les affaires marchaient mal : \nRiriko n'arrêtait pas de crier qu'on allait mettre la clé sous la porte...)"
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ah, c'est vrai que Ririko est partie, elle aussi. Ça fait déjà des années qu'elle a été \nmutée dans leur nouveau café, en ville.)"
+                "text": "(Ah, c'est vrai que Ririko est partie, elle aussi. Ça fait déjà des années \nqu'elle a été mutée dans leur nouveau café, en ville.)"
             }
         ],
         "atts": {
@@ -350,7 +350,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Vous n'essuyez pas les tasses comme il faut. Une fois lavées, on les retourne sur \nl'égouttoir le temps que le plus gros de l'eau s'écoule, on éponge les dernières \ngouttes, puis un torchon sec : trois tours à l'intérieur, un à l'extérieur, et au placard."
+                "text": "Vous n'essuyez pas les tasses comme il faut. Une fois lavées, on les retourne sur l'égouttoir \nle temps que le plus gros de l'eau s'écoule, on éponge les dernières \ngouttes, puis un torchon sec : trois tours à l'intérieur, un à l'extérieur, et au placard."
             }
         ],
         "atts": {
@@ -358,7 +358,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -373,7 +373,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et vos assiettes ne sont pas à leur place non plus : on les range par taille. Si tout est \nmélangé, vous prendrez les mauvaises en plein rush, et c'est le service qui traînera... \nDites, on ne vous a pas formée, avant de vous mettre derrière un comptoir ?"
+                "text": "Et vos assiettes ne sont pas à leur place non plus : on les range par taille. Si tout est mélangé, \nvous prendrez les mauvaises en plein rush, et c'est le service \nqui traînera... Dites, on ne vous a pas formée, avant de vous mettre derrière un comptoir ?"
             }
         ],
         "atts": {
@@ -381,7 +381,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -396,7 +396,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quoi ?! C'est comme ça qu'on fait ?! C'est que... pour tout un tas de raisons, on m'a \njetée dans le grand bain avant la fin de ma formation..."
+                "text": "Quoi ?! C'est comme ça qu'on fait ?! C'est que... pour tout un tas \nde raisons, on m'a jetée dans le grand bain avant la fin de ma formation..."
             }
         ],
         "atts": {
@@ -458,7 +458,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Vous aussi, vous avez travaillé dans un café ? Moi, c'est mon tout premier petit \nboulot !! Vous êtes vraiment ma sauv—"
+                "text": "Vous aussi, vous avez travaillé dans un café ? \nMoi, c'est mon tout premier petit boulot !! Vous êtes vraiment ma sauv—"
             }
         ],
         "atts": {
@@ -512,7 +512,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mmh... Disons que si je n'avais pas démissionné à l'époque, je serais peut-être votre \ncheffe d'équipe, à l'heure qu'il est. Bon, je peux commander, maintenant ?"
+                "text": "Mmh... Disons que si je n'avais pas démissionné à l'époque, \nje serais peut-être votre cheffe d'équipe, à l'heure qu'il est. \nBon, je peux commander, maintenant ?"
             }
         ],
         "atts": {
@@ -535,7 +535,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ah, pardon, pardon ! Qu'est-ce qui vous ferait plaisir ? On vient de sortir un dessert \nde saison en édition limitée~~ Il est sur la feuille qu'on a ajoutée dans la carte. On n'a \npas encore eu le temps d'en faire la pub, mais laissez-vous tenter !"
+                "text": "Ah, pardon, pardon ! Qu'est-ce qui vous ferait plaisir ? \nOn vient de sortir un dessert de saison en édition limitée~~ Il est sur la feuille qu'on a ajoutée \ndans la carte. On n'a pas encore eu le temps d'en faire la pub, mais laissez-vous tenter !"
             }
         ],
         "atts": {
@@ -543,7 +543,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -566,7 +566,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pas la peine que je regarde. J'ai vu à l'entrée que vous aviez sorti un nouveau \ncafé aromatisé."
+                "text": "Pas la peine que je regarde. J'ai vu à l'entrée \nque vous aviez sorti un nouveau café aromatisé."
             }
         ],
         "atts": {
@@ -635,7 +635,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ouh là... Quelle formule délirante... On dirait qu'ils ont vidé dessus tout le sirop et \ntoute la crème du monde...)"
+                "text": "(Ouh là... Quelle formule délirante... \nOn dirait qu'ils ont vidé dessus tout le sirop et toute la crème du monde...)"
             }
         ],
         "atts": {
@@ -658,7 +658,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Un plat aussi compliqué, il n'y a que des gens tout aussi compliqués pour \ncommander ça...)"
+                "text": "(Un plat aussi compliqué, il n'y a que des gens tout aussi compliqués \npour commander ça...)"
             }
         ],
         "atts": {
@@ -681,7 +681,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Attends, il y a un panda dessiné sur les pancakes ? Et un autre dans la mousse du \ncafé... Et en plus, ils offrent une breloque panda avec la formule ??)"
+                "text": "(Attends, il y a un panda dessiné sur les pancakes ? Et un autre \ndans la mousse du café... Et en plus, ils offrent une breloque panda avec la formule ??)"
             }
         ],
         "atts": {
@@ -704,7 +704,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Non mais attends ! Pourquoi on n'a jamais eu d'opération panda, nous, quand je \nbossais au RiNG ?!!)"
+                "text": "(Non mais attends ! Pourquoi on n'a jamais eu d'opération panda, \nnous, quand je bossais au RiNG ?!!)"
             }
         ],
         "atts": {
@@ -727,7 +727,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans sa tête, c'était la guerre. Mais en façade, Taki tint bon, avec toute l'obstination \net la fermeté d'une adulte."
+                "text": "Dans sa tête, c'était la guerre. Mais en façade, Taki tint bon, \navec toute l'obstination et la fermeté d'une adulte."
             }
         ],
         "atts": {
@@ -773,7 +773,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sans doute à cause de l'heure, la nouvelle était toute seule derrière le comptoir et se \ndébattait avec les commandes. Taki attendit beaucoup plus longtemps que prévu."
+                "text": "Sans doute à cause de l'heure, la nouvelle était toute seule \nderrière le comptoir et se débattait avec les commandes. \nTaki attendit beaucoup plus longtemps que prévu."
             }
         ],
         "atts": {
@@ -796,7 +796,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pourtant, à sa grande surprise, elle ne s'impatienta pas comme elle l'aurait fait avant."
+                "text": "Pourtant, à sa grande surprise, elle ne s'impatienta pas \ncomme elle l'aurait fait avant."
             }
         ],
         "atts": {
@@ -842,7 +842,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je vois combien de jours il me reste, et au lieu de paniquer, je me détends un peu.)"
+                "text": "(Je vois combien de jours il me reste, et au lieu de paniquer, \nje me détends un peu.)"
             }
         ],
         "atts": {
@@ -911,7 +911,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki n'avait pas eu un moment comme ça, à ne rien faire, depuis très longtemps. Elle \nen profita pour regarder autour d'elle."
+                "text": "Taki n'avait pas eu un moment comme ça, à ne rien faire, \ndepuis très longtemps. Elle en profita pour regarder autour d'elle."
             }
         ],
         "atts": {
@@ -934,7 +934,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était toujours la même enseigne, toujours le même café. Et depuis le comptoir, il \nsuffisait toujours de tourner la tête pour voir par la baie vitrée, presque en face, \nl'immeuble commercial avec son panneau de karaoké tout en haut."
+                "text": "C'était toujours la même enseigne, toujours le même café. Et depuis \nle comptoir, il suffisait toujours de tourner la tête pour voir par la \nbaie vitrée, presque en face, l'immeuble commercial avec son panneau de karaoké tout en haut."
             }
         ],
         "atts": {
@@ -942,7 +942,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1003,7 +1003,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La salle avait été refaite, mais le style était resté à peu près le même. Taki Shiina \nparcourut le café des yeux pour essayer de trouver ce qui clochait."
+                "text": "La salle avait été refaite, mais le style était resté à peu près le même. \nTaki Shiina parcourut le café des yeux pour essayer de trouver ce qui clochait."
             }
         ],
         "atts": {
@@ -1026,7 +1026,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Derrière le comptoir, ce n'était plus Ririko et elle. Sur scène, à la guitare, ce n'était plus le chat \nerrant. Les clients défilaient, tous des inconnus. À la table habituelle de Soyo et Tomori, des \nélèves de Tsukinomori en nouvel uniforme parlaient devoirs tout bas."
+                "text": "Derrière le comptoir, ce n'était plus Ririko et elle. Sur scène, à la guitare, ce n'était plus le chat \nerrant. Les clients défilaient, tous des inconnus. À la table habituelle \nde Soyo et Tomori, des élèves de Tsukinomori en nouvel uniforme parlaient devoirs tout bas."
             }
         ],
         "atts": {
@@ -1049,7 +1049,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(C'est comme ça. Tout ce qui m'était familier disparaît dans un flot d'inconnus, y \ncompris cette insupportable tête r...)"
+                "text": "(C'est comme ça. Tout ce qui m'était familier disparaît \ndans un flot d'inconnus, y compris cette insupportable tête r...)"
             }
         ],
         "atts": {
@@ -1095,7 +1095,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Anon Chihaya venait de mettre un pied dans le café quand une voix familière l'appela. \nElle leva la tête vers ce cri strident, l'objectif suivit le mouvement au bout de la \nperche à selfie, et Taki Shiina se retrouva à l'image."
+                "text": "Anon Chihaya venait de mettre un pied dans le café quand une voix \nfamilière l'appela. Elle leva la tête vers ce cri strident, l'objectif \nsuivit le mouvement au bout de la perche à selfie, et Taki Shiina se retrouva à l'image."
             }
         ],
         "atts": {
@@ -1141,7 +1141,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans un café plein de monde, avec presque toute la salle entre elles, même Taki, \npourtant si dure avec les autres, devait l'admettre : elle aussi avait manqué de tact. \nImpossible de tout mettre sur le dos de la guitariste qui venait de débarquer."
+                "text": "Dans un café plein de monde, avec presque toute la salle entre elles, même Taki, \npourtant si dure avec les autres, devait l'admettre : elle aussi avait \nmanqué de tact. Impossible de tout mettre sur le dos de la guitariste qui venait de débarquer."
             }
         ],
         "atts": {
@@ -1149,7 +1149,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1164,7 +1164,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Même si cette guitariste était Anon Chihaya, d'habitude la première à sentir ce \ngenre de choses."
+                "text": "Même si cette guitariste était Anon Chihaya, d'habitude la première \nà sentir ce genre de choses."
             }
         ],
         "atts": {
@@ -1210,7 +1210,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Éteins-moi cette caméra ! Sinon, va t'asseoir avec, dans un coin d'où tu pourras \npas me filmer !"
+                "text": "Éteins-moi cette caméra ! Sinon, va t'asseoir avec, \ndans un coin d'où tu pourras pas me filmer !"
             }
         ],
         "atts": {
@@ -1233,7 +1233,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elles s'étaient vues peu de temps avant, mais la joie des retrouvailles crevait quand \nmême le plafond. Anon se précipitait déjà pour serrer Taki dans ses bras quand elle \nl'entendit aboyer. Elle se raidit d'un coup et pila à mi-chemin."
+                "text": "Elles s'étaient vues peu de temps avant, mais la joie des retrouvailles \ncrevait quand même le plafond. Anon se précipitait déjà pour serrer \nTaki dans ses bras quand elle l'entendit aboyer. Elle se raidit d'un coup et pila à mi-chemin."
             }
         ],
         "atts": {
@@ -1241,7 +1241,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1256,7 +1256,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Avec prudence, Anon scruta le peu de visage que Taki laissait voir entre ses doigts, \nrisqua encore quelques pas, replia sa perche et coupa la caméra."
+                "text": "Avec prudence, Anon scruta le peu de visage que Taki laissait voir \nentre ses doigts, risqua encore quelques pas, replia sa perche et coupa la caméra."
             }
         ],
         "atts": {
@@ -1302,7 +1302,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki écarta un peu les doigts. Dans la fente, on ne voyait qu'un petit bout de ses \nyeux. Elle prit tout son temps pour vérifier les déclarations de la tête rose."
+                "text": "Taki écarta un peu les doigts. Dans la fente, \non ne voyait qu'un petit bout de ses yeux. Elle prit tout son temps \npour vérifier les déclarations de la tête rose."
             }
         ],
         "atts": {
@@ -1371,7 +1371,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tiens, qu'est-ce qui t'amène au RiNG aujourd'hui, Rikki ? Un coup de tête ? Ah, et si \nt'es au comptoir... c'est que t'es toute seule, forcément ! Je peux m'asseoir là ?"
+                "text": "Tiens, qu'est-ce qui t'amène au RiNG aujourd'hui, Rikki ? \nUn coup de tête ? Ah, et si t'es au comptoir... \nc'est que t'es toute seule, forcément ! Je peux m'asseoir là ?"
             }
         ],
         "atts": {
@@ -1417,7 +1417,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais bon, faire mon numéro toute seule face caméra, c'est d'un ennui... Tomber sur \ntoi ici, Rikki, je pouvais pas rêver mieux !"
+                "text": "Mais bon, faire mon numéro toute seule face caméra, \nc'est d'un ennui... Tomber sur toi ici, Rikki, je pouvais pas rêver mieux !"
             }
         ],
         "atts": {
@@ -1440,7 +1440,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Toi et moi, Rikki... entre nos souvenirs du boulot au RiNG, des répètes, des concerts, \net nos avis sur la nouveauté, on sera d'accord sur rien ! Avec ça, j'aurai enfin du \ncontenu un peu polém—"
+                "text": "Toi et moi, Rikki... entre nos souvenirs du boulot au RiNG, \ndes répètes, des concerts, et nos avis sur la nouveauté, \non sera d'accord sur rien ! Avec ça, j'aurai enfin du contenu un peu polém—"
             }
         ],
         "atts": {
@@ -1509,7 +1509,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sans même s'en rendre compte, Anon s'était lancée dans un long discours. En la \nregardant, Taki se sentit tout à coup un peu à cran, et un mal de tête sourd \ns'installa sans prévenir."
+                "text": "Sans même s'en rendre compte, Anon s'était lancée \ndans un long discours. En la regardant, Taki se sentit tout à coup \nun peu à cran, et un mal de tête sourd s'installa sans prévenir."
             }
         ],
         "atts": {
@@ -1578,7 +1578,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elles déménagèrent donc du comptoir à une table pour deux tout à fait banale, près \nde la baie vitrée."
+                "text": "Elles déménagèrent donc du comptoir à une table \npour deux tout à fait banale, près de la baie vitrée."
             }
         ],
         "atts": {
@@ -1601,7 +1601,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ah... ah ! Vous aviez changé de place ! J'ai fait tout le tour du comptoir à vous \nchercher... Voici votre commande. Désolée pour l'attente, et bonne dégustation."
+                "text": "Ah... ah ! Vous aviez changé de place ! \nJ'ai fait tout le tour du comptoir à vous chercher... \nVoici votre commande. Désolée pour l'attente, et bonne dégustation."
             }
         ],
         "atts": {
@@ -1632,7 +1632,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La serveuse repartit aussi vite qu'elle était venue. Taki savait bien à quel point c'était \ndur de tenir un comptoir toute seule. Malheureusement, en face, la tête rose qu'on \nvenait d'ignorer complètement n'avait pas l'air du même avis."
+                "text": "La serveuse repartit aussi vite qu'elle était venue. Taki savait bien à quel point c'était dur \nde tenir un comptoir toute seule. Malheureusement, en face, la tête \nrose qu'on venait d'ignorer complètement n'avait pas l'air du même avis."
             }
         ],
         "atts": {
@@ -1640,7 +1640,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1701,7 +1701,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pitié, épargne-moi ça... Tu ne peux quand même pas exiger que la terre \nentière te connaisse."
+                "text": "Pitié, épargne-moi ça... Tu ne peux quand même pas exiger \nque la terre entière te connaisse."
             }
         ],
         "atts": {
@@ -1724,7 +1724,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'est à moi de dire pitié ! On parle de moi, là ! Moi ! La guitariste rythmique des \ncélébrissimes MyGO!!!!!, l'étoile montante de YouTube, 120 000 abonnés, un record de \n37 205 spectateurs en simultané..."
+                "text": "C'est à moi de dire pitié ! On parle de moi, là ! Moi ! La guitariste \nrythmique des célébrissimes MyGO!!!!!, l'étoile montante de YouTube, \n120 000 abonnés, un record de 37 205 spectateurs en simultané..."
             }
         ],
         "atts": {
@@ -1747,7 +1747,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Vingt Super Chats rouges au tarif maximum, reçus d'un coup et tous épinglés ! Moi ! \nUne fille comme moi ! Qu'elle me reconnaisse pas, passe encore ! Mais je suis quand \nmême une cliente, on ignore pas les gens comme ça !"
+                "text": "Vingt Super Chats rouges au tarif maximum, reçus d'un coup \net tous épinglés ! Moi ! Une fille comme moi ! Qu'elle me reconnaisse \npas, passe encore ! Mais je suis quand même une cliente, on ignore pas les gens comme ça !"
             }
         ],
         "atts": {
@@ -1755,7 +1755,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -2092,7 +2092,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout en disant ça, Taki attrapa la carte, l'air de rien, et l'ouvrit à la page de la \nnouveauté, comme quelqu'un qui cherche juste à tuer le temps."
+                "text": "Tout en disant ça, Taki attrapa la carte, l'air de rien, et l'ouvrit \nà la page de la nouveauté, comme quelqu'un qui cherche juste à tuer le temps."
             }
         ],
         "atts": {
@@ -2115,7 +2115,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Attends, il y a un panda dessiné sur les pancakes ? Et un autre dans la mousse du \ncafé... Et en plus, ils offrent une breloque panda avec la formule ??)"
+                "text": "(Attends, il y a un panda dessiné sur les pancakes ? Et un autre \ndans la mousse du café... Et en plus, ils offrent une breloque panda avec la formule ??)"
             }
         ],
         "atts": {
@@ -2184,7 +2184,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Saluons l'exploit : à l'intérieur, c'était la tempête, mais en façade, Taki garda tout le \nsang-froid d'une adulte."
+                "text": "Saluons l'exploit : à l'intérieur, c'était la tempête, mais en façade, \nTaki garda tout le sang-froid d'une adulte."
             }
         ],
         "atts": {
@@ -2230,7 +2230,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'est aussi pour MyGO!!!!! que je me crève à tourner tout ça, moi ! Tu sais le boulot \nque c'est, de faire vivre un compte ?!"
+                "text": "C'est aussi pour MyGO!!!!! que je me crève à tourner tout ça, moi ! \nTu sais le boulot que c'est, de faire vivre un compte ?!"
             }
         ],
         "atts": {
@@ -2253,7 +2253,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Rien qu'hier, le compte du groupe a perdu trois abonnés ! Dont deux fidèles, qui nous \nsuivaient depuis plus de trois ans !!! Une défaite cuisante ! Et tout ça parce qu'on \nposte pas assez !"
+                "text": "Rien qu'hier, le compte du groupe a perdu trois abonnés ! \nDont deux fidèles, qui nous suivaient depuis plus de trois ans !!! \nUne défaite cuisante ! Et tout ça parce qu'on poste pas assez !"
             }
         ],
         "atts": {
@@ -2299,7 +2299,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si on venait toutes ensemble, j'aurais même pas à m'inquiéter de la taille des portions \npour mes vidéos."
+                "text": "Si on venait toutes ensemble, j'aurais même pas \nà m'inquiéter de la taille des portions pour mes vidéos."
             }
         ],
         "atts": {
@@ -2322,7 +2322,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ah, mais aujourd'hui, coup de chance ! T'es là, Rikki ! J'aurai pas à engloutir ce \nmonstre toute seule ! Pitié, pitié... Si tu veux bien m'aider..."
+                "text": "Ah, mais aujourd'hui, coup de chance ! T'es là, Rikki ! \nJ'aurai pas à engloutir ce monstre toute seule ! Pitié, pitié... Si tu veux bien m'aider..."
             }
         ],
         "atts": {
@@ -2345,7 +2345,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... la breloque panda offerte avec la formule, elle est pour toi, Rikki ! Alors, \nt'en dis quoi ?!!"
+                "text": "... la breloque panda offerte avec la formule, elle est pour toi, Rikki ! \nAlors, t'en dis quoi ?!!"
             }
         ],
         "atts": {
@@ -2368,7 +2368,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La portion était gigantesque, en effet : la serveuse venait justement de poser la \nnouvelle commande sur la table."
+                "text": "La portion était gigantesque, en effet : la serveuse venait justement \nde poser la nouvelle commande sur la table."
             }
         ],
         "atts": {
@@ -2391,7 +2391,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ah, mais aujourd'hui, j'ai trop de chance ! T'es là, Rikki ! J'aurai pas à engloutir un \ntruc pareil toute seule !"
+                "text": "Ah, mais aujourd'hui, j'ai trop de chance ! T'es là, Rikki ! \nJ'aurai pas à engloutir un truc pareil toute seule !"
             }
         ],
         "atts": {
@@ -2437,7 +2437,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Fais de belles photos et envoie-les-moi. Et pour la formule... commence déjà par en \nmanger le plus possible."
+                "text": "Fais de belles photos et envoie-les-moi. Et pour la formule... \ncommence déjà par en manger le plus possible."
             }
         ],
         "atts": {
@@ -2667,7 +2667,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dis donc, si tu ne te dépêches pas de prendre tes photos, la crème au bord des \npancakes va s'écrouler."
+                "text": "Dis donc, si tu ne te dépêches pas de prendre tes photos, \nla crème au bord des pancakes va s'écrouler."
             }
         ],
         "atts": {
@@ -2713,7 +2713,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout en ronchonnant, Anon Chihaya déballa son matériel en catastrophe. Elle prit une \nmontagne de photos sous tous les angles, puis régla sa caméra, refit la prise encore et \nencore, et finit par avoir de quoi monter sa vidéo."
+                "text": "Tout en ronchonnant, Anon Chihaya déballa son matériel en catastrophe. \nElle prit une montagne de photos sous tous les angles, puis régla \nsa caméra, refit la prise encore et encore, et finit par avoir de quoi monter sa vidéo."
             }
         ],
         "atts": {
@@ -2736,7 +2736,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La formule, qui misait tout sur son côté mignon, n'avait clairement plus la même \nallure qu'en sortant de la cuisine."
+                "text": "La formule, qui misait tout sur son côté mignon, \nn'avait clairement plus la même allure qu'en sortant de la cuisine."
             }
         ],
         "atts": {
@@ -2759,7 +2759,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était la première fois que Taki voyait de près Anon faire son \n« boulot d'influenceuse »."
+                "text": "C'était la première fois que Taki voyait de près Anon faire \nson « boulot d'influenceuse »."
             }
         ],
         "atts": {
@@ -2782,7 +2782,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À vrai dire, à la fac, Anon changeait de passion presque chaque semaine. Quand elle avait \nannoncé au groupe qu'elle partait à la conquête du monde des influenceurs, pour laver \nl'honneur d'« Anon Tokyo », même Tomori n'y avait pas trop cru : encore un feu de paille."
+                "text": "À vrai dire, à la fac, Anon changeait de passion presque chaque semaine. Quand elle \navait annoncé au groupe qu'elle partait à la conquête du monde des influenceurs, pour laver \nl'honneur d'« Anon Tokyo », même Tomori n'y avait pas trop cru : encore un feu de paille."
             }
         ],
         "atts": {
@@ -2805,7 +2805,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Et pourtant, Anon a réussi. Réussi à tenir, réussi à faire de cette passion le \nmétier dont elle vit.)"
+                "text": "(Et pourtant, Anon a réussi. Réussi à tenir, \nréussi à faire de cette passion le métier dont elle vit.)"
             }
         ],
         "atts": {
@@ -2828,7 +2828,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Et moi, qui me moquais d'elle à l'époque ? Qu'est-ce que j'aime, de quoi j'ai besoin, à \nquoi je m'accroche, au juste...)"
+                "text": "(Et moi, qui me moquais d'elle à l'époque ? Qu'est-ce que j'aime, \nde quoi j'ai besoin, à quoi je m'accroche, au juste...)"
             }
         ],
         "atts": {
@@ -2851,7 +2851,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ravie, Anon revoyait ses images et glissait, entre deux plans, une anecdote sur les \njoies et les galères du métier. Taki Shiina l'interrompit."
+                "text": "Ravie, Anon revoyait ses images et glissait, entre deux plans, \nune anecdote sur les joies et les galères du métier. \nTaki Shiina l'interrompit."
             }
         ],
         "atts": {
@@ -2897,7 +2897,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je veux dire, quand tu cherches des idées de vidéos ou des sujets de stream, ça ne \nt'arrive jamais d'être à sec, d'être fatiguée, vraiment fatiguée ? De te dire, à un \nmoment, que tu en as assez ?"
+                "text": "Je veux dire, quand tu cherches des idées de vidéos \nou des sujets de stream, ça ne t'arrive jamais d'être à sec, \nd'être fatiguée, vraiment fatiguée ? De te dire, à un moment, que tu en as assez ?"
             }
         ],
         "atts": {
@@ -2943,7 +2943,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La question la surprit un peu : jusque-là, Taki Shiina n'avait presque rien dit, elle \navait l'air dans la lune."
+                "text": "La question la surprit un peu : jusque-là, \nTaki Shiina n'avait presque rien dit, elle avait l'air dans la lune."
             }
         ],
         "atts": {
@@ -3035,7 +3035,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je m'attendais pas à ce que tu me poses une question sur mes streams... J'ai toujours \ncru que ça t'intéressait pas, mais alors pas du tout."
+                "text": "Je m'attendais pas à ce que tu me poses une question \nsur mes streams... J'ai toujours cru que ça t'intéressait pas, mais alors pas du tout."
             }
         ],
         "atts": {
@@ -3058,7 +3058,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ta question... Là, tout de suite, je crois que j'aurais du mal à y répondre."
+                "text": "Ta question... Là, tout de suite, je crois que j'aurais \ndu mal à y répondre."
             }
         ],
         "atts": {
@@ -3104,7 +3104,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais si tu veux vraiment savoir ce que je ressens... J'ai encore un stream, tout à \nl'heure. Tu veux venir y faire un tour ?"
+                "text": "Mais si tu veux vraiment savoir ce que je ressens... \nJ'ai encore un stream, tout à l'heure. Tu veux venir y faire un tour ?"
             }
         ],
         "atts": {

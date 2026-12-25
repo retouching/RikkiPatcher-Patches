@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À l'ouest, il y avait autrefois un vieux quartier commerçant. Les clients étaient \ndevenus de plus en plus rares, des promoteurs avaient fini par tout raser pour \nreconstruire, et maintenant, pour des raisons financières, le chantier était à l'arrêt."
+                "text": "À l'ouest, il y avait autrefois un vieux quartier commerçant. \nLes clients étaient devenus de plus en plus rares, des promoteurs avaient fini par tout raser \npour reconstruire, et maintenant, pour des raisons financières, le chantier était à l'arrêt."
             }
         ],
         "atts": {
@@ -12,7 +12,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quelques immeubles inachevés étaient restés là, vides. Comme des sans-abri s'y \nretrouvaient souvent, les passants, le soir, se comptaient sur les doigts d'une main."
+                "text": "Quelques immeubles inachevés étaient restés là, vides. \nComme des sans-abri s'y retrouvaient souvent, les passants, le soir, \nse comptaient sur les doigts d'une main."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans le sac, les canettes tintaient en se cognant. Pour ne pas déranger les voisins, \nTaki devait faire très attention à le garder bien droit."
+                "text": "Dans le sac, les canettes tintaient en se cognant. \nPour ne pas déranger les voisins, Taki devait faire très attention à le garder bien droit."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais elle repensa aux infos qu'elle avait vues par hasard, tout à l'heure, à la \nsupérette, et accéléra en silence."
+                "text": "Mais elle repensa aux infos qu'elle avait vues par hasard, \ntout à l'heure, à la supérette, et accéléra en silence."
             }
         ],
         "atts": {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais en y regardant mieux, elle remarqua soudain quelque chose, tout près de chez \nelle, et ça l'intrigua un peu."
+                "text": "Mais en y regardant mieux, elle remarqua soudain quelque chose, \ntout près de chez elle, et ça l'intrigua un peu."
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La silhouette avait dû entendre ses pas : elle s'extirpa des buissons, et une tignasse \nblanche apparut, reconnaissable entre mille."
+                "text": "La silhouette avait dû entendre ses pas : elle s'extirpa des buissons, \net une tignasse blanche apparut, reconnaissable entre mille."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Raana se releva, jeta un coup d'œil à Taki qui arrivait en courant et leva un peu le \nmenton, en guise de bonsoir."
+                "text": "Raana se releva, jeta un coup d'œil à Taki qui arrivait en courant \net leva un peu le menton, en guise de bonsoir."
             }
         ],
         "atts": {
@@ -257,7 +257,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Puis elle montra du doigt le buisson d'où elle sortait. On y voyait encore le petit trou \npar où elle s'était faufilée."
+                "text": "Puis elle montra du doigt le buisson d'où elle sortait. \nOn y voyait encore le petit trou par où elle s'était faufilée."
             }
         ],
         "atts": {
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Hein... ? C'est vrai que les chats errants, par ici, ce n'est pas ce qui manque. Les \nvoisins doivent les nourrir..."
+                "text": "Hein... ? C'est vrai que les chats errants, par ici, \nce n'est pas ce qui manque. Les voisins doivent les nourrir..."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Non non non non... C'est pas la question ! Qu'est-ce que tu viens faire ici aussi \ntard ?? Et la fac ?"
+                "text": "Non non non non... C'est pas la question ! \nQu'est-ce que tu viens faire ici aussi tard ?? Et la fac ?"
             }
         ],
         "atts": {
@@ -372,7 +372,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ses histoires de diplôme l'avaient occupée un bon moment et, depuis que Taki \navait déménagé, c'était la première fois."
+                "text": "Mais ses histoires de diplôme l'avaient occupée un bon moment et, \ndepuis que Taki avait déménagé, c'était la première fois."
             }
         ],
         "atts": {
@@ -464,7 +464,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Hé !! Arrête de fouiller, y a rien à manger, j'ai pas pris de matcha aujourd'hui !! Tu \nvas déchirer le sac— !"
+                "text": "Hé !! Arrête de fouiller, y a rien à manger, \nj'ai pas pris de matcha aujourd'hui !! Tu vas déchirer le sac— !"
             }
         ],
         "atts": {
@@ -694,7 +694,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au milieu des bières, Raana dénicha une boîte de cigarettes en sucre. Taki, résignée, \nla laissa faire. En un éclair, l'autre déchira l'emballage, sortit une cigarette et la \nfourra dans sa bouche..."
+                "text": "Au milieu des bières, Raana dénicha une boîte de cigarettes en sucre. \nTaki, résignée, la laissa faire. En un éclair, \nl'autre déchira l'emballage, sortit une cigarette et la fourra dans sa bouche..."
             }
         ],
         "atts": {
@@ -763,7 +763,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "J'en étais sûre... C'est pas du matcha, alors pourquoi tu te jettes dessus ? Allez, si t'en \nveux pas, recrache."
+                "text": "J'en étais sûre... C'est pas du matcha, \nalors pourquoi tu te jettes dessus ? Allez, si t'en veux pas, recrache."
             }
         ],
         "atts": {
@@ -832,7 +832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pff... Mais je savais pas que tu venais, moi ! Si t'avais prévenu... Euh, bon, laisse \ntomber. Alors, qu'est-ce que tu me voulais, aujourd'hui ?"
+                "text": "Pff... Mais je savais pas que tu venais, moi ! Si t'avais prévenu... Euh, \nbon, laisse tomber. Alors, qu'est-ce que tu me voulais, aujourd'hui ?"
             }
         ],
         "atts": {
@@ -878,7 +878,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki n'aurait pas su dire à quoi elle le voyait, mais Raana avait l'air un tout petit peu \ngênée. Ça n'arrivait presque jamais."
+                "text": "Taki n'aurait pas su dire à quoi elle le voyait, \nmais Raana avait l'air un tout petit peu gênée. Ça n'arrivait presque jamais."
             }
         ],
         "atts": {
@@ -947,7 +947,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Qu'est-ce qu'elle a à tourner autour du pot ? Elle aussi, ça l'inquiète qu'on répète si \npeu, ces temps-ci... ?)"
+                "text": "(Qu'est-ce qu'elle a à tourner autour du pot ? Elle aussi, \nça l'inquiète qu'on répète si peu, ces temps-ci... ?)"
             }
         ],
         "atts": {
@@ -993,7 +993,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle a vu une vidéo de concert de MyGO. Elle a adoré. Elle veut un autographe \nde la batteuse."
+                "text": "Elle a vu une vidéo de concert de MyGO. Elle a adoré. \nElle veut un autographe de la batteuse."
             }
         ],
         "atts": {
@@ -1016,7 +1016,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mon autographe... ? Je veux bien, mais tu n'avais pas besoin de faire le trajet \nexprès pour ça, si ?"
+                "text": "Mon autographe... ? Je veux bien, mais tu n'avais pas besoin \nde faire le trajet exprès pour ça, si ?"
             }
         ],
         "atts": {
@@ -1131,7 +1131,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... C'est bien beau, mais je signe où, moi ? Pas sur ta main, quand même ?"
+                "text": "... C'est bien beau, mais je signe où, moi ? Pas sur ta main, \nquand même ?"
             }
         ],
         "atts": {
@@ -1223,7 +1223,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maintenant, avec quoi ?! Quand on vient demander un autographe, on prévoit \nde quoi écrire !"
+                "text": "Maintenant, avec quoi ?! Quand on vient demander un autographe, \non prévoit de quoi écrire !"
             }
         ],
         "atts": {
@@ -1384,7 +1384,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La prochaine fois, c'est... Tss. Envoie-moi un message quand tu es rentrée ! Oublie pas, \nsurtout !! T'as compris ?!"
+                "text": "La prochaine fois, c'est... Tss. Envoie-moi un message \nquand tu es rentrée ! Oublie pas, surtout !! T'as compris ?!"
             }
         ],
         "atts": {
@@ -1407,7 +1407,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki s'était avancée d'un pas. Raana lui fit un signe de la main et disparut vite au \ncoin de la rue."
+                "text": "Taki s'était avancée d'un pas. Raana lui fit un signe de la main \net disparut vite au coin de la rue."
             }
         ],
         "atts": {
@@ -1476,7 +1476,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Un autographe pour une fille de sa promo... D'ailleurs, elle ne m'avait pas déjà parlé \nd'un truc dans le genre ? Mmh... je ne m'en souviens plus très bien.)"
+                "text": "(Un autographe pour une fille de sa promo... D'ailleurs, \nelle ne m'avait pas déjà parlé d'un truc dans le genre ? \nMmh... je ne m'en souviens plus très bien.)"
             }
         ],
         "atts": {
@@ -1499,7 +1499,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'espace d'un instant, Taki se demanda si, pour Raana, cette histoire d'autographe \nn'était pas un simple prétexte."
+                "text": "L'espace d'un instant, Taki se demanda si, pour Raana, \ncette histoire d'autographe n'était pas un simple prétexte."
             }
         ],
         "atts": {
@@ -1614,7 +1614,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... quand une ombre noire jaillit du buisson où Raana s'était faufilée et bondit sous \nson nez. Taki eut un violent sursaut : le sac lui échappa, et quelques canettes \nroulèrent par terre."
+                "text": "... quand une ombre noire jaillit du buisson où Raana s'était faufilée \net bondit sous son nez. Taki eut un violent sursaut : \nle sac lui échappa, et quelques canettes roulèrent par terre."
             }
         ],
         "atts": {
@@ -1706,7 +1706,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Immobile, le chat noir la fixait droit dans les yeux. Sous ce regard, Taki sentit le froid \nmonter en elle."
+                "text": "Immobile, le chat noir la fixait droit dans les yeux. Sous ce regard, \nTaki sentit le froid monter en elle."
             }
         ],
         "atts": {
@@ -1775,7 +1775,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il lui montrait peut-être juste les dents, parce qu'il se sentait menacé. Ou alors il \nbâillait. Taki elle-même ne savait pas comment elle avait pu lire une expression sur la \ntête d'un chat noir, par une nuit aussi noire."
+                "text": "Il lui montrait peut-être juste les dents, parce qu'il se sentait menacé. \nOu alors il bâillait. Taki elle-même ne savait pas comment \nelle avait pu lire une expression sur la tête d'un chat noir, par une nuit aussi noire."
             }
         ],
         "atts": {
@@ -1844,7 +1844,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle allait parler quand quelque chose de glacé lui toucha le bout du nez. Taki \ns'essuya le visage. Et ça continua, toujours aussi glacé, dans sa paume, sur sa tête..."
+                "text": "Elle allait parler quand quelque chose de glacé lui toucha le bout \ndu nez. Taki s'essuya le visage. Et ça continua, toujours aussi glacé, \ndans sa paume, sur sa tête..."
             }
         ],
         "atts": {
@@ -1867,7 +1867,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une averse, sans prévenir. Quand Taki regarda de nouveau devant elle, le chat \nnoir avait disparu."
+                "text": "Une averse, sans prévenir. Quand Taki regarda de nouveau devant \nelle, le chat noir avait disparu."
             }
         ],
         "atts": {
@@ -1890,7 +1890,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La pluie s'abattit d'un coup, et les gouttes firent aussitôt des ronds sur le sol. Cette \npluie de début de printemps était affreusement froide. Les nerfs à vif, Taki ramassa \nses bières tant bien que mal et fonça vers la porte."
+                "text": "La pluie s'abattit d'un coup, et les gouttes firent aussitôt des ronds \nsur le sol. Cette pluie de début de printemps était affreusement \nfroide. Les nerfs à vif, Taki ramassa ses bières tant bien que mal et fonça vers la porte."
             }
         ],
         "atts": {
@@ -1936,7 +1936,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle tira la poignée, se glissa de profil à l'intérieur et laissa la porte entrouverte, le \ntemps de surveiller les alentours par la fente. Personne ne l'avait suivie. Alors \nseulement, Taki referma doucement."
+                "text": "Elle tira la poignée, se glissa de profil à l'intérieur et laissa la porte \nentrouverte, le temps de surveiller les alentours par la fente. \nPersonne ne l'avait suivie. Alors seulement, Taki referma doucement."
             }
         ],
         "atts": {

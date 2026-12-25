@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Oh mais quelle ravissante demoiselle ! Oh, et vous vivez seule ? Et cette entrée, quelle \nmerveille ! Avec une maison aussi grande, vous avez forcément un petit compagnon à \nquatre pattes, n'est-ce pas ?"
+                "text": "Oh mais quelle ravissante demoiselle ! Oh, et vous vivez seule ? \nEt cette entrée, quelle merveille ! Avec une maison aussi grande, \nvous avez forcément un petit compagnon à quatre pattes, n'est-ce pas ?"
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Oh mais quelle impolie je fais, j'en oublie de me présenter ! Votre humble servante \nreprésente... vous connaissez, bien sûr ? La grande marque pour animaux numéro un, \nvoire deux, voire trois du pays !"
+                "text": "Oh mais quelle impolie je fais, j'en oublie de me présenter ! \nVotre humble servante représente... vous connaissez, bien sûr ? \nLa grande marque pour animaux numéro un, voire deux, voire trois du pays !"
             }
         ],
         "atts": {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un petit peu de notre tout nouveau shampoing spécial matous, pour votre matou ?? \nAprès le bain, il sentira bon le matcha~~ Et cette médaille en bois de pêcher, on peut \ny graver son nom et le vôtre ! Et puis cette huile de poisson des grands fonds..."
+                "text": "Un petit peu de notre tout nouveau shampoing spécial matous, pour votre matou ?? \nAprès le bain, il sentira bon le matcha~~ Et cette médaille en bois de \npêcher, on peut y graver son nom et le vôtre ! Et puis cette huile de poisson des grands fonds..."
             }
         ],
         "atts": {
@@ -127,7 +127,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -196,7 +196,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tiens donc, vraiment ? Pourtant, dans tout le quartier, il n'y a que sur vos marches \nqu'on voit toute une bande de chats, alors je me disais..."
+                "text": "Tiens donc, vraiment ? Pourtant, dans tout le quartier, \nil n'y a que sur vos marches qu'on voit toute une bande de chats, alors je me disais..."
             }
         ],
         "atts": {
@@ -227,7 +227,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Y en a pas un seul à moi ! Et j'en aurai jamais !! Vous pouvez remballer, et ne \nrevenez plus !!"
+                "text": "Y en a pas un seul à moi ! Et j'en aurai jamais !! \nVous pouvez remballer, et ne revenez plus !!"
             }
         ],
         "atts": {
@@ -350,7 +350,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tss. Peu importe qu'un chat soit noir ou blanc, il ne vaudra jamais un panda. La \npriorité, là, c'est de retrouver ce billet..."
+                "text": "Tss. Peu importe qu'un chat soit noir ou blanc, \nil ne vaudra jamais un panda. La priorité, là, c'est de retrouver ce billet..."
             }
         ],
         "atts": {
@@ -488,7 +488,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Euh, rien... Y a une vendeuse de trucs pour animaux qui vient de passer, un vrai pot \nde colle. J'ai cru que c'était encore elle..."
+                "text": "Euh, rien... Y a une vendeuse de trucs pour animaux qui vient \nde passer, un vrai pot de colle. J'ai cru que c'était encore elle..."
             }
         ],
         "atts": {

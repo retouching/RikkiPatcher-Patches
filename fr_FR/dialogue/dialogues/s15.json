@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La nuit recouvrait peu à peu le ciel. Taki Shiina marchait vite : l'ancien quartier commerçant et \nson chantier à l'abandon étaient déjà loin derrière elle. Rien que de penser à un bain chaud et \nà son lit, le trajet, déjà court, lui semblait encore plus court."
+                "text": "La nuit recouvrait peu à peu le ciel. Taki Shiina marchait vite : \nl'ancien quartier commerçant et son chantier à l'abandon étaient déjà loin derrière elle. Rien \nque de penser à un bain chaud et à son lit, le trajet, déjà court, lui semblait encore plus court."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette pensée la rassura un peu. Les dernières lueurs du jour disparaissaient : c'était ce \nmoment où il fait déjà bien sombre, mais où les lampadaires, des deux côtés de la rue, \nne sont pas encore allumés."
+                "text": "Cette pensée la rassura un peu. Les dernières lueurs du jour \ndisparaissaient : c'était ce moment où il fait déjà bien sombre, \nmais où les lampadaires, des deux côtés de la rue, ne sont pas encore allumés."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Juste avant le crépuscule, il paraît que c'est l'heure des démons. Alors maintenant, \nc'est forcément l'heure des tarés.)"
+                "text": "(Juste avant le crépuscule, il paraît que c'est l'heure des démons. \nAlors maintenant, c'est forcément l'heure des tarés.)"
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un peu méfiante, elle surveillait le bord de la route. Elle avait laissé derrière elle le \nchantier où campaient les sans-abri, mais traverser de nuit un parc à moitié \nabandonné, ce n'était pas l'idéal non plus."
+                "text": "Un peu méfiante, elle surveillait le bord de la route. Elle avait laissé \nderrière elle le chantier où campaient les sans-abri, mais traverser \nde nuit un parc à moitié abandonné, ce n'était pas l'idéal non plus."
             }
         ],
         "atts": {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout naturellement, un souvenir remonta : quelques jours plus tôt, devant chez elle, \nelle était tombée sur un policier en pleine enquête."
+                "text": "Tout naturellement, un souvenir remonta : quelques jours plus tôt, \ndevant chez elle, elle était tombée sur un policier en pleine enquête."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Comme elle devait attendre que chaque enfant soit reparti avec ses parents, elle \nfinissait un peu plus tard que la plupart des gens. Le temps de faire tout le trajet \njusqu'à chez elle, il faisait presque toujours nuit."
+                "text": "Comme elle devait attendre que chaque enfant soit reparti \navec ses parents, elle finissait un peu plus tard que la plupart \ndes gens. Le temps de faire tout le trajet jusqu'à chez elle, il faisait presque toujours nuit."
             }
         ],
         "atts": {
@@ -150,7 +150,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À cette heure-là, tout le monde avait dîné. Les uns se reposaient, les autres étaient \npartis depuis longtemps faire un tour pour digérer. D'habitude, on ne croisait \npersonne dans la rue. Ce soir-là, si."
+                "text": "À cette heure-là, tout le monde avait dîné. Les uns se reposaient, \nles autres étaient partis depuis longtemps faire un tour pour digérer. \nD'habitude, on ne croisait personne dans la rue. Ce soir-là, si."
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le policier, en ciré noir, était si grand qu'il cachait presque toute la lumière \ndu lampadaire."
+                "text": "Le policier, en ciré noir, était si grand \nqu'il cachait presque toute la lumière du lampadaire."
             }
         ],
         "atts": {
@@ -395,7 +395,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Avez-vous entendu quelque chose d'inhabituel, dehors, à ce moment-là ?"
+                "text": "Avez-vous entendu quelque chose d'inhabituel, dehors, \nà ce moment-là ?"
             }
         ],
         "atts": {
@@ -418,7 +418,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Hier soir, j'ai préparé mes cours sans bouger de mon bureau, avec « Chacun a ses \nraisons », de Masatoshi Mashima, en boucle toute la soirée.)"
+                "text": "(Hier soir, j'ai préparé mes cours sans bouger de mon bureau, \navec « Chacun a ses raisons », de Masatoshi Mashima, en boucle toute la soirée.)"
             }
         ],
         "atts": {
@@ -441,7 +441,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Désolée, j'avais mon casque sur les oreilles. Je n'ai aucune idée de ce qui a pu \nse passer dehors."
+                "text": "Désolée, j'avais mon casque sur les oreilles. \nJe n'ai aucune idée de ce qui a pu se passer dehors."
             }
         ],
         "atts": {
@@ -602,7 +602,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Seule la main a été touchée. Mais la victime vit de la musique, à ce qu'on dit : \ndifficile de parler de chance."
+                "text": "Seule la main a été touchée. Mais la victime vit de la musique, \nà ce qu'on dit : difficile de parler de chance."
             }
         ],
         "atts": {
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Quelqu'un qui vit de la musique ? Non, le hasard ne ferait quand même pas si \nmal les choses.)"
+                "text": "(Quelqu'un qui vit de la musique ? Non, le hasard ne ferait \nquand même pas si mal les choses.)"
             }
         ],
         "atts": {
@@ -648,7 +648,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Comme pour rassurer cette citoyenne à l'air contrarié, le policier se mit à réciter la \nliste des mesures prises."
+                "text": "Comme pour rassurer cette citoyenne à l'air contrarié, \nle policier se mit à réciter la liste des mesures prises."
             }
         ],
         "atts": {
@@ -671,7 +671,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En tout cas, nous allons renforcer les patrouilles dans le secteur, et l'installation de \ncaméras de surveillance dans les rues est à l'ordre du jour..."
+                "text": "En tout cas, nous allons renforcer les patrouilles dans le secteur, \net l'installation de caméras de surveillance dans les rues est à l'ordre du jour..."
             }
         ],
         "atts": {
@@ -717,7 +717,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On n'est à l'abri de rien, décidément... Mais nous faisons tout notre possible pour \nprotéger les habitants. Merci de votre coopération. Rentrez vite chez vous."
+                "text": "On n'est à l'abri de rien, décidément... \nMais nous faisons tout notre possible pour protéger les habitants. \nMerci de votre coopération. Rentrez vite chez vous."
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il avait fini sa phrase d'un ton plein d'assurance. Taki Shiina, elle, soupira sans trop \nsavoir pourquoi, fit demi-tour et reprit le chemin de chez elle en traînant les pieds."
+                "text": "Il avait fini sa phrase d'un ton plein d'assurance. \nTaki Shiina, elle, soupira sans trop savoir pourquoi, \nfit demi-tour et reprit le chemin de chez elle en traînant les pieds."
             }
         ],
         "atts": {
@@ -786,7 +786,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Personne n'aime la fragilité qu'il y a derrière cette phrase, l'idée qu'un accident surgi \nde nulle part peut vous mettre la vie en miettes. Tout comme personne ne rêve de \nvoir un ivrogne agressif bondir d'un buisson au bord de la route."
+                "text": "Personne n'aime la fragilité qu'il y a derrière cette phrase, l'idée \nqu'un accident surgi de nulle part peut vous mettre la vie en miettes. Tout comme personne \nne rêve de voir un ivrogne agressif bondir d'un buisson au bord de la route."
             }
         ],
         "atts": {
@@ -794,7 +794,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -832,7 +832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans le noir, en terrain inconnu, l'imagination s'emballe vite. Heureusement, au \ndétour du chemin, la lumière vive d'une lampe torche apparut entre les arbres."
+                "text": "Dans le noir, en terrain inconnu, l'imagination s'emballe vite. \nHeureusement, au détour du chemin, \nla lumière vive d'une lampe torche apparut entre les arbres."
             }
         ],
         "atts": {
@@ -878,7 +878,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(On dirait que l'autre, avec sa lampe, ne m'a pas encore vue. Si je pars en \ncourant maintenant...)"
+                "text": "(On dirait que l'autre, avec sa lampe, ne m'a pas encore vue. \nSi je pars en courant maintenant...)"
             }
         ],
         "atts": {
@@ -901,7 +901,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle allait tourner les talons quand la silhouette parut enfin trouver ce qu'elle \ncherchait. Le faisceau glissa des branches jusqu'au sol et, l'espace d'un instant, éclaira \nune couleur de cheveux familière. Taki s'arrêta net."
+                "text": "Elle allait tourner les talons quand la silhouette parut enfin trouver \nce qu'elle cherchait. Le faisceau glissa des branches jusqu'au sol \net, l'espace d'un instant, éclaira une couleur de cheveux familière. Taki s'arrêta net."
             }
         ],
         "atts": {
@@ -924,7 +924,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Intriguée, prise d'une curiosité qui tombait plutôt mal, Taki Shiina ne pensait plus du \ntout à s'enfuir. En s'approchant, elle distingua dans l'ombre une écharpe vert foncé. \nNon, décidément, elle ne se trompait pas."
+                "text": "Intriguée, prise d'une curiosité qui tombait plutôt mal, Taki Shiina \nne pensait plus du tout à s'enfuir. En s'approchant, elle distingua \ndans l'ombre une écharpe vert foncé. Non, décidément, elle ne se trompait pas."
             }
         ],
         "atts": {
@@ -970,7 +970,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En entendant son nom, l'autre tourna vers elle son attention, et sa lampe avec. \nÉblouie, Taki Shiina leva par réflexe la main devant ses yeux. Le temps qu'elle \nréagisse, Tomori avait déjà posé la question que Taki avait sur les lèvres."
+                "text": "En entendant son nom, l'autre tourna vers elle son \nattention, et sa lampe avec. Éblouie, Taki Shiina leva par réflexe la main devant ses yeux. \nLe temps qu'elle réagisse, Tomori avait déjà posé la question que Taki avait sur les lèvres."
             }
         ],
         "atts": {
@@ -978,7 +978,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1039,7 +1039,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et toi, Tomori ? Qu'est-ce que tu viens faire toute seule dans un coin aussi dangereux, \nà une heure pareille ? Ces derniers temps, par ici, il y a eu..."
+                "text": "Et toi, Tomori ? Qu'est-ce que tu viens faire toute seule dans un coin \naussi dangereux, à une heure pareille ? Ces derniers temps, par ici, il y a eu..."
             }
         ],
         "atts": {
@@ -1062,7 +1062,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il s'est passé quelque chose dans le secteur, ce n'est pas un endroit très sûr. Si tu \nveux venir, préviens-moi d'abord, au moins. Je t'accompagnerai."
+                "text": "Il s'est passé quelque chose dans le secteur, \nce n'est pas un endroit très sûr. Si tu veux venir, \npréviens-moi d'abord, au moins. Je t'accompagnerai."
             }
         ],
         "atts": {
@@ -1108,7 +1108,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Encore secouée d'avoir eu peur pour rien, et inquiète pour Tomori, Taki avait parlé \nd'un ton plus pressant qu'elle ne l'aurait voulu. En quelques pas, elle la rejoignit."
+                "text": "Encore secouée d'avoir eu peur pour rien, et inquiète pour Tomori, \nTaki avait parlé d'un ton plus pressant qu'elle ne l'aurait voulu. \nEn quelques pas, elle la rejoignit."
             }
         ],
         "atts": {
@@ -1177,7 +1177,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori ouvrit son poing à demi fermé. Dans sa paume, deux insectes jaune pâle \nreposaient sans bouger, le ventre en l'air."
+                "text": "Tomori ouvrit son poing à demi fermé. Dans sa paume, \ndeux insectes jaune pâle reposaient sans bouger, le ventre en l'air."
             }
         ],
         "atts": {
@@ -1200,7 +1200,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki avait beau être habituée à la passion de Tomori pour les petites bêtes, elle \nfrissonna de la tête aux pieds en découvrant soudain deux insectes d'aussi près."
+                "text": "Taki avait beau être habituée à la passion de Tomori pour les petites \nbêtes, elle frissonna de la tête aux pieds en découvrant soudain deux insectes d'aussi près."
             }
         ],
         "atts": {
@@ -1208,7 +1208,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1246,7 +1246,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Oui. Une maison d'édition prépare une collection de contes pour enfants sur les \ninsectes. On m'en a demandé un sur une cigale."
+                "text": "Oui. Une maison d'édition prépare une collection de contes \npour enfants sur les insectes. On m'en a demandé un sur une cigale."
             }
         ],
         "atts": {
@@ -1269,7 +1269,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "J'y ai beaucoup réfléchi, mais je n'ai que l'idée générale. L'intrigue, je ne la \ntiens pas encore."
+                "text": "J'y ai beaucoup réfléchi, mais je n'ai que l'idée générale. \nL'intrigue, je ne la tiens pas encore."
             }
         ],
         "atts": {
@@ -1292,7 +1292,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Du bout du doigt, Tomori retourna les deux petites bêtes dans sa paume. C'est \nseulement là que Taki vit qu'elles avaient le dos fendu, grand ouvert."
+                "text": "Du bout du doigt, Tomori retourna les deux petites bêtes \ndans sa paume. C'est seulement là que Taki vit qu'elles avaient le dos fendu, grand ouvert."
             }
         ],
         "atts": {
@@ -1300,7 +1300,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1338,7 +1338,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La cigale est un animal d'été. C'est en été qu'elle sort de terre, en été qu'elle se \nreproduit, en été qu'elle meurt. Toute sa vie appartient à l'été."
+                "text": "La cigale est un animal d'été. C'est en été qu'elle sort de terre, \nen été qu'elle se reproduit, en été qu'elle meurt. Toute sa vie appartient à l'été."
             }
         ],
         "atts": {
@@ -1361,7 +1361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Alors, est-ce qu'elle est curieuse des saisons qu'elle n'a jamais vues ? Si on lui \nmontrait l'hiver, qu'est-ce qu'elle en penserait ?"
+                "text": "Alors, est-ce qu'elle est curieuse des saisons qu'elle n'a jamais vues ? \nSi on lui montrait l'hiver, qu'est-ce qu'elle en penserait ?"
             }
         ],
         "atts": {
@@ -1407,7 +1407,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais là, l'histoire a du mal à avancer... Cet après-midi, je suis restée assise des heures \nsans écrire plus de quelques paragraphes."
+                "text": "Mais là, l'histoire a du mal à avancer... Cet après-midi, \nje suis restée assise des heures sans écrire plus de quelques paragraphes."
             }
         ],
         "atts": {
@@ -1430,7 +1430,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je me suis dit qu'en regardant de vraies cigales, je trouverais peut-être l'inspiration."
+                "text": "Je me suis dit qu'en regardant de vraies cigales, \nje trouverais peut-être l'inspiration."
             }
         ],
         "atts": {
@@ -1453,7 +1453,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais l'été est fini depuis longtemps. Des mues encore accrochées aux arbres, il n'en \nreste sans doute que dans les parcs. Seulement, en ville, il y a des gardiens qui font \nleur ronde, et creuser la terre là-bas, ça gênerait les gens..."
+                "text": "Mais l'été est fini depuis longtemps. Des mues encore accrochées \naux arbres, il n'en reste sans doute que dans les parcs. Seulement, en \nville, il y a des gardiens qui font leur ronde, et creuser la terre là-bas, ça gênerait les gens..."
             }
         ],
         "atts": {
@@ -1461,7 +1461,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1476,7 +1476,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et sinon, comme endroit que je connais un peu... il ne restait que le coin près \nde chez toi, Taki."
+                "text": "Et sinon, comme endroit que je connais un peu... \nil ne restait que le coin près de chez toi, Taki."
             }
         ],
         "atts": {
@@ -1522,7 +1522,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina eut envie de soupirer. Depuis leur première rencontre, Tomori avait \nappris à se lancer, et pas qu'un peu. Au point que Taki, parfois, se sentait \ncomplètement dépassée."
+                "text": "Taki Shiina eut envie de soupirer. Depuis leur première rencontre, \nTomori avait appris à se lancer, et pas qu'un peu. Au point que Taki, \nparfois, se sentait complètement dépassée."
             }
         ],
         "atts": {
@@ -1591,7 +1591,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce que je veux dire, c'est qu'il pleut tout le temps, en ce moment. Même pressée, tu \naurais dû prendre un parapluie."
+                "text": "Ce que je veux dire, c'est qu'il pleut tout le temps, en ce moment. \nMême pressée, tu aurais dû prendre un parapluie."
             }
         ],
         "atts": {
@@ -1683,7 +1683,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle ne prévient pas, cette pluie. Heureusement, il y a un taxi dans le coin qui prend \nla course. Tomori, reste bien près de moi."
+                "text": "Elle ne prévient pas, cette pluie. Heureusement, il y a un taxi \ndans le coin qui prend la course. Tomori, reste bien près de moi."
             }
         ],
         "atts": {
@@ -1729,7 +1729,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les lampadaires s'allumèrent l'un après l'autre. Il pleuvait de plus en plus fort, \net les gouttes martelaient le capot du taxi : un bruit sourd, d'abord lointain, \npuis tout proche."
+                "text": "Les lampadaires s'allumèrent l'un après l'autre. Il pleuvait \nde plus en plus fort, et les gouttes martelaient le capot du taxi : \nun bruit sourd, d'abord lointain, puis tout proche."
             }
         ],
         "atts": {
@@ -1752,7 +1752,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elles quittèrent l'abri des arbres pour la route. Taki ouvrit la portière arrière. \nD'elle-même, Tomori se poussa tout au fond de la banquette, puis elle vit Taki \nrefermer la portière."
+                "text": "Elles quittèrent l'abri des arbres pour la route. \nTaki ouvrit la portière arrière. D'elle-même, \nTomori se poussa tout au fond de la banquette, puis elle vit Taki refermer la portière."
             }
         ],
         "atts": {
@@ -1852,7 +1852,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki hocha la tête. Les portières se verrouillèrent avec un déclic, et toute la voiture \nse mit à vibrer doucement."
+                "text": "Taki hocha la tête. Les portières se verrouillèrent avec un déclic, \net toute la voiture se mit à vibrer doucement."
             }
         ],
         "atts": {
@@ -1921,7 +1921,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le moteur gronda. La tête à moitié sortie par la vitre, Tomori lui faisait au revoir. Taki resta là \nà agiter la main, jusqu'à ce que les cheveux gris mauve, assombris par la pluie comme le \nciment de la route, ne soient plus qu'un point et disparaissent au tournant."
+                "text": "Le moteur gronda. La tête à moitié sortie par la vitre, Tomori lui faisait au revoir. \nTaki resta là à agiter la main, jusqu'à ce que les cheveux gris mauve, assombris par la pluie \ncomme le ciment de la route, ne soient plus qu'un point et disparaissent au tournant."
             }
         ],
         "atts": {
@@ -1967,7 +1967,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle y aurait bien pensé encore un peu, mais avec cette pluie, ce n'était plus trop le \nmoment de rester plantée là."
+                "text": "Elle y aurait bien pensé encore un peu, mais avec cette pluie, \nce n'était plus trop le moment de rester plantée là."
             }
         ],
         "atts": {

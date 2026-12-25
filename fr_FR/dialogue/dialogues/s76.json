@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elles ne traînèrent pas dans l'entrée : si les coquillages ne trempaient pas assez \nlongtemps, ils risquaient de ne pas recracher tout leur sable. Elles portèrent les \ncourses dans la cuisine et se mirent à préparer le déjeuner."
+                "text": "Elles ne traînèrent pas dans l'entrée : si les coquillages \nne trempaient pas assez longtemps, ils risquaient de ne pas recracher \ntout leur sable. Elles portèrent les courses dans la cuisine et se mirent à préparer le déjeuner."
             }
         ],
         "atts": {
@@ -12,7 +12,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori lui tendit un petit saladier en céramique. Taki le remplit d'eau et y plongea \nles coquillages aux motifs tous différents. Quand elle se pencha pour frotter le sable \ncollé aux coquilles, son propre visage apparut dans l'eau."
+                "text": "Tomori lui tendit un petit saladier en céramique. Taki le remplit \nd'eau et y plongea les coquillages aux motifs tous différents. Quand \nelle se pencha pour frotter le sable collé aux coquilles, son propre visage apparut dans l'eau."
             }
         ],
         "atts": {
@@ -81,7 +81,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et, au-dessus de sa tête, le compte à rebours, dont les chiffres n'arrêtaient \npas de baisser."
+                "text": "Et, au-dessus de sa tête, le compte à rebours, \ndont les chiffres n'arrêtaient pas de baisser."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Depuis quelques jours, elle faisait tout pour éviter les miroirs, mais une ville moderne \nne manque jamais de surfaces où se refléter. Elle avait beau s'être réfugiée dans une \ncuisine sans miroir, l'eau était là pour lui rappeler dans quel pétrin elle se trouvait."
+                "text": "Depuis quelques jours, elle faisait tout pour éviter les miroirs, mais \nune ville moderne ne manque jamais de surfaces où se refléter. Elle avait beau s'être réfugiée \ndans une cuisine sans miroir, l'eau était là pour lui rappeler dans quel pétrin elle se trouvait."
             }
         ],
         "atts": {
@@ -150,7 +150,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dès qu'elle avait compris que son pouls descendait, marche après marche, vers zéro, \nelle s'était demandé comment donner rendez-vous à Tomori, et comment lui expliquer \nl'histoire absurde qui lui arrivait."
+                "text": "Dès qu'elle avait compris que son pouls descendait, marche après \nmarche, vers zéro, elle s'était demandé comment donner rendez-vous \nà Tomori, et comment lui expliquer l'histoire absurde qui lui arrivait."
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais tomber sur elle comme ça, au supermarché, n'était pas du tout prévu \nau programme..."
+                "text": "Mais tomber sur elle comme ça, au supermarché, \nn'était pas du tout prévu au programme..."
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et se retrouver maintenant chez Tomori, par un concours de \ncirconstances, encore moins."
+                "text": "Et se retrouver maintenant chez Tomori, \npar un concours de circonstances, encore moins."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle tourna la tête vers Tomori, qui cassait des œufs dans un bol en fredonnant à \nmi-voix quelques paroles de MyGO. C'étaient des bouts de phrases sans suite, et \npourtant on y entendait couler une joie calme et continue, comme de l'eau."
+                "text": "Elle tourna la tête vers Tomori, qui cassait des œufs dans un bol \nen fredonnant à mi-voix quelques paroles de MyGO. C'étaient des bouts de phrases sans suite, \net pourtant on y entendait couler une joie calme et continue, comme de l'eau."
             }
         ],
         "atts": {
@@ -242,7 +242,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle allait peut-être mourir. Ce n'était qu'une hypothèse, mais ça faisait déjà d'elle \ncelle qui brise la promesse d'un groupe pour la vie."
+                "text": "Elle allait peut-être mourir. Ce n'était qu'une hypothèse, \nmais ça faisait déjà d'elle celle qui brise la promesse d'un groupe pour la vie."
             }
         ],
         "atts": {
@@ -303,7 +303,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle qui avait dit oui à Tomori, oui pour jouer ensemble toute la vie, devenait la \npremière à rompre la promesse. Rien que d'y penser, son estomac se tordait, brûlait, \net elle avait honte. Honte, surtout, vis-à-vis de Tomori."
+                "text": "Elle qui avait dit oui à Tomori, oui pour jouer ensemble toute la vie, \ndevenait la première à rompre la promesse. Rien que d'y penser, \nson estomac se tordait, brûlait, et elle avait honte. Honte, surtout, vis-à-vis de Tomori."
             }
         ],
         "atts": {
@@ -395,7 +395,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je crois que je fais un peu trop de nuits blanches, ces derniers temps... Je ne suis pas \nmalade, mais je ne suis pas vraiment en forme non plus. Et si ça continue à empirer...)"
+                "text": "(Je crois que je fais un peu trop de nuits blanches, \nces derniers temps... Je ne suis pas malade, \nmais je ne suis pas vraiment en forme non plus. Et si ça continue à empirer...)"
             }
         ],
         "atts": {
@@ -441,7 +441,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quelque chose lui disait que, même si elle déballait sans détour cette histoire de \ncompte à rebours, Tomori la croirait."
+                "text": "Quelque chose lui disait que, même si elle déballait \nsans détour cette histoire de compte à rebours, Tomori la croirait."
             }
         ],
         "atts": {
@@ -487,7 +487,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ensuite, une fois qu'elle l'aurait crue ? Cette histoire sortait de nulle \npart, comme un début de roman de Kafka. Aucun raisonnement ne pouvait \nmener à une solution."
+                "text": "Mais ensuite, une fois qu'elle l'aurait crue ? Cette histoire sortait \nde nulle part, comme un début de roman de Kafka. \nAucun raisonnement ne pouvait mener à une solution."
             }
         ],
         "atts": {
@@ -510,7 +510,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki se rappela à quel point elle s'était sentie perdue, quelques jours plus tôt, après \nune nuit entière de recherches qui n'avaient rien donné. Qu'est-ce qui lui arrivait, au \njuste ? À cause de quoi ? Et comment régler ça ?"
+                "text": "Taki se rappela à quel point elle s'était sentie perdue, quelques jours \nplus tôt, après une nuit entière de recherches qui n'avaient rien \ndonné. Qu'est-ce qui lui arrivait, au juste ? À cause de quoi ? Et comment régler ça ?"
             }
         ],
         "atts": {
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki ne ferait qu'annoncer d'avance qu'elle partait avant la fin, comme une traîtresse \nqui demande pardon à celle qu'elle trahit. Ça ne consolerait qu'elle-même."
+                "text": "Taki ne ferait qu'annoncer d'avance qu'elle partait avant la fin, \ncomme une traîtresse qui demande pardon à celle qu'elle trahit. \nÇa ne consolerait qu'elle-même."
             }
         ],
         "atts": {
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un goût amer au fond de la gorge la fit soupirer malgré elle, et elle se sentit soudain \nimpuissante, toute faible."
+                "text": "Un goût amer au fond de la gorge la fit soupirer malgré elle, \net elle se sentit soudain impuissante, toute faible."
             }
         ],
         "atts": {
@@ -832,7 +832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle rinça bien les coquillages qu'elle avait dans les mains et, dans l'eau, ils \ndécoupèrent le reflet du compte à rebours en tout petits morceaux."
+                "text": "Elle rinça bien les coquillages qu'elle avait dans les mains et, \ndans l'eau, ils découpèrent le reflet du compte à rebours en tout petits morceaux."
             }
         ],
         "atts": {
@@ -947,7 +947,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori, la bouche entrouverte, avait visiblement encore quelque chose à dire. Mais \nTaki, déjà accroupie, avait déniché la marmite au fond du placard et l'emportait dans \nses bras jusqu'au robinet pour la remplir."
+                "text": "Tomori, la bouche entrouverte, avait visiblement encore quelque \nchose à dire. Mais Taki, déjà accroupie, avait déniché la marmite \nau fond du placard et l'emportait dans ses bras jusqu'au robinet pour la remplir."
             }
         ],
         "atts": {
@@ -1039,7 +1039,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se retourna. Une drôle d'intuition lui soufflait que Tomori avait déjà mis le doigt \nsur le vrai problème. Les excuses pour expliquer son état arrivaient ensuite, sans \ngrande conviction : un rhume, une allergie au pollen..."
+                "text": "Elle se retourna. Une drôle d'intuition lui soufflait que Tomori avait \ndéjà mis le doigt sur le vrai problème. Les excuses pour expliquer \nson état arrivaient ensuite, sans grande conviction : un rhume, une allergie au pollen..."
             }
         ],
         "atts": {
@@ -1062,7 +1062,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais la question de Tomori freina net, puis braqua à fond, comme une voiture dans \nun virage en épingle."
+                "text": "Mais la question de Tomori freina net, puis braqua à fond, \ncomme une voiture dans un virage en épingle."
             }
         ],
         "atts": {
@@ -1108,7 +1108,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori lui prit la petite marmite des mains et se mit au travail. Bientôt, on \nn'entendit plus dans la cuisine que les dés d'oignon qui grésillaient dans l'huile."
+                "text": "Tomori lui prit la petite marmite des mains et se mit au travail. \nBientôt, on n'entendit plus dans la cuisine que les dés d'oignon \nqui grésillaient dans l'huile."
             }
         ],
         "atts": {
@@ -1223,7 +1223,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le couteau claquait sans arrêt sur la planche, et tout ce qu'elles avaient préparé à \ndeux envahit vite le plan de travail."
+                "text": "Le couteau claquait sans arrêt sur la planche, \net tout ce qu'elles avaient préparé à deux envahit vite le plan de travail."
             }
         ],
         "atts": {
@@ -1292,7 +1292,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Toute la garniture de la soupe est dans la marmite. Le reste, je vais le poser sur la \ntable en attendant."
+                "text": "Toute la garniture de la soupe est dans la marmite. \nLe reste, je vais le poser sur la table en attendant."
             }
         ],
         "atts": {
@@ -1338,7 +1338,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les légumes, ça rend de l'eau à la cuisson. À l'arrivée, il y en a toujours \nmoins qu'on croit."
+                "text": "Les légumes, ça rend de l'eau à la cuisson. À l'arrivée, \nil y en a toujours moins qu'on croit."
             }
         ],
         "atts": {
@@ -1361,7 +1361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Cela dit, c'est vrai qu'il y en a bien assez. Tomori en aura pour plusieurs jours, à elle \ntoute seule. Il serait temps de s'arrêter.)"
+                "text": "(Cela dit, c'est vrai qu'il y en a bien assez. \nTomori en aura pour plusieurs jours, à elle toute seule. Il serait temps de s'arrêter.)"
             }
         ],
         "atts": {
@@ -1384,7 +1384,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pour finir, je vais faire des pommes de terre en fines lanières, sautées au poivron \nvert. Tu as quelque chose de pratique pour éplucher, ici ?"
+                "text": "Pour finir, je vais faire des pommes de terre en fines \nlanières, sautées au poivron vert. Tu as quelque chose de pratique pour éplucher, ici ?"
             }
         ],
         "atts": {
@@ -1407,7 +1407,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un épluche-légumes, tu veux dire ? Je crois que j'en ai acheté un, une fois... Attends, \nje vais chercher, je devrais avoir ça."
+                "text": "Un épluche-légumes, tu veux dire ? Je crois que j'en ai acheté un, \nune fois... Attends, je vais chercher, je devrais avoir ça."
             }
         ],
         "atts": {
@@ -1430,7 +1430,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori fit quelques pas jusqu'à la marmite, versa la crème dans la soupe épaisse, qui \nmijotait depuis un moment, et quitta la cuisine. Il ne restait plus que Taki, en \ncompagnie d'un tas de poivrons et de pommes de terre."
+                "text": "Tomori fit quelques pas jusqu'à la marmite, versa la crème \ndans la soupe épaisse, qui mijotait depuis un moment, et quitta \nla cuisine. Il ne restait plus que Taki, en compagnie d'un tas de poivrons et de pommes de terre."
             }
         ],
         "atts": {
@@ -1438,7 +1438,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1545,7 +1545,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout était parti de la sensation bizarre qu'elle avait eue en rentrant chez elle. L'étrange écart \nde température, l'évanouissement soudain, le rêve incompréhensible, et ce compte à rebours \nsuspendu au-dessus de sa tête, qui se rapprochait de zéro à chaque seconde."
+                "text": "Tout était parti de la sensation bizarre qu'elle avait eue en rentrant chez elle. \nL'étrange écart de température, l'évanouissement soudain, le rêve incompréhensible, et ce \ncompte à rebours suspendu au-dessus de sa tête, qui se rapprochait de zéro à chaque seconde."
             }
         ],
         "atts": {
@@ -1568,7 +1568,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dès le premier matin, en s'éloignant du lavabo, elle avait complètement perdu le \nrythme, comme une gamine à qui on vient d'enlever les petites roues de son vélo et \nqui file, les jambes en coton, vers sa première chute."
+                "text": "Dès le premier matin, en s'éloignant du lavabo, elle avait \ncomplètement perdu le rythme, comme une gamine à qui on vient \nd'enlever les petites roues de son vélo et qui file, les jambes en coton, vers sa première chute."
             }
         ],
         "atts": {
@@ -1576,7 +1576,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1591,7 +1591,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À paniquer comme ça devant l'inconnu, elle finirait forcément par en payer le \nprix. Ce qu'elle savait déjà ne lui faisait pas peur. Et pourtant, elle avait toujours \nla tête ailleurs."
+                "text": "À paniquer comme ça devant l'inconnu, elle finirait forcément \npar en payer le prix. Ce qu'elle savait déjà ne lui faisait pas peur. \nEt pourtant, elle avait toujours la tête ailleurs."
             }
         ],
         "atts": {
@@ -1660,7 +1660,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les cernes qui allaient et venaient, les maux de tête devenus quotidiens... Elle les \navait pris pour des avertissements de son corps. Et si c'étaient en réalité les signes \navant-coureurs d'une autre catastrophe, qui la dépassait ?"
+                "text": "Les cernes qui allaient et venaient, les maux de tête devenus \nquotidiens... Elle les avait pris pour des avertissements de son corps. \nEt si c'étaient en réalité les signes avant-coureurs d'une autre catastrophe, qui la dépassait ?"
             }
         ],
         "atts": {
@@ -1668,7 +1668,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1683,7 +1683,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle s'était bien dit que c'était juste le contrecoup de toute cette fatigue \naccumulée. Mais ce pouls qui baissait par paliers, contre toute logique, démolissait \ncette hypothèse."
+                "text": "Elle s'était bien dit que c'était juste le contrecoup \nde toute cette fatigue accumulée. Mais ce pouls qui baissait \npar paliers, contre toute logique, démolissait cette hypothèse."
             }
         ],
         "atts": {
@@ -1706,7 +1706,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat noir du rêve, celui qui lui avait annoncé que ses jours étaient comptés, se \nconfondait avec le souvenir du chat croisé un soir, en rentrant chez elle."
+                "text": "Le chat noir du rêve, celui qui lui avait annoncé que ses jours \nétaient comptés, se confondait avec le souvenir du chat croisé un soir, en rentrant chez elle."
             }
         ],
         "atts": {
@@ -1714,7 +1714,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1752,7 +1752,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina ferma les yeux : un jour où elle y était allée trop fort, elle avait reçu des \ngraines de piment en plein dans l'œil. Pour enlever le trognon d'un poivron, c'était \nplus pratique de l'enfoncer avec le pouce que de l'arracher comme une brute."
+                "text": "Taki Shiina ferma les yeux : un jour où elle y était allée trop fort, \nelle avait reçu des graines de piment en plein dans l'œil. Pour enlever le trognon d'un poivron, \nc'était plus pratique de l'enfoncer avec le pouce que de l'arracher comme une brute."
             }
         ],
         "atts": {
@@ -1760,7 +1760,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1775,7 +1775,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais les pensées qui la tracassaient avaient gardé leur élan. Son pouce non plus ne \nfreina pas à temps, et le poivron éclata dans sa main."
+                "text": "Mais les pensées qui la tracassaient avaient gardé leur élan. \nSon pouce non plus ne freina pas à temps, et le poivron éclata dans sa main."
             }
         ],
         "atts": {
@@ -1821,7 +1821,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina essaya de se sortir ces questions de la tête, comme on enlève les graines \nd'un poivron. Sa décision était prise, inutile de ruminer. Mais autour d'elle, tout \nétait silencieux."
+                "text": "Taki Shiina essaya de se sortir ces questions de la tête, \ncomme on enlève les graines d'un poivron. Sa décision était prise, \ninutile de ruminer. Mais autour d'elle, tout était silencieux."
             }
         ],
         "atts": {
@@ -1844,7 +1844,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle secoua la tête et prit la pomme de terre. Le creux verdâtre la fixait toujours, \ncomme un œil."
+                "text": "Elle secoua la tête et prit la pomme de terre. \nLe creux verdâtre la fixait toujours, comme un œil."
             }
         ],
         "atts": {
@@ -1867,7 +1867,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Brr... Rien que de la voir, ça me met mal à l'aise. Autant lui régler son \ncompte tout de suite."
+                "text": "Brr... Rien que de la voir, ça me met mal à l'aise. \nAutant lui régler son compte tout de suite."
             }
         ],
         "atts": {
@@ -1959,7 +1959,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La réponse arriva du fond de l'appartement, tellement étouffée par les murs qu'elle \nsemblait venir de très loin."
+                "text": "La réponse arriva du fond de l'appartement, tellement étouffée \npar les murs qu'elle semblait venir de très loin."
             }
         ],
         "atts": {
@@ -1982,7 +1982,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki n'allait évidemment pas la presser. Elle retourna à la planche à découper et passa \nen revue tout ce qu'elle avait préparé."
+                "text": "Taki n'allait évidemment pas la presser. Elle retourna à la planche \nà découper et passa en revue tout ce qu'elle avait préparé."
             }
         ],
         "atts": {
@@ -2074,7 +2074,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit le bol, et ses baguettes se remirent à battre toutes seules. Pour une \nomelette roulée, toutes ces bulles ne servent à rien : c'était juste sa façon de se \ndéfouler en cuisine."
+                "text": "Elle prit le bol, et ses baguettes se remirent à battre toutes seules. \nPour une omelette roulée, toutes ces bulles ne servent à rien : \nc'était juste sa façon de se défouler en cuisine."
             }
         ],
         "atts": {
@@ -2097,7 +2097,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Contre la porcelaine du bol, les baguettes faisaient un tac-tac bien régulier. Une \nbatteuse est toujours plus sensible au rythme que les autres : là, c'était du 120 bpm. \nElle ralentit : 100. Encore un peu : 60."
+                "text": "Contre la porcelaine du bol, les baguettes faisaient un tac-tac \nbien régulier. Une batteuse est toujours plus sensible au rythme \nque les autres : là, c'était du 120 bpm. Elle ralentit : 100. Encore un peu : 60."
             }
         ],
         "atts": {
@@ -2120,7 +2120,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À force de s'activer, elle avait les bras en compote et ralentissait peu à peu. Mais \nelle restait en rythme, par habitude, et le bruit des petits coups tournait en rond \ndans la cuisine vide."
+                "text": "À force de s'activer, elle avait les bras en compote \net ralentissait peu à peu. Mais elle restait en rythme, par habitude, \net le bruit des petits coups tournait en rond dans la cuisine vide."
             }
         ],
         "atts": {
@@ -2189,7 +2189,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sa main s'arrêta, mais pas le bruit. L'aiguille des secondes, suspendue au-dessus de sa \ntête comme une épée de Damoclès, courait sans arrêt. Elle avait maintenant droit à \nson propre bruitage, et elle venait frimer à l'oreille de Taki Shiina."
+                "text": "Sa main s'arrêta, mais pas le bruit. L'aiguille \ndes secondes, suspendue au-dessus de sa tête comme une épée de Damoclès, courait sans arrêt. \nElle avait maintenant droit à son propre bruitage, et elle venait frimer à l'oreille de Taki Shiina."
             }
         ],
         "atts": {
@@ -2197,7 +2197,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -2235,7 +2235,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Être avec Tomori, ce n'est pas du temps perdu, évidemment. Sauf que...)"
+                "text": "(Être avec Tomori, ce n'est pas du temps perdu, \névidemment. Sauf que...)"
             }
         ],
         "atts": {
@@ -2350,7 +2350,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« On trouvera toujours un moment. On est un groupe pour la vie, après tout. »"
+                "text": "« On trouvera toujours un moment. On est un groupe \npour la vie, après tout. »"
             }
         ],
         "atts": {
@@ -2396,7 +2396,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si elles étaient aussi tranquilles et sûres d'elles, c'est parce que toute une vie, c'est long. Taki \ncomptait bien jouer encore de la batterie quand elle serait une petite vieille. Alors, tant qu'elles \nétaient jeunes, elles n'étaient pas à une ou deux répétitions près."
+                "text": "Si elles étaient aussi tranquilles et sûres d'elles, c'est parce que toute une vie, c'est long. \nTaki comptait bien jouer encore de la batterie quand elle serait une petite vieille. \nAlors, tant qu'elles étaient jeunes, elles n'étaient pas à une ou deux répétitions près."
             }
         ],
         "atts": {
@@ -2442,7 +2442,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(D'abord, je profite de ce repas avec Tomori, jusqu'à la dernière bouchée... L'occasion \nne se représentera peut-être plus.)"
+                "text": "(D'abord, je profite de ce repas avec Tomori, \njusqu'à la dernière bouchée... L'occasion ne se représentera peut-être plus.)"
             }
         ],
         "atts": {
@@ -2465,7 +2465,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il fallait oublier ces chiffres, qui finiraient à zéro de toute façon. Tout le monde \nmeurt un jour. Le plus important, c'était de se dépêcher de laisser quelque chose."
+                "text": "Il fallait oublier ces chiffres, qui finiraient à zéro de toute façon. \nTout le monde meurt un jour. Le plus important, \nc'était de se dépêcher de laisser quelque chose."
             }
         ],
         "atts": {
@@ -2488,7 +2488,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'est vrai, la partition, qui aurait dû couler comme de l'eau, était restée coincée \nà mi-chemin. Mais créer, ce n'est pas se laisser guider par l'inspiration... enfin, \npas seulement."
+                "text": "C'est vrai, la partition, qui aurait dû couler comme de l'eau, \nétait restée coincée à mi-chemin. Mais créer, \nce n'est pas se laisser guider par l'inspiration... enfin, pas seulement."
             }
         ],
         "atts": {
@@ -2511,7 +2511,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au milieu de cette masse de brouillons ratés, il y avait peut-être un passage à peu \nprès utilisable. Les perles de l'inspiration, on ne tombe pas toujours dessus par \nhasard : il faut aussi les polir, et ça fait mal."
+                "text": "Au milieu de cette masse de brouillons ratés, il y avait peut-être \nun passage à peu près utilisable. Les perles de l'inspiration, on \nne tombe pas toujours dessus par hasard : il faut aussi les polir, et ça fait mal."
             }
         ],
         "atts": {
@@ -2626,7 +2626,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les idées bouillonnaient sous son crâne. Elle fit de son mieux pour garder le couvercle \nsur les plus sombres."
+                "text": "Les idées bouillonnaient sous son crâne. Elle fit de son mieux \npour garder le couvercle sur les plus sombres."
             }
         ],
         "atts": {
@@ -2649,7 +2649,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les œufs battus n'allaient pas avoir la gentillesse de s'assaisonner tout seuls sous \nprétexte qu'elle avait des ennuis. Salés ou pas salés ? La question était toujours là, et \nle seul moyen de savoir, c'était de goûter."
+                "text": "Les œufs battus n'allaient pas avoir la gentillesse \nde s'assaisonner tout seuls sous prétexte qu'elle avait des ennuis. \nSalés ou pas salés ? La question était toujours là, et le seul moyen de savoir, c'était de goûter."
             }
         ],
         "atts": {
@@ -2657,7 +2657,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -2695,7 +2695,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un goût d'œuf cru, et pas la moindre trace de sel. La moitié du problème était réglée, \nc'était déjà ça."
+                "text": "Un goût d'œuf cru, et pas la moindre trace de sel. \nLa moitié du problème était réglée, c'était déjà ça."
             }
         ],
         "atts": {
@@ -2718,7 +2718,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Plutôt que de rester les bras ballants, autant assaisonner les œufs avant le retour de \nTomori et, dans la foulée, s'occuper de l'omelette."
+                "text": "Plutôt que de rester les bras ballants, autant assaisonner les œufs \navant le retour de Tomori et, dans la foulée, s'occuper de l'omelette."
             }
         ],
         "atts": {
@@ -2764,7 +2764,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur le plan de travail, il y avait un petit flacon en verre avec un couvercle en bois. \nElle le prit et le secoua doucement : des grains blancs crissèrent à l'intérieur."
+                "text": "Sur le plan de travail, il y avait un petit flacon en verre \navec un couvercle en bois. Elle le prit et le secoua doucement : \ndes grains blancs crissèrent à l'intérieur."
             }
         ],
         "atts": {
@@ -2787,7 +2787,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Je ne suis plus une débutante, et pourtant, chaque fois, j'ai peur de confondre le sel \net le glutamate.)"
+                "text": "(Je ne suis plus une débutante, et pourtant, chaque fois, \nj'ai peur de confondre le sel et le glutamate.)"
             }
         ],
         "atts": {
@@ -2833,7 +2833,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina dévissa le flacon et en approcha le nez. Une odeur piquante lui monta aux \nnarines : ce n'était ni l'un ni l'autre, mais du poivre blanc."
+                "text": "Taki Shiina dévissa le flacon et en approcha le nez. Une odeur \npiquante lui monta aux narines : ce n'était ni l'un ni l'autre, mais du poivre blanc."
             }
         ],
         "atts": {
@@ -2902,7 +2902,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Après cette fausse alerte, elle chercha avec beaucoup plus de sérieux. Un par un, les \npots montaient et redescendaient dans sa main."
+                "text": "Après cette fausse alerte, elle chercha avec beaucoup plus de sérieux. \nUn par un, les pots montaient et redescendaient dans sa main."
             }
         ],
         "atts": {
@@ -2925,7 +2925,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand elle arriva à un petit pot en porcelaine vert pâle, collé contre le mur, ses \ndoigts sentirent quelque chose de bizarre."
+                "text": "Quand elle arriva à un petit pot en porcelaine vert pâle, \ncollé contre le mur, ses doigts sentirent quelque chose de bizarre."
             }
         ],
         "atts": {
@@ -2971,7 +2971,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle tourna le pot. Du côté du mur, sous un morceau de scotch transparent, il y avait \nun bout de papier avec l'écriture de Tomori Takamatsu : « Sel »."
+                "text": "Elle tourna le pot. Du côté du mur, sous un morceau de scotch \ntransparent, il y avait un bout de papier avec l'écriture de Tomori Takamatsu : « Sel »."
             }
         ],
         "atts": {
@@ -3017,7 +3017,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle n'était donc pas la seule à avoir peur de se tromper de condiment. Taki craignait \ntoujours que ce genre de doute la fasse passer pour une fille pas sûre d'elle. Mais si \nTomori avait le même, ça la rassurait."
+                "text": "Elle n'était donc pas la seule à avoir peur de se tromper \nde condiment. Taki craignait toujours que ce genre de doute la fasse \npasser pour une fille pas sûre d'elle. Mais si Tomori avait le même, ça la rassurait."
             }
         ],
         "atts": {
@@ -3063,7 +3063,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce petit détail tout bête balaya ses idées noires. Détendue, elle se consacra tout \nentière au plat qui l'attendait."
+                "text": "Ce petit détail tout bête balaya ses idées noires. \nDétendue, elle se consacra tout entière au plat qui l'attendait."
             }
         ],
         "atts": {
@@ -3109,7 +3109,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Poser la poêle, allumer la plaque. Pour la première du groupe à avoir vécu seule, ces \ngestes étaient devenus des réflexes."
+                "text": "Poser la poêle, allumer la plaque. Pour la première du groupe \nà avoir vécu seule, ces gestes étaient devenus des réflexes."
             }
         ],
         "atts": {
@@ -3155,7 +3155,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les œufs battus n'allaient pas avoir la gentillesse de s'assaisonner tout seuls sous \nprétexte qu'elle avait des ennuis. Salés ou pas salés ? La question était toujours là, et \nle seul moyen de savoir, c'était de goûter."
+                "text": "Les œufs battus n'allaient pas avoir la gentillesse \nde s'assaisonner tout seuls sous prétexte qu'elle avait des ennuis. \nSalés ou pas salés ? La question était toujours là, et le seul moyen de savoir, c'était de goûter."
             }
         ],
         "atts": {
@@ -3163,7 +3163,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -3201,7 +3201,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un goût d'œuf cru, et pas la moindre trace de sel. La moitié du problème était réglée, \nc'était déjà ça."
+                "text": "Un goût d'œuf cru, et pas la moindre trace de sel. \nLa moitié du problème était réglée, c'était déjà ça."
             }
         ],
         "atts": {
@@ -3224,7 +3224,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Vu ce qu'elle venait de décider, il fallait accélérer : autant finir l'omelette avant le \nretour de Tomori."
+                "text": "Vu ce qu'elle venait de décider, il fallait accélérer : \nautant finir l'omelette avant le retour de Tomori."
             }
         ],
         "atts": {
@@ -3270,7 +3270,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit un flacon en verre avec un couvercle en bois et le secoua doucement : des \ngrains blancs crissèrent à l'intérieur. Avec précaution, Taki Shiina en versa la bonne \ndose dans les œufs."
+                "text": "Elle prit un flacon en verre avec un couvercle en bois \net le secoua doucement : des grains blancs crissèrent à l'intérieur. \nAvec précaution, Taki Shiina en versa la bonne dose dans les œufs."
             }
         ],
         "atts": {
@@ -3339,7 +3339,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au lieu de fondre comme Taki s'y attendait, les cristaux coulèrent dans l'œuf, puis \nremontèrent à la surface. Maintenant, plus de doute : c'étaient des débris de plante."
+                "text": "Au lieu de fondre comme Taki s'y attendait, \nles cristaux coulèrent dans l'œuf, puis remontèrent à la surface. \nMaintenant, plus de doute : c'étaient des débris de plante."
             }
         ],
         "atts": {
@@ -3431,7 +3431,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cet obstacle sorti de nulle part avait coupé court à ses idées noires. Elle soupira et \nchercha une solution."
+                "text": "Cet obstacle sorti de nulle part avait coupé court à ses idées noires. \nElle soupira et chercha une solution."
             }
         ],
         "atts": {
@@ -3454,7 +3454,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(En fait, j'ai mis la dose pour du sel, il ne doit pas y en avoir tant que ça. Ça ne \ndevrait pas trop changer le goût.)"
+                "text": "(En fait, j'ai mis la dose pour du sel, il ne doit pas y en avoir tant \nque ça. Ça ne devrait pas trop changer le goût.)"
             }
         ],
         "atts": {
@@ -3477,7 +3477,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Et si j'en faisais plutôt une soupe aux œufs battus ? Du poivre dans une soupe, ça \npasse bien, et ça relèvera le goût.)"
+                "text": "(Et si j'en faisais plutôt une soupe aux œufs battus ? \nDu poivre dans une soupe, ça passe bien, et ça relèvera le goût.)"
             }
         ],
         "atts": {
@@ -3523,7 +3523,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Poser la casserole, allumer la plaque. Dire que la première de MyGO!!!!! à avoir vécu \nseule en était encore à faire des erreurs de débutante..."
+                "text": "Poser la casserole, allumer la plaque. \nDire que la première de MyGO!!!!! à avoir vécu seule en était encore \nà faire des erreurs de débutante..."
             }
         ],
         "atts": {
@@ -3615,7 +3615,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori était apparue derrière elle sans qu'elle s'en rende compte, un petit couteau de \ncuisine à la main. Voilà ce qui arrive quand on se détend d'un coup après des jours \npassés sur les nerfs : Taki avait fait un bond."
+                "text": "Tomori était apparue derrière elle sans qu'elle s'en rende compte, \nun petit couteau de cuisine à la main. Voilà ce qui arrive \nquand on se détend d'un coup après des jours passés sur les nerfs : Taki avait fait un bond."
             }
         ],
         "atts": {
@@ -3623,7 +3623,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -3684,7 +3684,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "J'ai cherché dans toutes les pièces, mais je n'ai pas retrouvé l'épluche-légumes... On \nn'a qu'à faire ça au couteau."
+                "text": "J'ai cherché dans toutes les pièces, mais je n'ai pas \nretrouvé l'épluche-légumes... On n'a qu'à faire ça au couteau."
             }
         ],
         "atts": {
@@ -3730,7 +3730,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit le couteau des mains de Tomori et attrapa une pomme de terre. Du doigt, \nelle poussa la lame sous la peau, fit tourner, et une longue épluchure se déroula."
+                "text": "Elle prit le couteau des mains de Tomori et attrapa une pomme \nde terre. Du doigt, elle poussa la lame sous la peau, fit tourner, \net une longue épluchure se déroula."
             }
         ],
         "atts": {
@@ -3822,7 +3822,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle pinça le bout de la longue épluchure et l'enroula plusieurs fois sur elle-même, \nentre ses mains refermées. Une petite fleur brune s'épanouit au creux de sa paume."
+                "text": "Elle pinça le bout de la longue épluchure et l'enroula plusieurs fois \nsur elle-même, entre ses mains refermées. \nUne petite fleur brune s'épanouit au creux de sa paume."
             }
         ],
         "atts": {
@@ -3891,7 +3891,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À la base de la pyramide des besoins, il y a les besoins physiologiques, comme \nmanger. Et ce qui fleurit au pied de la pyramide, ce sont ces petites fleurs-là."
+                "text": "À la base de la pyramide des besoins, \nil y a les besoins physiologiques, comme manger. \nEt ce qui fleurit au pied de la pyramide, ce sont ces petites fleurs-là."
             }
         ],
         "atts": {
@@ -3914,7 +3914,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu t'es donné beaucoup de mal en cuisine aujourd'hui. Toi aussi, tu as \ndroit à une fleur."
+                "text": "Tu t'es donné beaucoup de mal en cuisine aujourd'hui. \nToi aussi, tu as droit à une fleur."
             }
         ],
         "atts": {
@@ -3937,7 +3937,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori fixa la fleur avec un cure-dent et la tendit à Taki, occupée à couper ses \npommes de terre en lanières."
+                "text": "Tomori fixa la fleur avec un cure-dent et la tendit à Taki, \noccupée à couper ses pommes de terre en lanières."
             }
         ],
         "atts": {
@@ -4006,7 +4006,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Les poches de mon manteau sont grandes, elle ne risque pas de s'y faire écraser. Je \nl'enveloppe dans du papier et je la range là.)"
+                "text": "(Les poches de mon manteau sont grandes, \nelle ne risque pas de s'y faire écraser. Je l'enveloppe dans du papier et je la range là.)"
             }
         ],
         "atts": {
@@ -4029,7 +4029,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pendant que Taki s'interrompait pour ranger la fleur en épluchure, Tomori puisa une \nlouche de mijoté."
+                "text": "Pendant que Taki s'interrompait pour ranger la fleur en épluchure, \nTomori puisa une louche de mijoté."
             }
         ],
         "atts": {
@@ -4098,7 +4098,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et si tu achètes tout ça d'un coup, c'est que tu t'es encore lancée dans quelque chose \net que tu ne comptes pas manger correctement. Je me trompe ?"
+                "text": "Et si tu achètes tout ça d'un coup, c'est que tu t'es encore lancée \ndans quelque chose et que tu ne comptes pas manger correctement. Je me trompe ?"
             }
         ],
         "atts": {
@@ -4167,7 +4167,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Touchée qu'on se soucie d'elle, gênée d'avoir été percée à jour, Taki Shiina ne trouva \nplus rien à répondre au sourire résigné de Tomori."
+                "text": "Touchée qu'on se soucie d'elle, gênée d'avoir été percée \nà jour, Taki Shiina ne trouva plus rien à répondre au sourire résigné de Tomori."
             }
         ],
         "atts": {
@@ -4190,7 +4190,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori lui tendit un bol. La soupe était prête et sentait délicieusement bon, avec un \nparfum de crème. Taki Shiina n'avait pas arrêté de la matinée, et la faim se réveilla \npile à ce moment-là. Elle but une petite gorgée au bord du bol."
+                "text": "Tomori lui tendit un bol. La soupe était prête et sentait \ndélicieusement bon, avec un parfum de crème. Taki Shiina n'avait pas arrêté de la matinée, \net la faim se réveilla pile à ce moment-là. Elle but une petite gorgée au bord du bol."
             }
         ],
         "atts": {
@@ -4198,7 +4198,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -4236,7 +4236,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle prit une petite cuillère et en goûta encore. La chair des palourdes était douce et \ndélicate, le bouillon chaud et bien épais. En une bouchée, la fatigue de ces derniers \njours sembla s'alléger un peu, et elle laissa échapper un long soupir de bien-être."
+                "text": "Elle prit une petite cuillère et en goûta encore. La chair des palourdes était douce et délicate, \nle bouillon chaud et bien épais. En une bouchée, la fatigue de ces \nderniers jours sembla s'alléger un peu, et elle laissa échapper un long soupir de bien-être."
             }
         ],
         "atts": {
@@ -4244,7 +4244,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -4259,7 +4259,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Aucune cuisinière ne résiste quand on fait cette tête-là en goûtant son plat. \nTomori resservit une louche à Taki, visiblement bien décidée à lui remplir le \nventre rien qu'avec ça."
+                "text": "Aucune cuisinière ne résiste quand on fait cette tête-là \nen goûtant son plat. Tomori resservit une louche à Taki, \nvisiblement bien décidée à lui remplir le ventre rien qu'avec ça."
             }
         ],
         "atts": {
@@ -4305,7 +4305,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pendant nos études, tu te faisais du souci pour le groupe. Depuis ton stage, tu t'en \nfais aussi pour tes petits élèves. Et quand chacune de nous est partie vivre seule, \naprès le diplôme, tu t'en faisais encore pour moi, à te demander si je saurais cuisiner."
+                "text": "Pendant nos études, tu te faisais du souci pour le groupe. Depuis ton \nstage, tu t'en fais aussi pour tes petits élèves. Et quand chacune de nous est partie vivre seule, \naprès le diplôme, tu t'en faisais encore pour moi, à te demander si je saurais cuisiner."
             }
         ],
         "atts": {
@@ -4313,7 +4313,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -4351,7 +4351,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pour le groupe, le plus dur, c'étaient les débuts, et ils sont derrière nous \ndepuis longtemps."
+                "text": "Pour le groupe, le plus dur, c'étaient les débuts, \net ils sont derrière nous depuis longtemps."
             }
         ],
         "atts": {
@@ -4374,7 +4374,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La petite fille sur les photos que tu nous as envoyées, on dirait qu'elle aussi a pris \ngoût à la batterie, ces derniers temps."
+                "text": "La petite fille sur les photos que tu nous as envoyées, \non dirait qu'elle aussi a pris goût à la batterie, ces derniers temps."
             }
         ],
         "atts": {
@@ -4397,7 +4397,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et pour le dernier souci, la réponse était déjà dans les bols : Tomori la portait à table, \net sa voix arriva du salon."
+                "text": "Et pour le dernier souci, la réponse était déjà dans les bols : \nTomori la portait à table, et sa voix arriva du salon."
             }
         ],
         "atts": {
@@ -4489,7 +4489,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina avait les joues en feu, comme si elle avait de la fièvre, et une chaleur lui \nmontait aux yeux. Elle baissa la tête, et ses longs cheveux glissèrent comme de l'eau \ndevant ses oreilles, rouges de gêne."
+                "text": "Taki Shiina avait les joues en feu, comme si elle avait de la fièvre, \net une chaleur lui montait aux yeux. Elle baissa la tête, \net ses longs cheveux glissèrent comme de l'eau devant ses oreilles, rouges de gêne."
             }
         ],
         "atts": {
@@ -4535,7 +4535,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'eau bouillait déjà à gros bouillons. Du bout de ses baguettes, Taki démêla les algues \ndans la casserole. En reprenant le bol d'œufs, elle y jeta tout de même un regard \ninquiet : le plus gros du poivre blanc était retombé au fond."
+                "text": "L'eau bouillait déjà à gros bouillons. Du bout de ses baguettes, \nTaki démêla les algues dans la casserole. En reprenant le bol d'œufs, \nelle y jeta tout de même un regard inquiet : le plus gros du poivre blanc était retombé au fond."
             }
         ],
         "atts": {
@@ -4543,7 +4543,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -4581,7 +4581,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle versa l'œuf dans l'eau. Des filaments fins comme des fils d'or se mirent à tourner \nen suivant ses baguettes."
+                "text": "Elle versa l'œuf dans l'eau. Des filaments fins \ncomme des fils d'or se mirent à tourner en suivant ses baguettes."
             }
         ],
         "atts": {
@@ -4650,7 +4650,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle trouva le bon pot, fit tomber deux petites cuillerées de sel dans la soupe et \ncontinua de remuer."
+                "text": "Elle trouva le bon pot, fit tomber deux petites cuillerées de sel \ndans la soupe et continua de remuer."
             }
         ],
         "atts": {
@@ -4696,7 +4696,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les yeux fixés sur le tourbillon que ses baguettes creusaient au milieu de la casserole, \nelle compta les secondes dans sa tête."
+                "text": "Les yeux fixés sur le tourbillon que ses baguettes creusaient \nau milieu de la casserole, elle compta les secondes dans sa tête."
             }
         ],
         "atts": {
@@ -4742,7 +4742,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(C'est le fond du tourbillon qui aspire l'œuf et les algues, ou c'est ma main qui les \nfait ressortir ?)"
+                "text": "(C'est le fond du tourbillon qui aspire l'œuf et les algues, \nou c'est ma main qui les fait ressortir ?)"
             }
         ],
         "atts": {
@@ -4857,7 +4857,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle se sentit pencher vers la droite et voulut se redresser un peu vers la gauche, \nmais se retrouva la main en appui sur le plan de travail."
+                "text": "Elle se sentit pencher vers la droite et voulut se redresser \nun peu vers la gauche, mais se retrouva la main en appui sur le plan de travail."
             }
         ],
         "atts": {
@@ -4880,7 +4880,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La plaque à induction, qui venait de servir pour la soupe crémeuse aux palourdes, \nétait encore chaude. Taki retira sa main avec une grimace de douleur."
+                "text": "La plaque à induction, qui venait de servir pour la soupe crémeuse \naux palourdes, était encore chaude. Taki retira sa main avec une grimace de douleur."
             }
         ],
         "atts": {
@@ -4926,7 +4926,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le monde avait fini de tourner, apparemment, mais le sol n'était pas encore redevenu \nsolide. Le vertige entrait dans une phase qu'elle connaissait bien."
+                "text": "Le monde avait fini de tourner, apparemment, mais le sol n'était pas \nencore redevenu solide. Le vertige entrait dans une phase qu'elle connaissait bien."
             }
         ],
         "atts": {
@@ -4972,7 +4972,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La poêle était à la bonne température. Taki en huila le fond au pinceau, versa l'œuf, \ninclina la poêle et roula la couche cuite."
+                "text": "La poêle était à la bonne température. Taki en huila le fond \nau pinceau, versa l'œuf, inclina la poêle et roula la couche cuite."
             }
         ],
         "atts": {
@@ -4995,7 +4995,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Huiler, verser l'œuf, incliner la poêle, rouler la couche cuite. Pour faire une omelette \nroulée, il faut répéter ces gestes encore et encore."
+                "text": "Huiler, verser l'œuf, incliner la poêle, rouler la couche cuite. \nPour faire une omelette roulée, il faut répéter ces gestes encore et encore."
             }
         ],
         "atts": {
@@ -5018,7 +5018,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle poussa l'œuf vers le haut avec sa spatule en bois. Il avait collé au fond : pas assez \nd'huile, sans doute."
+                "text": "Elle poussa l'œuf vers le haut avec sa spatule en bois. \nIl avait collé au fond : pas assez d'huile, sans doute."
             }
         ],
         "atts": {
@@ -5087,7 +5087,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle avait juré à mi-voix. C'est en s'entendant qu'elle comprit qu'elle avait \npensé tout haut."
+                "text": "Elle avait juré à mi-voix. C'est en s'entendant qu'elle comprit \nqu'elle avait pensé tout haut."
             }
         ],
         "atts": {
@@ -5133,7 +5133,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle respirait de plus en plus vite, et son cœur battait si fort qu'elle l'entendait \ncomme s'il était collé à son oreille."
+                "text": "Elle respirait de plus en plus vite, et son cœur battait si fort \nqu'elle l'entendait comme s'il était collé à son oreille."
             }
         ],
         "atts": {
@@ -5156,7 +5156,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle eut soudain une impression de déjà-vu : cette panique sans raison, ce n'était pas \nla première fois."
+                "text": "Elle eut soudain une impression de déjà-vu : \ncette panique sans raison, ce n'était pas la première fois."
             }
         ],
         "atts": {
@@ -5202,7 +5202,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle éteignit la plaque et, sous les yeux de Tomori qui dressait la table, fonça tête \nbaissée dans la salle de bains."
+                "text": "Elle éteignit la plaque et, sous les yeux de Tomori \nqui dressait la table, fonça tête baissée dans la salle de bains."
             }
         ],
         "atts": {

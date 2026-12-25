@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout en parlant, elles étaient arrivées dans la chambre de Taki. Sur le bureau, il restait des \ncanettes de café et des sachets de gelée énergétique vides, qu'elle n'avait pas encore eu le \ntemps de jeter. Ce n'était pas vraiment en désordre, mais Taki se sentit gênée."
+                "text": "Tout en parlant, elles étaient arrivées dans la chambre de Taki. Sur le bureau, \nil restait des canettes de café et des sachets de gelée énergétique vides, qu'elle n'avait pas \nencore eu le temps de jeter. Ce n'était pas vraiment en désordre, mais Taki se sentit gênée."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle rassembla les canettes, comme pour aller les jeter. Au passage, elle avait dû \ntoucher la souris : l'écran de l'ordinateur s'alluma."
+                "text": "Elle rassembla les canettes, comme pour aller les jeter. Au passage, \nelle avait dû toucher la souris : l'écran de l'ordinateur s'alluma."
             }
         ],
         "atts": {
@@ -119,7 +119,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je croyais que tu avais terminé ton travail avant d'aller donner un coup de \nmain sur ce stream."
+                "text": "Je croyais que tu avais terminé ton travail \navant d'aller donner un coup de main sur ce stream."
             }
         ],
         "atts": {
@@ -533,7 +533,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je te l'avais dit : appelle-moi quand tu es libre. Je ne veux pas te retarder \ndans ton travail."
+                "text": "Je te l'avais dit : appelle-moi quand tu es libre. \nJe ne veux pas te retarder dans ton travail."
             }
         ],
         "atts": {
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Quand on n'a pas d'inspiration, on a beau rester devant l'ordinateur, on n'écrit pas \nde belles phrases musicales."
+                "text": "... Quand on n'a pas d'inspiration, \non a beau rester devant l'ordinateur, on n'écrit pas de belles phrases musicales."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En restant toute seule devant l'ordinateur, tu n'écriras pas de plus belles \nphrases non plus."
+                "text": "En restant toute seule devant l'ordinateur, \ntu n'écriras pas de plus belles phrases non plus."
             }
         ],
         "atts": {
@@ -947,7 +947,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette fois... les autres m'ont déjà beaucoup inspirée. C'est grâce à elles que la mélodie \nest venue sans accroc."
+                "text": "Cette fois... les autres m'ont déjà beaucoup inspirée. \nC'est grâce à elles que la mélodie est venue sans accroc."
             }
         ],
         "atts": {
@@ -1154,7 +1154,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Ça fait longtemps que je ne suis plus la gamine qui avait besoin de l'aura de sa \nsœur pour exister.)"
+                "text": "(Ça fait longtemps que je ne suis plus la gamine \nqui avait besoin de l'aura de sa sœur pour exister.)"
             }
         ],
         "atts": {
@@ -1200,7 +1200,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si je t'ai appelée aujourd'hui, c'est juste que ça faisait longtemps qu'on ne \ns'était pas vues."
+                "text": "Si je t'ai appelée aujourd'hui, c'est juste que ça faisait longtemps \nqu'on ne s'était pas vues."
             }
         ],
         "atts": {
@@ -1292,7 +1292,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sa sœur avait l'air de trouver ça évident : si Taki l'avait fait venir, c'était pour lui \ndemander de l'aide. Est-ce que Maki voyait encore en elle la petite fille qui venait \nfrapper à sa porte au moindre problème ? Taki n'arriva pas à lui poser la question."
+                "text": "Sa sœur avait l'air de trouver ça évident : si Taki l'avait fait venir, \nc'était pour lui demander de l'aide. Est-ce que Maki voyait encore en elle la petite fille \nqui venait frapper à sa porte au moindre problème ? Taki n'arriva pas à lui poser la question."
             }
         ],
         "atts": {
@@ -1300,7 +1300,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},

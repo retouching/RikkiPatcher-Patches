@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki réfléchissait au programme de la journée quand, soudain, son bureau se mit à \nvibrer avec un bruit sourd, comme un avertissement."
+                "text": "Taki réfléchissait au programme de la journée quand, soudain, \nson bureau se mit à vibrer avec un bruit sourd, comme un avertissement."
             }
         ],
         "atts": {
@@ -27,11 +27,11 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "« Si tu es libre, on se voit ce soir ? Tu n'as qu'à me rejoindre directement après ton \ntravail. Depuis la dernière fois, tout le monde s'inquiète pour toi. "
+                "text": "« Si tu es libre, on se voit ce soir ? Tu n'as qu'à me rejoindre directement après ton travail. \nDepuis la dernière fois, tout le monde s'inquiète pour toi. \n"
             },
             {
                 "html": "style='color:#ff0000'",
-                "text": "D'ici quelques jours, \nje vais peut-être devoir partir pour Hokkaido."
+                "text": "D'ici quelques jours, je vais peut-être devoir partir pour Hokkaido."
             },
             {
                 "html": "style='color:#FfFffF'",
@@ -43,7 +43,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -81,7 +81,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un rendez-vous... dans un moment pareil. Taki Shiina se frotta le visage. Elle avait \nles joues raides, peut-être parce qu'elle venait de se réveiller, peut-être pour une \ntout autre raison."
+                "text": "Un rendez-vous... dans un moment pareil. \nTaki Shiina se frotta le visage. Elle avait les joues raides, \npeut-être parce qu'elle venait de se réveiller, peut-être pour une tout autre raison."
             }
         ],
         "atts": {
@@ -104,7 +104,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle savait qu'elle jouait très mal la comédie. Se renseigner l'air de rien sur un danger \nqui avait tout d'un délire, sans éveiller les soupçons, ce n'était pas dans ses cordes. \nOn la prenait pour qui ? Anon Chihaya ? Soyo Nagasaki ?"
+                "text": "Elle savait qu'elle jouait très mal la comédie. \nSe renseigner l'air de rien sur un danger qui avait tout d'un délire, sans éveiller les soupçons, \nce n'était pas dans ses cordes. On la prenait pour qui ? Anon Chihaya ? Soyo Nagasaki ?"
             }
         ],
         "atts": {
@@ -112,7 +112,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -127,7 +127,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce qui laissait Taki Shiina sans défense, c'était l'affection brûlante des autres et leurs \nquestions pleines de douceur. Pour ne pas être percée à jour, le mieux était encore de \nse replier sur son territoire."
+                "text": "Ce qui laissait Taki Shiina sans défense, c'était l'affection brûlante \ndes autres et leurs questions pleines de douceur. \nPour ne pas être percée à jour, le mieux était encore de se replier sur son territoire."
             }
         ],
         "atts": {
@@ -150,7 +150,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cela dit, ce qui se cachait là-dessous, même elle, Taki Shiina, n'en était pas sûre \nà cent pour cent. Elle avait beau être la réponse en personne, elle n'avait \nqu'une hypothèse."
+                "text": "Cela dit, ce qui se cachait là-dessous, même elle, Taki Shiina, \nn'en était pas sûre à cent pour cent. Elle avait beau être la réponse \nen personne, elle n'avait qu'une hypothèse."
             }
         ],
         "atts": {
@@ -196,7 +196,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina reposa son téléphone sur le bureau, écran vers le bas, exactement là où il \nétait au départ."
+                "text": "Taki Shiina reposa son téléphone sur le bureau, écran vers le bas, \nexactement là où il était au départ."
             }
         ],
         "atts": {
@@ -219,7 +219,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(« Inutile de répondre », qu'elle dit... Mais qui accepte un rendez-vous sans \ndire un mot ?)"
+                "text": "(« Inutile de répondre », qu'elle dit... \nMais qui accepte un rendez-vous sans dire un mot ?)"
             }
         ],
         "atts": {

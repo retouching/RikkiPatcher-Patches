@@ -29,7 +29,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pas besoin de bien entendre pour comprendre que Tomori s'inquiétait pour elle. Et ça \nrendait encore plus cruel ce que Taki allait lui dire."
+                "text": "Pas besoin de bien entendre pour comprendre que Tomori \ns'inquiétait pour elle. Et ça rendait encore plus cruel ce que Taki allait lui dire."
             }
         ],
         "atts": {
@@ -52,7 +52,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Depuis qu'elle avait poussé la porte, elle n'avait pas osé regarder Tomori dans les \nyeux. Tête baissée, elle ne voyait que ses deux bottes, qui avançaient toutes seules. \nElles la traînèrent jusqu'à une tache verte : la jupe de Tomori."
+                "text": "Depuis qu'elle avait poussé la porte, elle n'avait pas osé regarder Tomori dans les yeux. \nTête baissée, elle ne voyait que ses deux bottes, \nqui avançaient toutes seules. Elles la traînèrent jusqu'à une tache verte : la jupe de Tomori."
             }
         ],
         "atts": {
@@ -60,7 +60,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -75,7 +75,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Leurs pieds se touchaient presque, pointe contre pointe, quand Taki entendit enfin \ndistinctement ce que lui demandait la propriétaire de cette jupe verte si familière."
+                "text": "Leurs pieds se touchaient presque, pointe contre pointe, \nquand Taki entendit enfin distinctement ce que lui demandait \nla propriétaire de cette jupe verte si familière."
             }
         ],
         "atts": {
@@ -145,7 +145,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La question se termina par un miaulement. Taki releva brusquement la tête. Le chat \nqui hantait ses rêves depuis des jours était là, pour de vrai, derrière Tomori. Assis sur \nle parquet, calme et élégant, il avait doucement ramené sa queue devant lui."
+                "text": "La question se termina par un miaulement. Taki releva brusquement \nla tête. Le chat qui hantait ses rêves depuis des jours était là, pour de vrai, derrière Tomori. \nAssis sur le parquet, calme et élégant, il avait doucement ramené sa queue devant lui."
             }
         ],
         "atts": {
@@ -153,7 +153,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -214,7 +214,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat ne bougeait pas. Quand leurs regards se croisèrent, il secoua la tête, comme \npour lui signaler qu'elle venait de faire le mauvais choix."
+                "text": "Le chat ne bougeait pas. Quand leurs regards se croisèrent, \nil secoua la tête, comme pour lui signaler qu'elle venait de faire le mauvais choix."
             }
         ],
         "atts": {
@@ -237,7 +237,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Puis il se leva, poussa du front la porte entrebâillée de la chambre et s'y \nglissa sans un bruit."
+                "text": "Puis il se leva, poussa du front la porte entrebâillée de la chambre \net s'y glissa sans un bruit."
             }
         ],
         "atts": {

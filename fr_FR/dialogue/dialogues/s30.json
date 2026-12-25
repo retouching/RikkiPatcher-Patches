@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au fond de son cœur, quelque chose de chaud avait semé une graine, et ça lui donnait \nplus de courage pour affronter le malheur qui approchait."
+                "text": "Au fond de son cœur, quelque chose de chaud avait semé une graine, \net ça lui donnait plus de courage pour affronter le malheur qui approchait."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle sentit soudain comme un élan. Elle repensa à tous ces moments, ceux qu'elle avait \nnégligés et ceux qui étaient gravés dans sa mémoire, les importants et les autres. Sa \nvie entière était faite de ces petits riens."
+                "text": "Elle sentit soudain comme un élan. Elle repensa à tous ces moments, \nceux qu'elle avait négligés et ceux qui étaient gravés \ndans sa mémoire, les importants et les autres. Sa vie entière était faite de ces petits riens."
             }
         ],
         "atts": {
@@ -58,7 +58,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},

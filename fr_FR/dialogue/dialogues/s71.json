@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Après avoir dit au revoir à Sakiko, elle rentra chez elle dans la lumière du matin."
+                "text": "Après avoir dit au revoir à Sakiko, elle rentra \nchez elle dans la lumière du matin."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'écran était revenu au morceau inachevé de Taki. Le fichier de projet de la nuit et \nses sauvegardes avaient été effacés. Il n'en restait plus rien."
+                "text": "L'écran était revenu au morceau inachevé de Taki. Le fichier \nde projet de la nuit et ses sauvegardes avaient été effacés. Il n'en restait plus rien."
             }
         ],
         "atts": {

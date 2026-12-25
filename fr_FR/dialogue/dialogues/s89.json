@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce petit derrière tout duveteux... Ce corps tout rond... Ça a l'air tellement moelleux... \nC'est encore plus mignon quand c'est petit..."
+                "text": "Ce petit derrière tout duveteux... Ce corps tout rond... \nÇa a l'air tellement moelleux... C'est encore plus mignon quand c'est petit..."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Comment on peut être mignon à ce point... Ça y est, je suis au paradis, un \npeu en avance..."
+                "text": "... Comment on peut être mignon à ce point... Ça y est, \nje suis au paradis, un peu en avance..."
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Attends, attends, pour une fois qu'on est là, laisse-moi regarder encore un \ntout petit peu."
+                "text": "Attends, attends, pour une fois qu'on est là, \nlaisse-moi regarder encore un tout petit peu."
             }
         ],
         "atts": {
@@ -372,7 +372,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et puis y a pas de chiens non plus. Un animal de compagnie et un animal sauvage, \nc'est quand même pas pareil."
+                "text": "Et puis y a pas de chiens non plus. Un animal de compagnie \net un animal sauvage, c'est quand même pas pareil."
             }
         ],
         "atts": {
@@ -395,7 +395,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les chats errants, ils ont pas de maison non plus. Pourquoi c'est pas des \nanimaux sauvages ?"
+                "text": "Les chats errants, ils ont pas de maison non plus. \nPourquoi c'est pas des animaux sauvages ?"
             }
         ],
         "atts": {
@@ -441,7 +441,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mmh... Les chats errants, avant, c'étaient des chats domestiques. Ils ont juste perdu \nleur maison, pour une raison ou une autre."
+                "text": "Mmh... Les chats errants, avant, c'étaient des chats domestiques. \nIls ont juste perdu leur maison, pour une raison ou une autre."
             }
         ],
         "atts": {
@@ -464,7 +464,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En disant ça, Taki guetta la réaction de Raana du coin de l'œil, mais ne remarqua \nrien de spécial."
+                "text": "En disant ça, Taki guetta la réaction de Raana du coin de l'œil, \nmais ne remarqua rien de spécial."
             }
         ],
         "atts": {
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un chat errant de la fac. Je l'ai pas vu depuis longtemps. Frite dit qu'on l'a embarqué."
+                "text": "Un chat errant de la fac. Je l'ai pas vu depuis longtemps. \nFrite dit qu'on l'a embarqué."
             }
         ],
         "atts": {
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il y a quelque temps, j'ai même reçu le prospectus d'une association de protection des \nanimaux errants. Leur procédure d'adoption a l'air bien rodée, maintenant."
+                "text": "Il y a quelque temps, j'ai même reçu le prospectus d'une association \nde protection des animaux errants. Leur procédure d'adoption a l'air bien rodée, maintenant."
             }
         ],
         "atts": {
@@ -633,7 +633,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},

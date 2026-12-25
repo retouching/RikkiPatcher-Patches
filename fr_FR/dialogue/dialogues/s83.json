@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand Taki fit irruption dans la chambre, la queue du chat noir disparaissait tout \njuste derrière le rideau."
+                "text": "Quand Taki fit irruption dans la chambre, \nla queue du chat noir disparaissait tout juste derrière le rideau."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori l'avait suivie sans un mot dans sa propre chambre et fixait son dos, l'air \nailleurs. Ce silence lui rappelait les concerts, ces quelques secondes entre la dernière \nnote et les applaudissements."
+                "text": "Tomori l'avait suivie sans un mot dans sa propre chambre \net fixait son dos, l'air ailleurs. Ce silence lui rappelait les concerts, \nces quelques secondes entre la dernière note et les applaudissements."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle était complètement perdue. Et cette sensation gonfla d'un coup, comme un airbag \nqui se déclenche, jusqu'à la pousser un peu plus près de Taki."
+                "text": "Elle était complètement perdue. Et cette sensation gonfla d'un coup, \ncomme un airbag qui se déclenche, \njusqu'à la pousser un peu plus près de Taki."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais elles étaient déjà si près l'une de l'autre qu'il ne lui restait plus qu'à suivre le \nregard de Taki, vers le fond de la pièce. Le rideau bougeait de moins en moins."
+                "text": "Mais elles étaient déjà si près l'une de l'autre \nqu'il ne lui restait plus qu'à suivre le regard de Taki, \nvers le fond de la pièce. Le rideau bougeait de moins en moins."
             }
         ],
         "atts": {
@@ -120,7 +120,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat noir avait complètement disparu derrière le rideau. Mais la fenêtre était bien \nfermée : il était coincé. Il suffisait de s'approcher, d'ouvrir le rideau, et cet animal \ntout noir serait la meilleure façon de lancer la conversation."
+                "text": "Le chat noir avait complètement disparu derrière le rideau. Mais la fenêtre était bien fermée : \nil était coincé. Il suffisait de s'approcher, d'ouvrir le rideau, \net cet animal tout noir serait la meilleure façon de lancer la conversation."
             }
         ],
         "atts": {
@@ -128,7 +128,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -214,7 +214,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina y avait pensé depuis longtemps : c'était sur sa liste de scénarios, à la \nrubrique « pire des cas ». Elle n'eut donc pas l'air très surprise."
+                "text": "Taki Shiina y avait pensé depuis longtemps : \nc'était sur sa liste de scénarios, à la rubrique « pire des cas ». \nElle n'eut donc pas l'air très surprise."
             }
         ],
         "atts": {
@@ -237,7 +237,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le chat noir n'était pas sur le rebord, mais le compte à rebours, lui, était toujours \ndans le cadre de la fenêtre. Alors elle poursuivit."
+                "text": "Le chat noir n'était pas sur le rebord, mais le compte à rebours, lui, \nétait toujours dans le cadre de la fenêtre. Alors elle poursuivit."
             }
         ],
         "atts": {
@@ -284,7 +284,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori fit non de la tête. On aurait dit que l'inquiétude tendait un ressort entre ses \nsourcils. Et cette inquiétude, elle la connaissait trop bien : le ressort se tendit \nbrusquement d'un cran de plus, et ses sourcils se froncèrent pour de bon."
+                "text": "Tomori fit non de la tête. On aurait dit que l'inquiétude tendait un ressort entre ses sourcils. \nEt cette inquiétude, elle la connaissait trop bien : \nle ressort se tendit brusquement d'un cran de plus, et ses sourcils se froncèrent pour de bon."
             }
         ],
         "atts": {
@@ -292,7 +292,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -307,7 +307,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il y a quelques jours, j'ai perdu connaissance d'un coup. Après, un compte à rebours \nest apparu au-dessus de ma tête."
+                "text": "Il y a quelques jours, j'ai perdu connaissance d'un coup. \nAprès, un compte à rebours est apparu au-dessus de ma tête."
             }
         ],
         "atts": {
@@ -331,7 +331,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Depuis, mon pouls est calé sur un multiple de dix. Toutes les nuits, après minuit, il \nbaisse de dix battements."
+                "text": "Depuis, mon pouls est calé sur un multiple de dix. Toutes les nuits, \naprès minuit, il baisse de dix battements."
             }
         ],
         "atts": {
@@ -379,7 +379,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maintenant, le moindre silence semblait interminable. Ce que Taki n'avait pas \ndit était parfaitement clair : un cœur qui ne bat plus, qu'est-ce que ça peut \nvouloir dire d'autre ?"
+                "text": "Maintenant, le moindre silence semblait interminable. \nCe que Taki n'avait pas dit était parfaitement clair : \nun cœur qui ne bat plus, qu'est-ce que ça peut vouloir dire d'autre ?"
             }
         ],
         "atts": {
@@ -426,7 +426,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La voix de Tomori tremblait un peu. Elle savait que Taki n'était pas du genre à \nplaisanter avec des choses aussi sérieuses, et que son air grave n'était pas joué."
+                "text": "La voix de Tomori tremblait un peu. Elle savait que Taki n'était pas \ndu genre à plaisanter avec des choses aussi sérieuses, \net que son air grave n'était pas joué."
             }
         ],
         "atts": {
@@ -449,7 +449,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle avait pourtant posé la question, comme si Taki allait vraiment lui répondre que \noui, elle plaisantait."
+                "text": "Elle avait pourtant posé la question, \ncomme si Taki allait vraiment lui répondre que oui, elle plaisantait."
             }
         ],
         "atts": {
@@ -472,7 +472,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Face à la catastrophe qui leur tombait dessus, Tomori était passée tout de suite en \nmode urgence : s'accrocher à la moindre possibilité, même minuscule."
+                "text": "Face à la catastrophe qui leur tombait dessus, Tomori était passée \ntout de suite en mode urgence : s'accrocher à la moindre possibilité, même minuscule."
             }
         ],
         "atts": {
@@ -518,7 +518,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Près d'un battement par seconde. Impossible, pour la chanteuse, de passer à côté de ce \nrythme insensé, d'une régularité parfaite."
+                "text": "Près d'un battement par seconde. Impossible, pour la chanteuse, \nde passer à côté de ce rythme insensé, d'une régularité parfaite."
             }
         ],
         "atts": {
@@ -541,7 +541,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un battement, puis plusieurs secondes de vide avant le suivant. Impossible, pour la \nchanteuse, de passer à côté de ce rythme insensé, d'une régularité parfaite. Que Taki \npuisse encore bouger, devant elle, tenait déjà du miracle."
+                "text": "Un battement, puis plusieurs secondes de vide avant le suivant. \nImpossible, pour la chanteuse, de passer à côté de ce rythme insensé, \nd'une régularité parfaite. Que Taki puisse encore bouger, devant elle, tenait déjà du miracle."
             }
         ],
         "atts": {
@@ -549,7 +549,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -636,7 +636,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ou alors, c'est que tu dors mal ? Si ça se trouve, ce sont juste des hallucinations, à \ncause du manque de sommeil ! Si ça se trouve, c'est seulement la pression, pour le \nnouveau morceau, qui te..."
+                "text": "Ou alors, c'est que tu dors mal ? Si ça se trouve, \nce sont juste des hallucinations, à cause du manque de sommeil ! \nSi ça se trouve, c'est seulement la pression, pour le nouveau morceau, qui te..."
             }
         ],
         "atts": {
@@ -660,7 +660,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle enchaînait les questions, de plus en plus vite, mais sa tête, elle, se baissait \nde plus en plus."
+                "text": "Elle enchaînait les questions, de plus en plus vite, mais sa tête, elle, \nse baissait de plus en plus."
             }
         ],
         "atts": {
@@ -683,7 +683,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Puis son regard tomba sur le panier, de l'autre côté de la porte. Elles en avaient déjà \nsorti presque toutes les courses : il ne restait qu'une grosse pile de gelées \nénergétiques. Là, enfin, elle s'arrêta."
+                "text": "Puis son regard tomba sur le panier, de l'autre côté de la porte. \nElles en avaient déjà sorti presque toutes les courses : il ne restait \nqu'une grosse pile de gelées énergétiques. Là, enfin, elle s'arrêta."
             }
         ],
         "atts": {
@@ -778,7 +778,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori recula d'un pas. Ses sourcils s'étaient détendus : elle avait trouvé une réponse. \nSon visage ne bougeait plus, comme le souffle que Taki Shiina retenait au fond de sa \ngorge sans oser le lâcher."
+                "text": "Tomori recula d'un pas. Ses sourcils s'étaient détendus : \nelle avait trouvé une réponse. Son visage ne bougeait plus, \ncomme le souffle que Taki Shiina retenait au fond de sa gorge sans oser le lâcher."
             }
         ],
         "atts": {
@@ -849,7 +849,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les mots ne sortaient pas. Elle voulait finir à temps, oui, mais pour l'instant, ce \nn'était qu'une intention. Le morceau avançait parfois vite, parfois lentement, et rien \nne garantissait qu'elle le rendrait avant la deadline."
+                "text": "Les mots ne sortaient pas. Elle voulait finir à temps, oui, \nmais pour l'instant, ce n'était qu'une intention. Le morceau avançait \nparfois vite, parfois lentement, et rien ne garantissait qu'elle le rendrait avant la deadline."
             }
         ],
         "atts": {
@@ -857,7 +857,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -872,7 +872,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si seulement j'étais plus douée, si seulement j'avais un peu plus de temps... Elle se \nl'était répété des milliers de fois. Mais pour que le morceau ait une chance d'être fini \nun jour, il fallait bien s'y mettre, là, maintenant. Parce que. Parce que."
+                "text": "Si seulement j'étais plus douée, si seulement j'avais un peu plus de temps... \nElle se l'était répété des milliers de fois. Mais pour que le morceau ait \nune chance d'être fini un jour, il fallait bien s'y mettre, là, maintenant. Parce que. Parce que."
             }
         ],
         "atts": {
@@ -880,7 +880,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -919,7 +919,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Pourquoi... pourquoi est-ce que tu ne peux pas penser un peu à toi d'abord ?"
+                "text": "Pourquoi... pourquoi est-ce que tu ne peux pas penser \nun peu à toi d'abord ?"
             }
         ],
         "atts": {
@@ -991,7 +991,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Trouver ses mots était devenu épuisant. Taki Shiina devait maintenant faire vibrer ses \ncordes vocales, ouvrir la bouche, dire quelque chose pour se rattraper. Mais elle \néchoua dès la première étape : mettre une seule idée au clair."
+                "text": "Trouver ses mots était devenu épuisant. Taki Shiina devait maintenant faire vibrer ses cordes \nvocales, ouvrir la bouche, dire quelque chose pour se rattraper. \nMais elle échoua dès la première étape : mettre une seule idée au clair."
             }
         ],
         "atts": {
@@ -999,7 +999,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1014,7 +1014,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'émotion la renversa comme une vague. Ses poumons se mirent à hoqueter au rythme de la \nmarée, ses yeux piquaient, et les larmes commençaient à monter. Les paroles que Tomori \nécrivait lui avaient souvent fait cet effet-là. Mais elle n'avait jamais autant détesté ça."
+                "text": "L'émotion la renversa comme une vague. Ses poumons se mirent à hoqueter au rythme \nde la marée, ses yeux piquaient, et les larmes commençaient à monter. Les paroles que Tomori \nécrivait lui avaient souvent fait cet effet-là. Mais elle n'avait jamais autant détesté ça."
             }
         ],
         "atts": {
@@ -1037,7 +1037,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori aussi semblait à bout de forces. Elle s'accroupit, roulée en une toute petite \nboule, les épaules secouées de petits sursauts. Étouffée par sa veste et ses bras \ncroisés, sa voix était plus sourde que d'habitude."
+                "text": "Tomori aussi semblait à bout de forces. Elle s'accroupit, roulée \nen une toute petite boule, les épaules secouées de petits sursauts. \nÉtouffée par sa veste et ses bras croisés, sa voix était plus sourde que d'habitude."
             }
         ],
         "atts": {
@@ -1060,7 +1060,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce qui t'est arrivé l'autre jour, à la répétition, c'était déjà à cause de ça ? Et il reste \ncombien de jours, sur ce compte à rebours ?"
+                "text": "Ce qui t'est arrivé l'autre jour, à la répétition, \nc'était déjà à cause de ça ? Et il reste combien de jours, sur ce compte à rebours ?"
             }
         ],
         "atts": {
@@ -1131,7 +1131,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Accroupie, en larmes, Tomori était si fragile. Mais pour retenir ses proches, elle était solide et \nforte. Taki n'avait vu ce mélange que dans les larmes du prince Rupert, des gouttes de verre \nqui n'ont rien de naturel. Normal de trouver ça étrange, de vouloir reculer."
+                "text": "Accroupie, en larmes, Tomori était si fragile. Mais pour retenir ses proches, \nelle était solide et forte. Taki n'avait vu ce mélange que dans les larmes du prince Rupert, \ndes gouttes de verre qui n'ont rien de naturel. Normal de trouver ça étrange, de vouloir reculer."
             }
         ],
         "atts": {
@@ -1154,7 +1154,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il suffisait d'un petit mensonge : repousser d'un jour la date de sa mort. Même un chien, quand \nil sent la fin venir, sait se cacher de ses maîtres. Elle était humaine, elle ressentait tout bien \nplus fort : raison de plus pour ne pas laisser Tomori la regarder partir."
+                "text": "Il suffisait d'un petit mensonge : repousser d'un jour la date de sa mort. Même un chien, quand \nil sent la fin venir, sait se cacher de ses maîtres. Elle était humaine, \nelle ressentait tout bien plus fort : raison de plus pour ne pas laisser Tomori la regarder partir."
             }
         ],
         "atts": {
@@ -1177,7 +1177,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le temps que Tomori arrive, Taki aurait peut-être déjà perdu connaissance. Un coup de théâtre \nbien préparé, c'est efficace contre la tristesse des adieux. Tomori lui en voudrait peut-être \nd'avoir menti, mais sa rancune ne la rattraperait pas de l'autre côté du Styx."
+                "text": "Le temps que Tomori arrive, Taki aurait peut-être déjà perdu connaissance. \nUn coup de théâtre bien préparé, c'est efficace contre la tristesse des adieux. Tomori lui en \nvoudrait peut-être d'avoir menti, mais sa rancune ne la rattraperait pas de l'autre côté du Styx."
             }
         ],
         "atts": {
@@ -1224,7 +1224,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce mensonge qu'elle préparait depuis si longtemps, elle ne le dit pas, finalement. Une \nfaute suffisait, pas la peine d'en ajouter une autre. La rancune de Tomori ne \ntraverserait pas le Styx, mais les explications de Taki non plus."
+                "text": "Ce mensonge qu'elle préparait depuis si longtemps, elle ne le dit pas, \nfinalement. Une faute suffisait, pas la peine d'en ajouter une autre. \nLa rancune de Tomori ne traverserait pas le Styx, mais les explications de Taki non plus."
             }
         ],
         "atts": {
@@ -1232,7 +1232,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1247,7 +1247,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tomori prit une grande inspiration, se releva et recula encore d'un pas. Le chagrin ne \nfaisait plus trembler sa voix. À la place, elle serrait ses bras contre elle, comme s'il \nfaisait très froid tout autour."
+                "text": "Tomori prit une grande inspiration, se releva \net recula encore d'un pas. Le chagrin ne faisait plus trembler sa voix. \nÀ la place, elle serrait ses bras contre elle, comme s'il faisait très froid tout autour."
             }
         ],
         "atts": {
@@ -1318,7 +1318,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina regarda Tomori Takamatsu reculer lentement, jusqu'à s'adosser au mur. \nElle comprit avec un temps de retard que c'était une posture de défense, un classique \nde la psychologie."
+                "text": "Taki Shiina regarda Tomori Takamatsu reculer lentement, \njusqu'à s'adosser au mur. Elle comprit avec un temps de retard \nque c'était une posture de défense, un classique de la psychologie."
             }
         ],
         "atts": {
@@ -1341,7 +1341,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu te souviens du jour où on a dit qu'on jouerait ensemble toute la vie ? Tu as été la \npremière à me dire oui, Taki."
+                "text": "Tu te souviens du jour où on a dit qu'on jouerait ensemble \ntoute la vie ? Tu as été la première à me dire oui, Taki."
             }
         ],
         "atts": {
@@ -1365,7 +1365,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Interdit de revenir dessus. Toute la vie, c'est toute la vie. Jusqu'à ce que ton cœur \ns'arrête, tu restes notre batteuse et notre compositrice."
+                "text": "Interdit de revenir dessus. Toute la vie, c'est toute la vie. \nJusqu'à ce que ton cœur s'arrête, tu restes notre batteuse et notre compositrice."
             }
         ],
         "atts": {
@@ -1389,7 +1389,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les paroles, je te les donnerai quand ce jour-là sera passé. Toi qui veux que tout soit \nparfait, tu ne vas quand même pas finir ta chanson et la laisser sans paroles ?"
+                "text": "Les paroles, je te les donnerai quand ce jour-là sera passé. \nToi qui veux que tout soit parfait, tu ne vas \nquand même pas finir ta chanson et la laisser sans paroles ?"
             }
         ],
         "atts": {
@@ -1413,7 +1413,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Alors il faut que tu vives, Taki, que tu vives pour de bon. Je sais que j'en demande \nbeaucoup, mais tu dois vivre jusqu'à ce que mes paroles arrivent."
+                "text": "Alors il faut que tu vives, Taki, que tu vives pour de bon. Je sais \nque j'en demande beaucoup, mais tu dois vivre jusqu'à ce que mes paroles arrivent."
             }
         ],
         "atts": {
@@ -1485,7 +1485,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand Tomori ferma la porte, l'air froid du début du printemps frappa Taki au visage et lui \ndonna le vertige. Elle ferma les yeux et se rappela qu'un nerf auditif abîmé pouvait faire le \nmême effet. Alors pourquoi est-ce qu'elle entendait encore mieux que d'habitude ?"
+                "text": "Quand Tomori ferma la porte, l'air froid du début du printemps frappa Taki au visage \net lui donna le vertige. Elle ferma les yeux et se rappela qu'un nerf auditif abîmé pouvait \nfaire le même effet. Alors pourquoi est-ce qu'elle entendait encore mieux que d'habitude ?"
             }
         ],
         "atts": {
@@ -1508,7 +1508,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle entendit de la fourrure frotter contre le cadre de la fenêtre. Elle entendit le vent \ns'y engouffrer en sifflant. Elle entendit des pattes de chat tomber de haut dans une \nflaque, puis s'éloigner en quelques bonds, flic, flac."
+                "text": "Elle entendit de la fourrure frotter contre le cadre de la fenêtre. \nElle entendit le vent s'y engouffrer en sifflant. Elle entendit \ndes pattes de chat tomber de haut dans une flaque, puis s'éloigner en quelques bonds, flic, flac."
             }
         ],
         "atts": {
@@ -1516,7 +1516,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1531,7 +1531,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle entendit le plastique des gelées crisser quand le panier se souleva. Elle entendit \ncogner ses propres bottes, qu'elle posait pourtant le plus doucement possible. Elle \nentendit la porte, tout près de sa main, se refermer en douceur, jusqu'au clic."
+                "text": "Elle entendit le plastique des gelées crisser quand le panier se souleva. \nElle entendit cogner ses propres bottes, qu'elle posait pourtant le plus doucement possible. \nElle entendit la porte, tout près de sa main, se refermer en douceur, jusqu'au clic."
             }
         ],
         "atts": {
@@ -1539,7 +1539,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1554,7 +1554,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle entendit le bruit sourd de Tomori qui se jetait de tout son long sur le lit. Elle \nentendit la couette claquer, soulevée d'un coup, juste avant d'être roulée en boule \nn'importe comment."
+                "text": "Elle entendit le bruit sourd de Tomori qui se jetait de tout son long \nsur le lit. Elle entendit la couette claquer, soulevée d'un coup, \njuste avant d'être roulée en boule n'importe comment."
             }
         ],
         "atts": {

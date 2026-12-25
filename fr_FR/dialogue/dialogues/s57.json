@@ -84,7 +84,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu tiens vraiment à me demander ça maintenant ? Moi qui croyais que tu \navais enfin compris."
+                "text": "Tu tiens vraiment à me demander ça maintenant ? \nMoi qui croyais que tu avais enfin compris."
             }
         ],
         "atts": {
@@ -107,7 +107,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On va vraiment refaire tout ce chemin à pied jusqu'au parking ? Et sans gros manteau, \nen plus. À ce rythme, c'est toi qui vas t'enrhumer, madame l'experte en hygiène de vie."
+                "text": "On va vraiment refaire tout ce chemin à pied jusqu'au parking ? \nEt sans gros manteau, en plus. À ce rythme, \nc'est toi qui vas t'enrhumer, madame l'experte en hygiène de vie."
             }
         ],
         "atts": {
@@ -155,7 +155,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un tour, un pas en avant, et on perd le nord. Trop occupée à copier les pas d'un clip, \nla danseuse débutante eut juste le temps de glisser une main entre la table basse et le \ncreux du dos de sa partenaire. Elle n'entendit pas la demande, faite à mi-voix."
+                "text": "Un tour, un pas en avant, et on perd le nord. Trop occupée à copier les pas d'un clip, \nla danseuse débutante eut juste le temps de glisser une main entre la \ntable basse et le creux du dos de sa partenaire. Elle n'entendit pas la demande, faite à mi-voix."
             }
         ],
         "atts": {
@@ -163,7 +163,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -293,7 +293,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Peut-être que je ne le savais pas en descendant de voiture, peut-être que je ne le \nsavais pas en choisissant les chansons, mais maintenant, j'ai compris."
+                "text": "Peut-être que je ne le savais pas en descendant de voiture, \npeut-être que je ne le savais pas en choisissant les chansons, \nmais maintenant, j'ai compris."
             }
         ],
         "atts": {
@@ -339,7 +339,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Peut-être que je suis encore en train de casser l'ambiance, peut-être que tu \nvoudrais que je sois plus présente, aujourd'hui, peut-être qu'aucune de mes \nréponses n'a été assez belle."
+                "text": "Peut-être que je suis encore en train de casser l'ambiance, \npeut-être que tu voudrais que je sois plus présente, aujourd'hui, \npeut-être qu'aucune de mes réponses n'a été assez belle."
             }
         ],
         "atts": {
@@ -362,7 +362,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Parce que je ne suis pas poète. Tomori est bien plus douée que moi pour ça, et si ça \nse trouve, même Raana s'y prend mieux."
+                "text": "Parce que je ne suis pas poète. Tomori est bien plus douée que moi \npour ça, et si ça se trouve, même Raana s'y prend mieux."
             }
         ],
         "atts": {
@@ -385,7 +385,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je ne peux pas m'empêcher de penser à demain, ou à l'avenir, parce que « Taki \nShiina », elle est comme ça."
+                "text": "Je ne peux pas m'empêcher de penser à demain, ou à l'avenir, \nparce que « Taki Shiina », elle est comme ça."
             }
         ],
         "atts": {

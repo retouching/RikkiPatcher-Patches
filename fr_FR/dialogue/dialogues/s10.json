@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki arriva au bout de la rue en pente. Juste en face, il y avait la supérette où elle \nallait souvent. Son enseigne au néon bleuté lui était aussi familière que la lumière de \nchez elle et, dans la rue sombre et déserte, elle faisait chaud au cœur."
+                "text": "Taki arriva au bout de la rue en pente. Juste en face, il y avait la \nsupérette où elle allait souvent. Son enseigne au néon bleuté lui était aussi familière \nque la lumière de chez elle et, dans la rue sombre et déserte, elle faisait chaud au cœur."
             }
         ],
         "atts": {
@@ -12,7 +12,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Au fait, mes bières sont finies depuis longtemps, et je n'ai presque plus de gelées \nénergétiques. J'en profite pour refaire le stock ?)"
+                "text": "(Au fait, mes bières sont finies depuis longtemps, \net je n'ai presque plus de gelées énergétiques. J'en profite pour refaire le stock ?)"
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Tout va de travers, aujourd'hui. Allez, je ramène de quoi boire, ça me fera \noublier la fatigue.)"
+                "text": "(Tout va de travers, aujourd'hui. Allez, je ramène de quoi boire, \nça me fera oublier la fatigue.)"
             }
         ],
         "atts": {
