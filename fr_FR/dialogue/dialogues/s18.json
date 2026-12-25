@@ -1158,7 +1158,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Rien n'était encore fixé pour la répétition, mais Taki se tenait toujours prête. C'était \nla nuit qu'elle se concentrait le mieux : pas question de laisser filer ces heures-là. Elle \nmit son casque et tripota l'accordeur en attendant que l'ordinateur démarre."
+                "text": "La répétition n'était pas encore fixée, mais Taki se tenait toujours prête. C'était la nuit qu'elle \nse concentrait le mieux : pas question de laisser filer ces heures-là. Elle mit son casque et \ntripota les boutons de l'accordeur en attendant que l'ordinateur démarre."
             }
         ],
         "atts": {
@@ -1166,7 +1166,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1415,7 +1415,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le message suivant, c'était la dernière réponse de Tomori."
+                "text": "C'était la dernière réponse de Tomori."
             }
         ],
         "atts": {

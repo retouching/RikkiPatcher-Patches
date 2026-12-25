@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au moment du coup de fil, ce qu'elle voyait par la fenêtre pouvait encore, à la limite, \npasser pour le soleil du matin. Maintenant, les aiguilles du réveil indiquaient \nl'après-midi, et elle n'avait pas eu le temps de changer grand-chose à son arrangement."
+                "text": "Au moment du coup de fil, ce qu'elle voyait par la fenêtre pouvait encore, à la limite, passer \npour le soleil du matin. Maintenant, les aiguilles du réveil indiquaient l'après-midi, et elle \nn'avait pas eu le temps de changer grand-chose à l'arrangement du morceau."
             }
         ],
         "atts": {
@@ -242,7 +242,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -1683,7 +1683,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Dans quelques jours, c'est sûrement la famille qui aura le plus de peine.)"
+                "text": "(Dans quelques jours, c'est sûrement ma famille qui aura le plus de peine.)"
             }
         ],
         "atts": {

@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'hiver était parti, le printemps commençait à peine. En haut des arbres, quelques \nrares fleurs, de vraies têtes brûlées, étaient déjà sorties. À Tokyo, la saison des \ncerisiers approchait : la vie repartait pour un tour."
+                "text": "L'hiver était parti, le printemps commençait à peine. En haut des arbres, quelques \nrares fleurs, de vraies casse-cou, étaient déjà sorties. À Tokyo, la saison des cerisiers \napprochait : la vie repartait pour un tour."
             }
         ],
         "atts": {
@@ -464,7 +464,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki Shiina resserra son col. Le printemps était glacial, la nuit tombait et, devant elle, la \nbassiste tenait la petite élève par la main. Taki n'avait pas revu Soyo depuis des jours, depuis la \nrépétition ratée, et n'était pas encore prête à la voir en dehors du groupe."
+                "text": "Taki Shiina resserra son col. Le printemps était glacial, la nuit tombait et, devant elle, \nson élève donnait la main à la bassiste. Taki n'avait pas revu Soyo depuis des jours, \ndepuis la répétition ratée, et n'était pas encore prête à la voir en dehors du groupe."
             }
         ],
         "atts": {
@@ -472,7 +472,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un goût catastrophique et un culot en béton armé : Taki Shiina n'avait aucune de ces \ndeux belles qualités. Il ne lui restait donc plus qu'à se frotter le bout du nez, vexée, \net à rouvrir la porte sans un mot. Elle savait bien qu'elle était en tort."
+                "text": "Taki Shiina n'avait ni un goût catastrophique ni un culot en béton armé. Faute de ces \ndeux belles qualités, il ne lui restait plus qu'à se frotter le bout du nez, vexée, et à \nrouvrir la porte sans un mot. Elle savait bien qu'elle était en tort."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki resserra son col. Le printemps était glacial, la nuit tombait et, devant elle, la \nbassiste tenait la petite élève par la main. Taki n'avait pas revu Soyo depuis des jours, \ndepuis la répétition ratée, et n'était pas encore prête à la voir en dehors du groupe."
+                "text": "Taki resserra son col. Le printemps était glacial, la nuit tombait et, devant elle, son \nélève donnait la main à la bassiste. Taki n'avait pas revu Soyo depuis des jours, depuis \nla répétition ratée, et n'était pas encore prête à la voir en dehors du groupe."
             }
         ],
         "atts": {
@@ -878,7 +878,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On ne pouvait pas demander à une amie épuisée de lancer la conversation, en plus de \ntout le reste. Mais sans personne pour faire le clown entre elles, Taki Shiina et Soyo \nNagasaki ne se posaient jamais de questions sur leur vie, à part sur leur santé."
+                "text": "On ne pouvait pas demander à une amie épuisée de lancer la conversation, en plus de tout le \nreste. Mais sans personne pour faire le clown entre elles, Taki Shiina et Soyo Nagasaki ne se \nposaient jamais de questions l'une à l'autre sur leur vie, à part sur leur santé."
             }
         ],
         "atts": {
@@ -886,7 +886,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},

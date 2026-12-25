@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La fillette sourit, arrêta de parler toute seule, s'approcha de Taki et lui tendit une \nboîte d'allumettes."
+                "text": "La fillette sourit, arrêta là son monologue, s'approcha de Taki et lui tendit une \nboîte d'allumettes."
             }
         ],
         "atts": {
@@ -717,7 +717,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(... Évidemment. À part l'autre, là, qui irait sortir des goodies aussi tordus, sans \nqueue ni tête ?)"
+                "text": "(... Évidemment. Qui irait sortir des goodies aussi tordus, sans queue ni tête, à \npart l'autre, là ?)"
             }
         ],
         "atts": {
@@ -1223,7 +1223,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ça ressemble à quoi ?"
+                "text": "Quel genre d'objet ?"
             }
         ],
         "atts": {
@@ -1959,7 +1959,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette expression, Taki la trouvait à la fois étrangère et familière."
+                "text": "Cette expression sur son visage, Taki la trouvait à la fois étrangère et familière."
             }
         ],
         "atts": {

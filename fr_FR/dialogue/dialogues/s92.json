@@ -832,7 +832,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'adolescence lui avait réussi : la jeune fille n'avait plus rien de la gamine maigrichonne \nd'avant. Bien accrochée au cou d'une esclave de bureau dont les forces, pour diverses raisons, \nbaissaient doucement, elle pesait de presque tout son poids sur son dos."
+                "text": "Raana n'avait plus rien de la gamine maigrichonne d'avant : l'adolescence lui avait \nréussi. Bien accrochée au cou d'une esclave de bureau dont les forces, pour diverses \nraisons, baissaient doucement, elle pesait de presque tout son poids sur son dos."
             }
         ],
         "atts": {
@@ -840,7 +840,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -4704,7 +4704,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais ce qui valait le plus cher, c'étaient sans doute les billets et les affiches. Taki y repéra plein \nd'autographes de musiciennes dont les groupes étaient devenus des piliers du métier. \nApparemment, elles avaient toutes donné pas mal de petits concerts ici."
+                "text": "Mais ce qui valait le plus cher, c'étaient sans doute les billets d'entrée et les affiches. Taki y \nrepéra plein d'autographes de musiciennes dont les groupes étaient devenus des piliers du \nmétier. Apparemment, elles avaient toutes donné pas mal de petits concerts ici."
             }
         ],
         "atts": {
@@ -4957,7 +4957,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "C'était bien un cajón, un modèle de voyage, et d'une marque aux prix salés."
+                "text": "C'était bien un cajón, une percussion de voyage, et d'une marque aux prix salés."
             }
         ],
         "atts": {

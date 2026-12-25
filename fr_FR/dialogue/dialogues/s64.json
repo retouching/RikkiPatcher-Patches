@@ -1768,7 +1768,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki repensa à cette fille de son ancien groupe, perdue de vue depuis longtemps. Elle signait \ndes chansons de tous les genres. Pour les gens, elle avait réussi : une grande artiste, qui \nchangeait de style sans effort et renonçait facilement à ce qu'elle avait à dire."
+                "text": "Taki repensa à cette fille de son ancien groupe, perdue de vue depuis longtemps. Elle \nsignait des chansons de tous les genres, changeait de style sans effort et renonçait \nfacilement à ce qu'elle avait à dire. Pour les gens, elle avait réussi : une grande artiste."
             }
         ],
         "atts": {
@@ -1776,7 +1776,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -3194,7 +3194,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "(Moi, je ne vois que ton dos.)"
+                "text": "(Moi, je ne vois que ton dos, loin devant.)"
             }
         ],
         "atts": {
