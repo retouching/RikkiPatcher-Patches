@@ -22,5 +22,3 @@
 ---
 
 ## Copy -> Complete
-> ### Todo
-> - d-day
