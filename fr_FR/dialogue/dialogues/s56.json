@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cette danse mal apprise n'avait laissé aucun souvenir aux muscles de la batteuse. \nQuestion exercice, une cadre supérieure penchée depuis des années sur son bureau \nn'arrivait tout de même pas à la cheville de Taki Shiina."
+                "text": "Cette danse mal apprise n'avait laissé aucun souvenir aux muscles de la batteuse. Côté \nexercice, une cadre supérieure assise à son bureau depuis des années ne pouvait \nquand même pas rivaliser avec Taki Shiina."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Si l'on avait demandé à Taki de résumer la journée de vie qu'elle venait de perdre, \nelle n'aurait pu rendre qu'une copie blanche."
+                "text": "Si on avait demandé à Taki de résumer la journée de vie qu'elle venait de perdre, elle \naurait rendu copie blanche."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais peut-être que, quoi qu'elles aient fait de ces dix heures d'éveil, il en serait resté \nla même chose entre les mains de Taki Shiina."
+                "text": "Mais quoi qu'elles aient fait de ces dix heures passées éveillées, Taki Shiina en aurait \npeut-être gardé exactement la même chose."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce matin, dans le miroir, les chiffres avaient encore perdu un cycle. Au milieu de la \nmousse, celle qui se brossait les dents releva un coin de bouche. Peut-être était-elle \nplutôt de bonne humeur, aujourd'hui."
+                "text": "Ce matin, dans le miroir, les chiffres affichaient encore un jour de moins. La bouche \npleine de mousse, celle qui se brossait les dents eut un sourire en coin. Elle était \npeut-être plutôt de bonne humeur, aujourd'hui."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quelques mots échangés, quelques paroles de chanson : voilà, des dix heures d'éveil \nqu'elle venait de vivre, le peu qui méritait qu'on s'en souvienne."
+                "text": "Quelques mots échangés, quelques paroles de chanson : sur les dix heures de \nvie qu'elle venait de passer éveillée, c'était à peu près tout ce qui valait la \npeine d'être retenu."
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais peut-être que, quoi qu'elles aient fait de ces dix heures d'éveil, il en serait resté \nla même chose entre les mains de Taki."
+                "text": "Mais quoi qu'elles aient fait de ces dix heures passées éveillées, Taki en aurait \npeut-être gardé exactement la même chose."
             }
         ],
         "atts": {
@@ -211,14 +211,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ce matin, dans le miroir, les chiffres avaient encore perdu un cycle. Au milieu de la mousse, celle \nqui se brossait les dents releva un coin de bouche. Non sans mal : les muscles raidis bridaient la \ncourbe du sourire. Mais Taki Shiina allait leur prouver qui était la maîtresse de ce corps."
+                "text": "Ce matin, dans le miroir, les chiffres affichaient encore un jour de moins. La bouche pleine de \nmousse, celle qui se brossait les dents eut un sourire en coin. Pas facile, avec des muscles aussi \nraides. Mais Taki Shiina allait leur montrer qui commandait dans ce corps."
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 33,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {

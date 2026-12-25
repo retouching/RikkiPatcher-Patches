@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La maison louée gardait l'empreinte de ses vrais maîtres : dans la cuisine, un vieil \névier aux auréoles indélébiles ; dans la buanderie, un lave-linge dont le séchage \nmanquait à l'appel ; dans le salon, devant la table à manger, un téléviseur."
+                "text": "La maison louée gardait des traces de ses vrais propriétaires : dans la cuisine, un vieil évier aux \nauréoles qui ne partaient plus ; dans la buanderie, un lave-linge dont la fonction séchage \nmanquait à l'appel ; et dans le salon, devant la table à manger, une télé."
             }
         ],
         "atts": {
@@ -12,7 +12,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 1
+                    "letterSpacing": 0
                 },
                 {
                     "font": {},
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La maîtresse provisoire des lieux recracha la mousse de son dentifrice et, la menthe \nencore aux lèvres, passa devant la table pour filer droit au réfrigérateur."
+                "text": "La propriétaire par intérim recracha la mousse de son dentifrice et, un goût de \nmenthe plein la bouche, passa devant la table sans s'arrêter, direction le frigo."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki, elle, retournait le canapé en quête d'un manteau et d'une écharpe bien secs. Elle \npouvait dire merci au lave-linge, dont le séchage était en grève. Personne n'écoutait \nla voix suave du bulletin."
+                "text": "Taki, elle, retournait le canapé pour trouver un manteau et une écharpe bien secs. \nElle pouvait dire merci au lave-linge, dont le séchage était en grève. Personne \nn'écoutait la voix suave de la météo."
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Prendre soin de ma santé, au point où j'en suis, je ne vois plus trop l'intérêt... Bon, je \nprends quand même l'écharpe. Si jamais l'autre me surprend encore le cou à l'air, ce \nsoir, Dieu sait quelles amabilités elle va me sortir."
+                "text": "Prendre soin de ma santé, au point où j'en suis, je ne vois plus trop l'intérêt... Bon, \nj'emporte quand même l'écharpe. Si l'autre me voit encore sans, ce soir, je vais y \navoir droit, à ses petites piques."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki fonça dans la chambre. Au terme de fouilles peu glorieuses, dignes d'un canidé \ncreusant son terrier, elle exhuma enfin la disparue du fond de l'armoire."
+                "text": "Taki fonça dans la chambre. Elle fouilla partout, sans la moindre dignité, \ncomme un canidé qui creuse son terrier, et finit par retrouver la disparue tout \nau fond de l'armoire."
             }
         ],
         "atts": {
@@ -257,7 +257,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Une écharpe de laine dans les tons bleu-noir, ornée d'une bête de somme bariolée : Taki Shiina \nrefusait catégoriquement d'y voir un loup. Cadeau d'un Noël ou d'un autre, sans doute, cet \narticle de grand froid faisait enfin ses preuves, juste au moment où l'hiver s'achevait."
+                "text": "Une écharpe en laine bleu-noir, décorée d'une sorte de bête de somme multicolore : Taki Shiina \nrefusait catégoriquement d'y voir un loup. Cet équipement grand froid, sans doute un vieux \ncadeau de Noël, servait enfin à quelque chose, pile au moment où l'hiver finissait."
             }
         ],
         "atts": {
@@ -280,7 +280,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sa maîtresse saisit ce corps tout souple, l'arracha à l'armoire et, tout en \nchargeant vers l'entrée, l'enroula autour de son propre cou, pas bien chaud, avec \nune poigne d'étrangleur."
+                "text": "La propriétaire de la bête l'attrapa par son corps tout mou, l'arracha de l'armoire et \nchargea vers l'entrée en l'enroulant autour de son cou pas bien chaud, comme si elle \navait décidé de s'étrangler."
             }
         ],
         "atts": {
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Entre une étudiante et une salariée, la grande différence, c'est que personne ne règle \nplus l'addition de vos erreurs. Ce qu'un mot d'excuse suffisait à faire pardonner du \ntemps des études se paie désormais d'une entaille dans votre propre salaire."
+                "text": "La grande différence entre une étudiante et une salariée, c'est que personne ne paie \nplus vos erreurs à votre place. Pendant les études, un mot d'excuse et tout était \npardonné ; après, c'est dans votre propre salaire qu'on taille."
             }
         ],
         "atts": {
@@ -349,7 +349,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Au diable l'écharpe, au diable le vent, au diable le froid ! Tant que toutes ces causes \nde maladie et cet étrange compte à rebours ne l'avaient pas rappelée à Dieu, Taki \nShiina tenait à s'épargner un rappel de loyer au téléphone."
+                "text": "L'écharpe, le vent, la chute des températures : au diable tout ça ! En attendant d'être \nappelée au paradis par toutes ces bonnes raisons de tomber malade et par cet étrange \ncompte à rebours, Taki Shiina préférait éviter les appels pour loyer impayé."
             }
         ],
         "atts": {

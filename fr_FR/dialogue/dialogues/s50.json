@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Le jour baissait toujours, et l'immeuble comptait pourtant bien peu de fenêtres \nallumées : quitter le travail à cette heure-là n'était visiblement pas un droit accordé à \ntout le monde."
+                "text": "Il faisait de plus en plus sombre, et pourtant, il y avait très peu de fenêtres allumées \ndans l'immeuble : visiblement, tout le monde n'avait pas le droit de quitter le travail \nà cette heure-là."
             }
         ],
         "atts": {
@@ -73,7 +73,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle avait beau dire, la conductrice qui montait consciencieusement la garde en bas \nn'en était pas autrement émue. Elle dégaina même son téléphone sans hésiter."
+                "text": "Elle avait beau dire, la conductrice qui montait consciencieusement la garde en bas \nn'était pas plus émue que ça. Elle sortit même son téléphone sans hésiter."
             }
         ],
         "atts": {
@@ -96,7 +96,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Versifier devant un paysage, soupirer sur les saisons qui passent, ça n'avait jamais été \nson fort. Quant aux mots capables de la toucher, n'en écrivait pas qui voulait."
+                "text": "Écrire des vers devant un paysage, avoir le cafard parce que les saisons passent, ça \nn'avait jamais été son truc. Savoir écrire des mots capables de la toucher, c'était \nun privilège rare."
             }
         ],
         "atts": {
@@ -142,7 +142,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Peu après, une silhouette aux cheveux châtain doré reparut au pied de l'immeuble."
+                "text": "Un peu plus tard, une silhouette aux cheveux châtain doré réapparut au pied \nde l'immeuble."
             }
         ],
         "atts": {
@@ -188,7 +188,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans sa robe discrète, la Toyota Century se taisait dans le crépuscule, à l'unisson de \nson chauffeur à temps partiel. Quant à la cadre supérieure, on ne pouvait pas dire \nqu'elle avait une bonne vue."
+                "text": "Avec sa couleur discrète, la Toyota Century se taisait dans la pénombre, comme son \nchauffeur à temps partiel. Et la cadre supérieure, on ne pouvait pas dire qu'elle avait \nune bonne vue."
             }
         ],
         "atts": {
@@ -211,7 +211,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Par chance, un rose aussi vif, sans un enfant à la ronde, ne passait pas inaperçu. Les yeux \nplissés, Soyo Nagasaki regarda à droite, à gauche, et finit par repérer cette petite tache de \ncouleur incongrue, ainsi que l'amie qui fronçait les sourcils vingt heures sur vingt-quatre."
+                "text": "Heureusement, un rose aussi vif, sans un enfant dans les parages, ça se voyait de loin. \nLes yeux plissés, Soyo Nagasaki regarda à droite, à gauche, et finit par repérer cette \npetite tache criarde, et l'amie qui fronçait les sourcils vingt heures sur vingt-quatre."
             }
         ],
         "atts": {
@@ -219,7 +219,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -326,7 +326,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Trop tard pour le cacher. Un rose aussi vif, sans un enfant à la ronde, ne passait \ndécidément pas inaperçu."
+                "text": "Trop tard pour le cacher. Un rose aussi vif, sans un enfant dans les parages, ça se \nvoyait vraiment de loin."
             }
         ],
         "atts": {
@@ -349,7 +349,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Il faut toujours que tu soignes tes entrées, toi."
+                "text": "Il faut toujours que tu débarques comme ça, toi."
             }
         ],
         "atts": {
@@ -418,7 +418,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tout en maugréant intérieurement, la fidèle amie n'en fit pas moins défiler, un \npar un, les messages qui s'envolaient, et les montra du doigt à sa camarade, pour \nune fois curieuse."
+                "text": "Elle râlait intérieurement, mais en amie fidèle, elle fit quand même défiler un \npar un les messages qui s'envolaient, et les montra du doigt à la bassiste, pour \nune fois curieuse."
             }
         ],
         "atts": {
@@ -441,7 +441,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La batteuse avait le geste vif, si vif qu'on aurait juré qu'elle le faisait exprès, pour \nque rien ne soit lisible. D'autant que l'observatrice ne brillait pas par sa vue."
+                "text": "La batteuse allait vite, si vite qu'on aurait juré qu'elle le faisait exprès pour qu'on ne \npuisse rien lire. Et puis l'observatrice n'avait pas de très bons yeux."
             }
         ],
         "atts": {
@@ -464,7 +464,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais il est des choses qu'on perce à jour sans s'en remettre tout à fait à ses yeux : \nla bassiste de MyGO!!!!! vit tout de même passer, en nombre, des voix qui \nréclamaient un concert."
+                "text": "Mais pour deviner certaines choses, pas besoin de tout voir : la bassiste de MyGO!!!!! \naperçut pas mal de messages qui réclamaient un concert."
             }
         ],
         "atts": {
@@ -510,7 +510,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sur ce chapitre, Taki Shiina était toujours la plus innocente d'entre elles."
+                "text": "Sur ce point, Taki Shiina était toujours la moins coupable d'entre elles."
             }
         ],
         "atts": {
@@ -556,7 +556,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans son souvenir, ce n'était pas comme ça. Jusque-là, il arrivait bien que des gens parlent de \nMyGO!!!!! sur les streams d'Anon Chihaya, mais un ou deux par soirée, c'était déjà beaucoup. Il \nfaut dire que l'activité du groupe rivaliserait bientôt avec celle d'un volcan éteint."
+                "text": "Dans son souvenir, ce n'était pas comme ça. Avant, des gens parlaient parfois de \nMyGO!!!!! sur les streams d'Anon Chihaya, mais un ou deux par soirée, c'était déjà \nbeaucoup. Il faut dire que le groupe serait bientôt aussi actif qu'un volcan éteint."
             }
         ],
         "atts": {
@@ -564,7 +564,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -579,7 +579,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Cela dit, la raison n'était pas difficile à deviner. La bassiste, qui n'était bassiste qu'aux \ncôtés de la batteuse, observa en douce la leader de ce groupe de rock. Pas de \nmaquillage aujourd'hui, et moins d'entrain que dans les clips du stream commun."
+                "text": "Cela dit, la raison n'était pas difficile à deviner. Soyo, qui n'était bassiste qu'aux côtés \nde la batteuse, observa en douce la leader de ce groupe de rock. Pas de maquillage \naujourd'hui, et moins d'entrain que dans les clips du stream commun."
             }
         ],
         "atts": {
@@ -602,7 +602,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "... Un entrain peut-être forcé, il est vrai. C'était l'autre qui l'avait traînée là \npour faire le show."
+                "text": "... Un entrain peut-être un peu forcé, d'accord. C'était l'autre qui l'avait traînée là \npour faire le show."
             }
         ],
         "atts": {
@@ -625,7 +625,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Tu regardes ses streams, d'habitude ?"
+                "text": "Ça t'arrive de regarder ses streams ?"
             }
         ],
         "atts": {
@@ -740,7 +740,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La bassiste lui jeta un coup d'œil et sortit son téléphone. Depuis tant d'années, les \nindignations de sa vieille amie ne lui faisaient plus ni chaud ni froid : ces échanges au \nbord de la dispute faisaient partie de leur façon de se parler."
+                "text": "La bassiste lui jeta un coup d'œil et sortit son téléphone. Après toutes ces années, les \ncoups de gueule de sa vieille amie ne lui faisaient plus ni chaud ni froid : se parler \ncomme si elles allaient se disputer, c'était leur façon de discuter."
             }
         ],
         "atts": {
@@ -786,7 +786,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki se dépêcha de lui attraper le poignet pour arrêter net ce coup de force de \nricharde. Dès qu'elle s'affolait, elle oubliait encore qu'une bouche, ça sert à parler ; \nmais au moins, elle ne sautait plus au collet des gens, écarlate, comme à l'adolescence."
+                "text": "Taki lui attrapa vite le poignet pour arrêter ce caprice de riche. Dès qu'elle paniquait, \nelle oubliait encore qu'une bouche, ça sert à parler. Mais au moins, elle ne prenait \nplus les gens par le col, rouge de colère, comme quand elle était ado."
             }
         ],
         "atts": {
@@ -809,7 +809,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Docile, Soyo Nagasaki abaissa son téléphone. Elle ne l'avait même pas allumé."
+                "text": "Soyo Nagasaki baissa docilement son téléphone. Elle ne l'avait même pas allumé."
             }
         ],
         "atts": {
@@ -924,7 +924,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Je vois. Tu es décidément épatante, Taki : aucun travail ne te résiste, et tu es \ntoujours à l'heure."
+                "text": "Je vois. Tu m'impressionnes, Taki : aucun travail ne te résiste, et tu es \ntoujours à l'heure."
             }
         ],
         "atts": {
@@ -947,7 +947,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Chez nous, tu sais, les nouveaux perdent souvent leur prime à force de retards. Et il y \nen a toujours pour se plaindre en privé que leur salaire ne suffit pas."
+                "text": "Chez nous, tu sais, les nouveaux perdent souvent leur prime à force d'arriver en \nretard. Et il y en a toujours pour se plaindre en privé que leur salaire ne suffit pas."
             }
         ],
         "atts": {
@@ -1062,7 +1062,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Après un long moment de flottement, Taki Shiina retrouva l'aplomb de ceux \nqui ont raison."
+                "text": "Après un long moment de flottement, Taki Shiina retrouva enfin son assurance : elle \navait raison, et elle le savait."
             }
         ],
         "atts": {
@@ -1108,7 +1108,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Ça me hérisse, mais je ne compte pas non plus tout régler à coups d'argent. De toute \nfaçon, je ne peux pas surveiller tous ses streams. Et puis ce n'est pas si grave, Anon \npeut s'en occuper toute seule."
+                "text": "Ça m'énerve, mais je ne compte pas non plus tout régler à coups d'argent. De toute \nfaçon, je ne peux pas surveiller tous ses streams. Et puis ce n'est pas si grave, Anon \npeut s'en occuper toute seule."
             }
         ],
         "atts": {
@@ -1223,7 +1223,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Bonne âme, la batteuse garda la remarque pour elle et renonça à pousser son \navantage. Aux gens aussi sensibles que susceptibles, mieux vaut laisser une \nporte de sortie."
+                "text": "La batteuse avait bon cœur : elle garda la remarque pour elle et n'essaya pas \nd'enfoncer le clou. Avec les gens à la fois sensibles et susceptibles, mieux vaut laisser \nune porte de sortie."
             }
         ],
         "atts": {
@@ -1269,7 +1269,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La voiture démarra comme sur du velours, sans le grondement dont Taki avait \nl'habitude. Inutile, aussi, d'attendre sur place que le moteur chauffe."
+                "text": "La voiture démarra tout en douceur, sans le grondement dont Taki avait l'habitude, et \nsans qu'elle ait besoin d'attendre sur place que le moteur chauffe."
             }
         ],
         "atts": {
@@ -1315,7 +1315,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'autoradio se taisait encore. En conductrice prudente, elle ôta ses écouteurs. Loin du \ntapage électronique d'une streameuse de YouTube, le monde retrouva son calme."
+                "text": "L'autoradio n'était pas encore allumé. En conductrice prudente, elle enleva ses \nécouteurs. Loin du harcèlement électronique d'une streameuse de YouTube, le monde \nretrouva son calme."
             }
         ],
         "atts": {
@@ -1361,7 +1361,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La conductrice s'enfonça dans le crépuscule sans un regard de côté."
+                "text": "La conductrice s'enfonça dans la nuit, les yeux fixés droit devant elle."
             }
         ],
         "atts": {
@@ -1384,7 +1384,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Sa flèche du Parthe décochée, la passagère de la banquette arrière n'ajouta plus un \nmot. L'autoradio prit le relais de la conversation et combla le silence."
+                "text": "Après ce tir de sniper, la passagère à l'arrière n'ajouta plus un mot. L'autoradio prit \nle relais de la conversation et remplit le silence."
             }
         ],
         "atts": {
@@ -1407,7 +1407,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "En quittant le quartier, Taki se demandait encore si c'était à elle de relancer la \nconversation. Mais une fois happée par le flot de l'heure de pointe, elle n'eut plus la \ntête à tant de scrupules."
+                "text": "En sortant du quartier, Taki se demandait encore si c'était à elle de dire quelque \nchose. Mais une fois dans le flot de l'heure de pointe, elle n'eut plus la tête à ça."
             }
         ],
         "atts": {
@@ -1430,7 +1430,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Un feu passa au rouge et, devant une file déjà interminable, n'en parut que plus long. \nLa conductrice ralentit en douceur et fit de son mieux pour ne pas réveiller la dame \nassoupie à l'arrière."
+                "text": "Devant une file de voitures déjà interminable, un feu passa au rouge et parut durer \nune éternité. La conductrice ralentit tout doucement et fit de son mieux pour ne pas \nréveiller la dame qui somnolait à l'arrière."
             }
         ],
         "atts": {
@@ -1660,7 +1660,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki aurait bien voulu pouvoir dire tout haut ce qu'elle pensait. Jamais, dans son \ntravail, Soyo n'aurait eu une attitude pareille."
+                "text": "Taki aurait bien voulu pouvoir dire tout haut ce qu'elle pensait. À son travail, Soyo \nn'aurait jamais eu une attitude pareille."
             }
         ],
         "atts": {
@@ -1683,14 +1683,14 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Même pour les affaires du groupe, quand il fallait vraiment que Soyo prenne les choses en main, cette \nvieille amie compliquée vous dressait, entre deux soupirs, un programme au cordeau. Pourquoi Taki \nn'y avait-elle pas droit ? Dès qu'elles se retrouvaient à deux, leur cerveau tournait-il au ralenti ?"
+                "text": "Même pour le groupe, quand il fallait vraiment que Soyo s'en occupe, cette vieille amie \ncompliquée organisait tout au millimètre, en soupirant. Et avec Taki, pourquoi c'était différent ? \nDès qu'elles n'étaient plus que deux, leur cerveau passait d'un coup en mode éco ?"
             }
         ],
         "atts": {
             "dialog": [
                 {
                     "font": "fr-dia",
-                    "fontSize": 32,
+                    "fontSize": 34,
                     "letterSpacing": 0
                 },
                 {
@@ -1706,7 +1706,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Mais, à la faveur du feu rouge, la conductrice leva les yeux, aperçut dans le \nrétroviseur la mine de sa passagère, et opta finalement pour le tact."
+                "text": "Mais pendant que le feu était rouge, la conductrice jeta un coup d'œil dans le \nrétroviseur, vit la tête de sa passagère et comprit que ce n'était pas le moment."
             }
         ],
         "atts": {
@@ -1729,7 +1729,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle soupira, puis s'efforça d'adoucir la voix : ce qu'elle allait dire devait ressembler \nmoins à un reproche qu'à un conseil sincère."
+                "text": "Elle soupira et fit un effort pour parler plus doucement : elle voulait que ça ressemble \nà un conseil sincère plutôt qu'à un reproche."
             }
         ],
         "atts": {
@@ -1775,7 +1775,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Adossée à la banquette, la passagère referma les yeux pour échapper, dans le \nrétroviseur, à ce regard indulgent, si familier. On n'était pas sur scène, là."
+                "text": "À l'arrière, la passagère referma les yeux pour éviter, dans le rétroviseur, ce regard \nindulgent qu'elle connaissait si bien. Elles n'étaient pas sur scène, là."
             }
         ],
         "atts": {

@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La deuxième moitié manque d'entrain, j'ai l'impression."
+                "text": "J'ai l'impression que la deuxième moitié n'est pas assez entraînante."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "À l'instant même où le réveil sonna, Taki l'éteignit."
+                "text": "Taki éteignit le réveil à la seconde où il sonna."
             }
         ],
         "atts": {
@@ -165,7 +165,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki prit ses AirPods, dont elle ne se séparait jamais, et, au moment de sortir, se \nchoisit une chanson qu'elle aimait."
+                "text": "Taki prit ses AirPods, dont elle ne se séparait jamais, et, en sortant, se mit une \nchanson qu'elle aimait."
             }
         ],
         "atts": {

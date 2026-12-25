@@ -4,7 +4,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans le placard, quatre verres étaient rangés bien en ligne. Taki hésita, puis alla \nchercher dans sa chambre son verre panda et le lava avec soin."
+                "text": "Dans le placard, il y avait quatre verres bien alignés. Taki hésita, puis alla chercher \nson verre panda dans sa chambre et le lava avec soin."
             }
         ],
         "atts": {
@@ -27,7 +27,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Dans le réfrigérateur, la bière ne manquait pas, le café se faisait rare et, au beau \nmilieu des canettes, une brique de lait au matcha faisait tache : de quoi récompenser \nRaana, un jour ou l'autre. Voilà tout ce qu'elle avait à offrir à sa sœur."
+                "text": "Dans le frigo, il restait plein de bières, très peu de café et, au milieu des canettes, \nune brique de lait au matcha qui faisait tache, gardée au cas où il faudrait \nrécompenser Raana. C'était tout ce qu'elle avait à offrir à sa sœur."
             }
         ],
         "atts": {
@@ -50,7 +50,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Les provisions passées en revue, elle alla fouiller le meuble à chaussures de l'entrée et \ny dénicha une paire de chaussons dont l'étiquette n'avait même pas été coupée."
+                "text": "Après ce tour du frigo, elle alla fouiller dans le meuble à chaussures de l'entrée et y \ntrouva une paire de chaussons qui avait encore son étiquette."
             }
         ],
         "atts": {
@@ -234,7 +234,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Quand elle avait téléphoné, ce qu'elle voyait par la fenêtre pouvait encore, à la \nrigueur, passer pour un soleil levant. Les aiguilles du réveil indiquaient à présent \nl'après-midi, et son arrangement n'avait presque pas bougé."
+                "text": "Au moment du coup de fil, ce qu'elle voyait par la fenêtre pouvait encore, à la limite, \npasser pour le soleil du matin. Maintenant, les aiguilles du réveil indiquaient \nl'après-midi, et elle n'avait pas eu le temps de changer grand-chose à son arrangement."
             }
         ],
         "atts": {
@@ -395,7 +395,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Maki enfila les chaussons que Taki avait sortis exprès pour elle et parcourut du \nregard l'aménagement du salon."
+                "text": "Maki enfila les chaussons que Taki avait sortis exprès pour elle et parcourut des yeux \nla décoration du salon."
             }
         ],
         "atts": {
@@ -878,7 +878,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Taki sortit un café du réfrigérateur et rinça soigneusement le bord de la canette \nau-dessus de l'évier, avant de l'ouvrir d'une seule main et de verser le liquide fadasse \ndans son verre préféré, le verre panda."
+                "text": "Taki sortit un café du frigo, rinça soigneusement le bord de la canette dans \nl'évier, l'ouvrit d'une seule main et versa le liquide fadasse dans son verre préféré, \nle verre panda."
             }
         ],
         "atts": {
@@ -1039,7 +1039,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "J'ai vu beaucoup de bières dans ton réfrigérateur. Tu bois souvent ?"
+                "text": "J'ai vu beaucoup de bières dans ton frigo. Tu bois souvent ?"
             }
         ],
         "atts": {
@@ -1085,7 +1085,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Et ces derniers temps, le cœur n'y est pas ?"
+                "text": "Et ces derniers temps, tu n'as pas le cœur à ça ?"
             }
         ],
         "atts": {
@@ -1407,7 +1407,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "Elle appartenait désormais à l'élite : sans sa petite sœur, elle n'aurait sans doute plus jamais eu \nl'occasion de boire quelque chose d'aussi bon marché. À cette pensée, Taki ne sut soudain plus \nde quoi parler à sa propre sœur. Leurs vies étaient trop éloignées l'une de l'autre."
+                "text": "Elle faisait partie de l'élite, maintenant. Sans sa petite sœur, elle n'aurait sans doute \nplus jamais bu quelque chose d'aussi bas de gamme. À cette idée, Taki se demanda \nsoudain de quoi parler avec sa propre sœur. Leurs vies étaient bien trop éloignées."
             }
         ],
         "atts": {
@@ -1415,7 +1415,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -1476,7 +1476,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "La maison, presque vide, manquait un peu de vie : Taki avait choisi de fondre son \ntravail dans son quotidien, et seule la salle de batterie semblait avoir beaucoup servi."
+                "text": "La maison, grande et presque vide, manquait un peu de vie. Il faut dire que Taki avait \nchoisi de mélanger son travail et son quotidien : seule la salle de batterie avait l'air \nd'avoir beaucoup servi."
             }
         ],
         "atts": {
@@ -1522,7 +1522,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "On peut dire ça. Louer un studio de répétition tous les jours, ça finit par coûter cher, et comme \nça, j'économise aussi les trajets... Et puis c'est une maison individuelle, les voisins sont loin. Une \nfois la salle de batterie insonorisée, plus de risque de déranger qui que ce soit."
+                "text": "On peut dire ça. Louer un studio de répétition tous les jours, ça finit par coûter cher, \net ici, j'économise aussi les trajets... Et puis c'est une maison individuelle, les voisins \nsont loin. Une fois la salle de batterie insonorisée, je ne dérange plus personne."
             }
         ],
         "atts": {
@@ -1530,7 +1530,7 @@
                 {
                     "font": "fr-dia",
                     "fontSize": 34,
-                    "letterSpacing": 0
+                    "letterSpacing": 1
                 },
                 {
                     "font": {},
@@ -1844,7 +1844,7 @@
         "spans": [
             {
                 "html": "style='color:#FfFffF'",
-                "text": "L'air de rien, Taki chercha de la main droite, à son poignet gauche, son pouls ralenti. \nPuis elle regarda le visage paisible de Maki et, discrètement, souffla."
+                "text": "L'air de rien, Taki posa la main droite sur son poignet gauche et sentit son pouls, \ntoujours aussi lent. Puis elle regarda le visage calme de Maki et poussa discrètement \nun soupir de soulagement."
             }
         ],
         "atts": {
